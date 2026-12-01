@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-01",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "alta",
+    "id": "gv-857",
+    "nombre": "Cristina Oyón Echeverria",
+    "detalle": "Directora General de SPRI - Agencia Vasca de Desarrollo Empresarial"
+   }
+  ]
+ },
+ {
   "fecha": "2026-11-28",
   "cambios": [
    {
