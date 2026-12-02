@@ -1,5 +1,24 @@
 [
  {
+  "fecha": "2026-12-02",
+  "cambios": [
+   {
+    "tipo": "gipuzkoa",
+    "accion": "cambio",
+    "id": "gip-mikel-uribetxebarria",
+    "nombre": "Mikel Uribetxebarria",
+    "detalle": "Director de Planificación y Explotación → Director de Infraestructuras Viarias"
+   },
+   {
+    "tipo": "gipuzkoa",
+    "accion": "baja",
+    "id": "gip-silvia-perez",
+    "nombre": "Silvia Perez",
+    "detalle": "Directora de Infraestructuras Viarias"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-01",
   "cambios": [
    {
