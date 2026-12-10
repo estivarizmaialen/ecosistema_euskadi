@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T04:43:48.628Z",
+ "generado": "2026-12-10T04:59:10.501Z",
  "errores": [
   "Parlamento: https://www.legebiltzarra.eus/portal/es/parlamentarios-y-organos/parlamentarios: fetch failed",
   "Diputación Foral de Bizkaia: sólo 0 diputados",
@@ -7179,7 +7179,7 @@
     "email": null
    }
   ],
-  "actualizado": "2026-12-09T04:42:08.712Z"
+  "actualizado": "2026-12-10T04:58:00.163Z"
  },
  "forales": {
   "territorios": [
@@ -7190,9 +7190,24 @@
     "fuente": "https://www.gipuzkoa.eus/es/diputacion",
     "departamentos": [
      {
+      "nombre": "Área de la Diputada General",
+      "descripcion": "Nuestro compromiso es extender la gobernanza colaborativa en todo el territorio, a todos los niveles, con el objetivo de impulsar una Gipuzkoa colaborativa que avanza hacia el futuro. Construir un territorio cohesionado que, poniendo a las personas en el centro, garantice el bienestar integral de la ciudadanía, con una economía competitiva, que ponga límite a las desigualdades, integrador y sostenible. Para ello, el área de la diputada general se divide en cinco direcciones: Igualdad Lingüística, Igualdad de Mujeres y Hombres, Derechos Humanos y Cultura Democrática, Estrategia, y Comunicación. Queremos que Gipuzkoa sea un referente a nivel europeo en políticas públicas contra las desigualdades, tanto desde el punto de vista del género como desde el lingüístico. Un territorio diverso e inclusivo que refuerce la memoria y la convivencia basada en los Derechos Humanos. También tenemos como reto transformar las formas de gobernanza potenciando la participación ciudadana en el desarrollo de políticas públicas a medio y largo plazo, así como fomentando la comunicación directa.",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
       "nombre": "Sostenibilidad",
       "descripcion": "El departamento de Sostenibilidad tiene como objetivo impulsar políticas transversales en todos los sectores para acelerar la transformación ecológica, digital y demográfica, desde el equilibrio de las tres componentes de la sostenibilidad: la social, la económica y la medioambiental. Avanzar hacia una economía verde es la obligación ética y de solidaridad que nos hemos impuesto desde el Departamento de Sostenibilidad. No sólo para salvaguardar el futuro del planeta sino también como una oportunidad económica de futuro, de crecimiento y de empleo. Para ello, buscaremos constantemente las buenas prácticas, las sinergias y la cooperación entre empresas e instituciones. Colaboraremos con todos los sectores de la sociedad para implementar políticas de sostenibilidad y transformar nuestro modelo socioeconómico. Necesitamos avanzar hacia una economía más circular y menos contaminante, apostar por las energías renovables, priorizar la calidad de vida de nuestra ciudadanía y optar siempre por minimizar las desigualdades sociales. Solo así avanzaremos hacia una sociedad más justa, más democrática y más sostenible.",
       "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
+     },
+     {
+      "nombre": "Gobernanza",
+      "descripcion": "Hacer de la buena gobernanza la seña de identidad de la Diputación Foral constituye el principal objetivo del departamento, tanto en su dimensión externa como interna, con las siguientes líneas de acción: potenciar los recursos humanos y técnicos de la Diputación, apostando por el empleo público y el relevo generacional; garantizar una atención y un servicio a la ciudadanía moderno, ágil y eficiente, impulsando la desburocratización, la apertura de datos y el gobierno en red; garantizar una interacción permanente con la ciudadanía y los agentes económicos y sociales de Gipuzkoa en la planificación, desarrollo y evaluación de las políticas públicas, incluyendo nuevos canales de participación ciudadana; y desarrollar una estrategia de internacionalización que contribuya a situar Gipuzkoa en el mapa, además de reforzar la colaboración transfronteriza. Todo ello de forma transversal, ya que la mayor parte de estas políticas impregnan la actuación del resto de los departamentos.",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
+     },
+     {
+      "nombre": "Promoción Económica y Proyectos Estratégicos",
+      "descripcion": "El Departamento de Promoción Económica, Turismo y Medio Rural trata de impulsar dos objetivos principales: el desarrollo de la economía de Gipuzkoa y la gestión y la protección del entorno natural. Para ello ponemos en marcha iniciativas que impulsan la innovación y la promoción económica en todos los sectores, entre ellos el primer sector. Además trabajamos para garantizar la gestión y la conservación de los bosques y entornos naturales. Sin olvidar la labor de impulso al dinamismo y a los servicios en los municipios pequeños del territorio.",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
      },
      {
       "nombre": "Cuidados y Políticas Sociales",
@@ -7200,19 +7215,9 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/cuidados-politicas-sociales"
      },
      {
-      "nombre": "Área de la Diputada General",
-      "descripcion": "Nuestro compromiso es extender la gobernanza colaborativa en todo el territorio, a todos los niveles, con el objetivo de impulsar una Gipuzkoa colaborativa que avanza hacia el futuro. Construir un territorio cohesionado que, poniendo a las personas en el centro, garantice el bienestar integral de la ciudadanía, con una economía competitiva, que ponga límite a las desigualdades, integrador y sostenible. Para ello, el área de la diputada general se divide en cinco direcciones: Igualdad Lingüística, Igualdad de Mujeres y Hombres, Derechos Humanos y Cultura Democrática, Estrategia, y Comunicación. Queremos que Gipuzkoa sea un referente a nivel europeo en políticas públicas contra las desigualdades, tanto desde el punto de vista del género como desde el lingüístico. Un territorio diverso e inclusivo que refuerce la memoria y la convivencia basada en los Derechos Humanos. También tenemos como reto transformar las formas de gobernanza potenciando la participación ciudadana en el desarrollo de políticas públicas a medio y largo plazo, así como fomentando la comunicación directa.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
       "nombre": "Movilidad, Turismo y Ordenación del Territorio",
       "descripcion": "La Dirección General de Movilidad tiene como objetivos fomentar la movilidad sostenible, el uso del transporte público y la intermodalidad. Fortalece la cohesión, y por lo tanto la igualdad de oportunidades. Además, trabajamos por la optimización y modernización del servicio de autobús interurbano, con el establecimiento de estándares mínimos de calidad y la creación de un servicio integral de información y atención ciudadana para los clientes de Lurraldebus. También nos fijamos como objetivo potenciar los diferentes modos de transporte de la Red Foral como elemento esencial y sostenible de comunicación y conexión del territorio. Por su parte, desde la Dirección General de Ordenación del Territorio tenemos como áreas de actuación la ordenación y la cohesión territorial con el compromiso de conseguir una progresiva regeneración de la bahía de Pasaia. Por lo que respecta al urbanismo, tenemos el objetivo de fomento y supervisión del planeamiento urbanístico y la información territorial. También nos ocupamos de la promoción del Territorio y la gestión del suelo y del patrimonio. Por último, la construcción, rehabilitación y gestión técnica de los edificios de la Diputación Foral. Desde la Dirección de Turismo, buscamos posicionar Gipuzkoa como el referente turístico dentro de Euskadi, a través de políticas, acciones y un liderazgo compartido para afrontar los desafíos que se nos presentan y generar un modelo de turismo resiliente, moderno y competitivo. Un modelo de turismo sostenible y equilibrado que genere empleo y revierta positivamente en la economía del país.",
       "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
-     },
-     {
-      "nombre": "Gobernanza",
-      "descripcion": "Hacer de la buena gobernanza la seña de identidad de la Diputación Foral constituye el principal objetivo del departamento, tanto en su dimensión externa como interna, con las siguientes líneas de acción: potenciar los recursos humanos y técnicos de la Diputación, apostando por el empleo público y el relevo generacional; garantizar una atención y un servicio a la ciudadanía moderno, ágil y eficiente, impulsando la desburocratización, la apertura de datos y el gobierno en red; garantizar una interacción permanente con la ciudadanía y los agentes económicos y sociales de Gipuzkoa en la planificación, desarrollo y evaluación de las políticas públicas, incluyendo nuevos canales de participación ciudadana; y desarrollar una estrategia de internacionalización que contribuya a situar Gipuzkoa en el mapa, además de reforzar la colaboración transfronteriza. Todo ello de forma transversal, ya que la mayor parte de estas políticas impregnan la actuación del resto de los departamentos.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
      },
      {
       "nombre": "Hacienda y Finanzas",
@@ -7225,22 +7230,83 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/infraestructuras-viarias-y-estrategia-territorial"
      },
      {
-      "nombre": "Promoción Económica y Proyectos Estratégicos",
+      "nombre": "Equilibrio Territorial Verde",
       "descripcion": "El Departamento de Promoción Económica, Turismo y Medio Rural trata de impulsar dos objetivos principales: el desarrollo de la economía de Gipuzkoa y la gestión y la protección del entorno natural. Para ello ponemos en marcha iniciativas que impulsan la innovación y la promoción económica en todos los sectores, entre ellos el primer sector. Además trabajamos para garantizar la gestión y la conservación de los bosques y entornos naturales. Sin olvidar la labor de impulso al dinamismo y a los servicios en los municipios pequeños del territorio.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      },
      {
       "nombre": "Cultura, Cooperación, Juventud y Deportes",
       "descripcion": "La cultura es el sistema de valores que vertebra una sociedad. Es, además, un instrumento de convivencia y palanca de cambio social. Para ello contamos con cuatro grandes áreas: cultura, acercándola a los ciudadanos e impulsando las industrias culturales como fuente de riqueza y empleo; deporte, como instrumento de cohesión e igualdad; y juventud, con el fin de reforzar la presencia social de los jóvenes y aumentar sus opciones; y la cooperación, como pauta de convivencia solidaria entre personas para ayudar a construir un mundo más justo e igualitario.",
       "url": "https://www.gipuzkoa.eus/es/diputacion/cultura-cooperacion-juventud-y-deportes"
-     },
-     {
-      "nombre": "Equilibrio Territorial Verde",
-      "descripcion": "El Departamento de Promoción Económica, Turismo y Medio Rural trata de impulsar dos objetivos principales: el desarrollo de la economía de Gipuzkoa y la gestión y la protección del entorno natural. Para ello ponemos en marcha iniciativas que impulsan la innovación y la promoción económica en todos los sectores, entre ellos el primer sector. Además trabajamos para garantizar la gestión y la conservación de los bosques y entornos naturales. Sin olvidar la labor de impulso al dinamismo y a los servicios en los municipios pequeños del territorio.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      }
     ],
     "cargos": [
+     {
+      "id": "gip-area-de-la-diputada-general",
+      "nombre": "Eider Mendoza",
+      "cargo": "Diputada General de Gipuzkoa",
+      "nivel": "general",
+      "departamento": "Área de la Diputada General",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Eider_Mendoza_silueta.png/c8451de0-84f9-ad66-561b-baa684a800a6?t=1781505004033",
+      "bio": "Hondarribiarra nacida en Azpeitia (1974). Soy trilingüe (euskera, castellano y francés) y me defiendo en inglés. Estudié Ciencias Empresariales, con especialización en Comercio Internacional, en la universidad École de Commerce Européenne de Bordeaux. Inicié mi andadura profesional en la empresa privada, pero pronto (con 26 años) me incorporé a la política en el ámbito institucional. Con amplia experiencia parlamentaria, primero en el Parlamento Vasco donde ejercí de coordinadora de grupo y portavoz de políticas sociales y después en las Juntas Generales de Gipuzkoa donde desempeñé la coordinación del grupo político y asumí la presidencia de la institución. Tras asumir el cargo de diputada de Gobernanza y portavocía la pasada legislatura, actualmente tengo el honor de ser la Diputada General de Gipuzkoa.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Eider+Mendoza_cas.pdf/e9bc6030-1c56-c8d4-c566-3b2f35c197e9?t=1695110381110",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
+      "id": "gip-iosu-arraiz",
+      "nombre": "Iosu Arraiz",
+      "cargo": "Director de Estrategia",
+      "nivel": "director",
+      "departamento": "Área de la Diputada General",
+      "foto": null,
+      "funciones": "Área dedicada a definir el Plan Estratégico de Gestión de la Diputación, y organizar y garantizar su seguimiento.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Iosu_Arraiz_es_2025.pdf",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
+      "id": "gip-elene-arrazola",
+      "nombre": "Elene Arrazola",
+      "cargo": "Directora de Comunicación",
+      "nivel": "director",
+      "departamento": "Área de la Diputada General",
+      "foto": null,
+      "funciones": "Nuestro objetivo es garantizar que la comunicación entre el Gobierno Foral y la sociedad sea continua y eficaz.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/2023_09_18_Elene_Arrazola+%28es%29.pdf/9b0b8da3-cac3-53db-62b3-895e5382219e?t=1695110759294",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
+      "id": "gip-miren-aintzane-ezenarro",
+      "nombre": "Miren Aintzane Ezenarro",
+      "cargo": "Directora de Derechos Humanos y Cultura Democrática",
+      "nivel": "director",
+      "departamento": "Área de la Diputada General",
+      "foto": null,
+      "funciones": "La finalidad de esta Dirección es promover la convivencia y los derechos humanos.",
+      "cv": null,
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
+      "id": "gip-miren-garbine-mendizabal",
+      "nombre": "Miren Garbiñe Mendizabal",
+      "cargo": "Directora de Igualdad Lingüística",
+      "nivel": "director",
+      "departamento": "Área de la Diputada General",
+      "foto": null,
+      "funciones": "Nuestro compromiso es promover políticas para la normalización y el uso del euskera en la sociedad y en la administración foral.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Garbi%C3%B1e+Mendizabal+%28es%29.pdf/cab29d60-cea6-30c4-2ddc-08acac0771e7?t=1695281345507",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
+      "id": "gip-nerea-isasi",
+      "nombre": "Nerea Isasi",
+      "cargo": "Directora para la Igualdad de Mujeres y Hombres",
+      "nivel": "director",
+      "departamento": "Área de la Diputada General",
+      "foto": null,
+      "funciones": "Es objeto de Órgano promover tanto en la sociedad guipuzcoana como en la administración foral la igualdad de hombres y mujeres.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/2023_09_18_Nerea_+Isasi+%28es%29.pdf/aad7d999-207d-9d1e-45af-d85fef8b103c?t=1695109834802",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
      {
       "id": "gip-sostenibilidad",
       "nombre": "José Ignacio Asensio",
@@ -7284,6 +7350,116 @@
       "funciones": "Área dedicada a completar la red de saneamiento de aguas residuales y abastecimiento de agua potable, la renovación y modernización de las estaciones de aforo y la recuperación morfológica y ambiental de los ecosistemas acuáticos.",
       "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/2024_10_21_Ernesto_Martinez_de_Cabredo%28es%29.pdf/9fdeb0a7-36df-d1c6-4c9e-53ecf6ef3ea7?t=1743155533313",
       "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
+     },
+     {
+      "id": "gip-gobernanza",
+      "nombre": "Irune Berasaluze",
+      "cargo": "Diputada de Gobernanza",
+      "nivel": "diputado",
+      "departamento": "Gobernanza",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Irune_Berasaluze_silueta.png/6a24e48a-3a8f-645e-2456-9f7002d20a0f?t=1781505032090",
+      "bio": "Soy Irune Berasaluze Lazkano. Nací en 1968, y actualmente vivo en Mendaro; estoy casada y tengo un hijo y una hija. Finalicé los Estudios de Derecho en la Universidad de Deusto en Bilbao, y ejercí como abogada. Siempre me ha atraído la actividad social, porque en mi familia se ha vivido intensamente la política. Tenía muchas tertulias con mi amama, cuando me contaba lo que había vivido en su época joven, tanto en la asociación femenina Emakume Abertzale Batza como en la experiencia de la guerra. Mi amama era una mujer que tenía muy interiorizado el sentimiento nacionalista, y en gran medida gracias a ella he continuado en la vida política. Entiendo la política como una forma de trabajar por el pueblo y la ciudadanía, y así fui primero concejala y después alcaldesa en mi pueblo. Desde entonces, he ocupado diferentes cargos en instituciones políticas y en la Administración Pública.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/Irune_berasaluze_es.pdf/806bf2a4-685a-11f8-10d2-35c563835947?t=1694775573703",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
+     },
+     {
+      "id": "gip-jon-aldazabal",
+      "nombre": "Jon Aldazabal",
+      "cargo": "Director de Régimen Jurídico",
+      "nivel": "director",
+      "departamento": "Gobernanza",
+      "foto": null,
+      "funciones": "Las funciones de esta Dirección son, el control interno de legalidad de las actividades de la Diputación, asesoría jurídica general y defensa en juicio de la Diputación Foral de Gipuzkoa y sus órganos. Además, la Secretaría del Consejo de Gobierno Foral gestiona las relaciones con las Juntas Generales.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/2023_09_19_Jon_Aldazabal_es.pdf/8475a0e0-b509-4ab8-3fb6-f8b2f52533b9?t=1695193912855",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
+     },
+     {
+      "id": "gip-josu-agirre",
+      "nombre": "Josu Agirre",
+      "cargo": "Director de Función Pública",
+      "nivel": "director",
+      "departamento": "Gobernanza",
+      "foto": null,
+      "funciones": "Es función de esta Dirección garantizar la gestión correcta y eficaz de las personas que prestan su servicio en la Diputación Foral.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/2023_09_20_Josu_Agirre_es.pdf/3b734713-0a6b-2c9e-c0f1-4f88b2d1af94?t=1695194193004",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
+     },
+     {
+      "id": "gip-mikel-pagola",
+      "nombre": "Mikel Pagola",
+      "cargo": "Director de Buen Gobierno e Innovación Político-social",
+      "nivel": "director",
+      "departamento": "Gobernanza",
+      "foto": null,
+      "funciones": "Nuestro compromiso es promover la participación, a fin de que la ciudadanía tenga voz en la definición y en la gestión de las políticas de la Diputación Foral.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/Mikel_Pagola_es.pdf/824bc1ba-3a96-0898-105a-42256f7bbba0?t=1692353553706",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
+     },
+     {
+      "id": "gip-xabier-iridoy",
+      "nombre": "Xabier Iridoy",
+      "cargo": "Director de Innovación en la Administración",
+      "nivel": "director",
+      "departamento": "Gobernanza",
+      "foto": null,
+      "funciones": "Área dedicada a promover en la Diputación Foral la implantación de un modelo de gestión y unas metodologías avanzadas, así como un uso eficaz de las nuevas Tecnologías de la Comunicación.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/Javier_Maria_Iridoy_24_10_21_es.pdf/889c4c14-0626-852f-57f9-fcb8b43920c0?t=1729582502758",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
+     },
+     {
+      "id": "gip-josu-idigoras",
+      "nombre": "Josu Idigoras",
+      "cargo": "Director de Prevención, Extinción de Incendios y Salvamento",
+      "nivel": "director",
+      "departamento": "Gobernanza",
+      "foto": null,
+      "funciones": "Es función del Servicio de Prevención, Extinción de incendios y Salvamentos de la Diputación Foral de Gipuzkoa con sus ocho parques de bomberas/os comarcales atender las intervenciones anuales que se producen en los 83 municipios guipuzcoanos a los que dan cobertura.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/2023_09_19_Josu_Idigoras_es.pdf/711fec1f-f222-ae8d-9cf3-86aae40bb74e?t=1695115360704",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
+     },
+     {
+      "id": "gip-promocion-economica-y-proyectos-estrategicos",
+      "nombre": "Unai Andueza",
+      "cargo": "Diputado de Promoción Económica y Proyectos Estratégicos",
+      "nivel": "diputado",
+      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Unai_Andueza_silueta.png/7ebf3b99-fd62-a5c0-71b5-23a631a9306d?t=1781505064681",
+      "bio": "Natural de Azkoitia, soy Ingeniero Industrial de formación y cuento con una trayectoria profesional marcada por el conocimiento y la gestión del tejido industrial de Gipuzkoa. Desde el año 2020, formo parte de la Diputación Foral de Gipuzkoa, desempeñando inicialmente el cargo de Director General de Proyectos Estratégicos, posteriormente el de Director General de Promoción Económica y, en la actualidad, el de Diputado de Promoción Económica y Proyectos Estratégicos. Mi experiencia en diversas empresas del sector privado, así como en agencias de desarrollo, me ha permitido adquirir un profundo conocimiento sobre el ecosistema industrial guipuzcoano y sus retos estratégicos. Mi labor se centra en impulsar el crecimiento económico, fomentar la innovación y fortalecer el tejido productivo del territorio, siempre con una visión de futuro y compromiso con el desarrollo sostenible y el bienestar.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2025_03_27_Unai_Andueza_es.pdf/c271e3d2-c725-563c-5a3c-0f62aef8f4c5?t=1743078891474",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+     },
+     {
+      "id": "gip-amaia-arregi",
+      "nombre": "Amaia Arregi",
+      "cargo": "Directora de Promoción Económica",
+      "nivel": "director",
+      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "foto": null,
+      "funciones": "Área dedicada a la promoción económica en los diferentes sectores de nuestro territorio y el impulso de la competitividad empresarial, mediante la promoción del conocimiento, el desarrollo y el emprendizaje.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2025_10_07_Amaia_Arregi_es.pdf",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+     },
+     {
+      "id": "gip-jon-gurruchaga",
+      "nombre": "Jon Gurruchaga",
+      "cargo": "Director de Innovación",
+      "nivel": "director",
+      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "foto": null,
+      "funciones": "Es objeto de esta Dirección la promoción de la innovación en las empresas de Gipuzkoa, prestando especial atención a las nuevas tecnologías y a la Sociedad de la Información.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2023_09_22_Jon_Gurrutxaga_es.pdf/f79aecc1-20d8-f0b2-a469-1f471998a128?t=1695365944655",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+     },
+     {
+      "id": "gip-koldo-pecina",
+      "nombre": "Koldo Peciña",
+      "cargo": "Director de Proyectos Estratégicos",
+      "nivel": "director",
+      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "foto": null,
+      "funciones": "El objetivo de esta Dirección es el impulso de las estrategias del territorio, en materias de ciberseguridad, envejecimiento saludable, movilidad inteligente y sostenible, gastronomía digital y creación de contenidos audiovisuales en euskera.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2023_10_06_Koldo_+Peci%C3%B1a_es.pdf/2d419e43-4e46-7b4b-fa49-03d807b68c59?t=1696574252750",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
      },
      {
       "id": "gip-cuidados-politicas-sociales",
@@ -7352,72 +7528,6 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/cuidados-politicas-sociales"
      },
      {
-      "id": "gip-area-de-la-diputada-general",
-      "nombre": "Eider Mendoza",
-      "cargo": "Diputada General de Gipuzkoa",
-      "nivel": "general",
-      "departamento": "Área de la Diputada General",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Eider_Mendoza_silueta.png/c8451de0-84f9-ad66-561b-baa684a800a6?t=1781505004033",
-      "bio": "Hondarribiarra nacida en Azpeitia (1974). Soy trilingüe (euskera, castellano y francés) y me defiendo en inglés. Estudié Ciencias Empresariales, con especialización en Comercio Internacional, en la universidad École de Commerce Européenne de Bordeaux. Inicié mi andadura profesional en la empresa privada, pero pronto (con 26 años) me incorporé a la política en el ámbito institucional. Con amplia experiencia parlamentaria, primero en el Parlamento Vasco donde ejercí de coordinadora de grupo y portavoz de políticas sociales y después en las Juntas Generales de Gipuzkoa donde desempeñé la coordinación del grupo político y asumí la presidencia de la institución. Tras asumir el cargo de diputada de Gobernanza y portavocía la pasada legislatura, actualmente tengo el honor de ser la Diputada General de Gipuzkoa.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Eider+Mendoza_cas.pdf/e9bc6030-1c56-c8d4-c566-3b2f35c197e9?t=1695110381110",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-iosu-arraiz",
-      "nombre": "Iosu Arraiz",
-      "cargo": "Director de Estrategia",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "Área dedicada a definir el Plan Estratégico de Gestión de la Diputación, y organizar y garantizar su seguimiento.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Iosu_Arraiz_es_2025.pdf",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-elene-arrazola",
-      "nombre": "Elene Arrazola",
-      "cargo": "Directora de Comunicación",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "Nuestro objetivo es garantizar que la comunicación entre el Gobierno Foral y la sociedad sea continua y eficaz.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/2023_09_18_Elene_Arrazola+%28es%29.pdf/9b0b8da3-cac3-53db-62b3-895e5382219e?t=1695110759294",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-miren-aintzane-ezenarro",
-      "nombre": "Miren Aintzane Ezenarro",
-      "cargo": "Directora de Derechos Humanos y Cultura Democrática",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "La finalidad de esta Dirección es promover la convivencia y los derechos humanos.",
-      "cv": null,
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-miren-garbine-mendizabal",
-      "nombre": "Miren Garbiñe Mendizabal",
-      "cargo": "Directora de Igualdad Lingüística",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "Nuestro compromiso es promover políticas para la normalización y el uso del euskera en la sociedad y en la administración foral.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Garbi%C3%B1e+Mendizabal+%28es%29.pdf/cab29d60-cea6-30c4-2ddc-08acac0771e7?t=1695281345507",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-nerea-isasi",
-      "nombre": "Nerea Isasi",
-      "cargo": "Directora para la Igualdad de Mujeres y Hombres",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "Es objeto de Órgano promover tanto en la sociedad guipuzcoana como en la administración foral la igualdad de hombres y mujeres.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/2023_09_18_Nerea_+Isasi+%28es%29.pdf/aad7d999-207d-9d1e-45af-d85fef8b103c?t=1695109834802",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
       "id": "gip-movilidad-turismo-y-ordenacion-del-territorio",
       "nombre": "Azahara Domínguez",
       "cargo": "Diputada de Movilidad, Turismo y Ordenación del Territorio",
@@ -7460,72 +7570,6 @@
       "funciones": "Los principales objetivos de esta Dirección son la ordenación y la cohesión territorial, el fomento y la supervisión del planeamiento urbanístico, la promoción del territorio, la gestión del suelo, y la gestión del patrimonio inmobiliario de la Diputación.",
       "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230961/2025_03_24_Lore+Suarez+%28es%29.pdf/53972ba7-aedf-674a-ec47-9db70880ceaa?t=1742898082929",
       "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
-     },
-     {
-      "id": "gip-gobernanza",
-      "nombre": "Irune Berasaluze",
-      "cargo": "Diputada de Gobernanza",
-      "nivel": "diputado",
-      "departamento": "Gobernanza",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Irune_Berasaluze_silueta.png/6a24e48a-3a8f-645e-2456-9f7002d20a0f?t=1781505032090",
-      "bio": "Soy Irune Berasaluze Lazkano. Nací en 1968, y actualmente vivo en Mendaro; estoy casada y tengo un hijo y una hija. Finalicé los Estudios de Derecho en la Universidad de Deusto en Bilbao, y ejercí como abogada. Siempre me ha atraído la actividad social, porque en mi familia se ha vivido intensamente la política. Tenía muchas tertulias con mi amama, cuando me contaba lo que había vivido en su época joven, tanto en la asociación femenina Emakume Abertzale Batza como en la experiencia de la guerra. Mi amama era una mujer que tenía muy interiorizado el sentimiento nacionalista, y en gran medida gracias a ella he continuado en la vida política. Entiendo la política como una forma de trabajar por el pueblo y la ciudadanía, y así fui primero concejala y después alcaldesa en mi pueblo. Desde entonces, he ocupado diferentes cargos en instituciones políticas y en la Administración Pública.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/Irune_berasaluze_es.pdf/806bf2a4-685a-11f8-10d2-35c563835947?t=1694775573703",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
-     },
-     {
-      "id": "gip-jon-aldazabal",
-      "nombre": "Jon Aldazabal",
-      "cargo": "Director de Régimen Jurídico",
-      "nivel": "director",
-      "departamento": "Gobernanza",
-      "foto": null,
-      "funciones": "Las funciones de esta Dirección son, el control interno de legalidad de las actividades de la Diputación, asesoría jurídica general y defensa en juicio de la Diputación Foral de Gipuzkoa y sus órganos. Además, la Secretaría del Consejo de Gobierno Foral gestiona las relaciones con las Juntas Generales.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/2023_09_19_Jon_Aldazabal_es.pdf/8475a0e0-b509-4ab8-3fb6-f8b2f52533b9?t=1695193912855",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
-     },
-     {
-      "id": "gip-josu-agirre",
-      "nombre": "Josu Agirre",
-      "cargo": "Director de Función Pública",
-      "nivel": "director",
-      "departamento": "Gobernanza",
-      "foto": null,
-      "funciones": "Es función de esta Dirección garantizar la gestión correcta y eficaz de las personas que prestan su servicio en la Diputación Foral.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/2023_09_20_Josu_Agirre_es.pdf/3b734713-0a6b-2c9e-c0f1-4f88b2d1af94?t=1695194193004",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
-     },
-     {
-      "id": "gip-mikel-pagola",
-      "nombre": "Mikel Pagola",
-      "cargo": "Director de Buen Gobierno e Innovación Político-social",
-      "nivel": "director",
-      "departamento": "Gobernanza",
-      "foto": null,
-      "funciones": "Nuestro compromiso es promover la participación, a fin de que la ciudadanía tenga voz en la definición y en la gestión de las políticas de la Diputación Foral.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/Mikel_Pagola_es.pdf/824bc1ba-3a96-0898-105a-42256f7bbba0?t=1692353553706",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
-     },
-     {
-      "id": "gip-xabier-iridoy",
-      "nombre": "Xabier Iridoy",
-      "cargo": "Director de Innovación en la Administración",
-      "nivel": "director",
-      "departamento": "Gobernanza",
-      "foto": null,
-      "funciones": "Área dedicada a promover en la Diputación Foral la implantación de un modelo de gestión y unas metodologías avanzadas, así como un uso eficaz de las nuevas Tecnologías de la Comunicación.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/Javier_Maria_Iridoy_24_10_21_es.pdf/889c4c14-0626-852f-57f9-fcb8b43920c0?t=1729582502758",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
-     },
-     {
-      "id": "gip-josu-idigoras",
-      "nombre": "Josu Idigoras",
-      "cargo": "Director de Prevención, Extinción de Incendios y Salvamento",
-      "nivel": "director",
-      "departamento": "Gobernanza",
-      "foto": null,
-      "funciones": "Es función del Servicio de Prevención, Extinción de incendios y Salvamentos de la Diputación Foral de Gipuzkoa con sus ocho parques de bomberas/os comarcales atender las intervenciones anuales que se producen en los 83 municipios guipuzcoanos a los que dan cobertura.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227593/2023_09_19_Josu_Idigoras_es.pdf/711fec1f-f222-ae8d-9cf3-86aae40bb74e?t=1695115360704",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
      },
      {
       "id": "gip-hacienda-y-finanzas",
@@ -7605,48 +7649,37 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/infraestructuras-viarias-y-estrategia-territorial"
      },
      {
-      "id": "gip-promocion-economica-y-proyectos-estrategicos",
-      "nombre": "Unai Andueza",
-      "cargo": "Diputado de Promoción Económica y Proyectos Estratégicos",
+      "id": "gip-equilibrio-territorial-verde",
+      "nombre": "Xabier Arruti",
+      "cargo": "Diputado de Equilibrio Territorial Verde",
       "nivel": "diputado",
-      "departamento": "Promoción Económica y Proyectos Estratégicos",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Unai_Andueza_silueta.png/7ebf3b99-fd62-a5c0-71b5-23a631a9306d?t=1781505064681",
-      "bio": "Natural de Azkoitia, soy Ingeniero Industrial de formación y cuento con una trayectoria profesional marcada por el conocimiento y la gestión del tejido industrial de Gipuzkoa. Desde el año 2020, formo parte de la Diputación Foral de Gipuzkoa, desempeñando inicialmente el cargo de Director General de Proyectos Estratégicos, posteriormente el de Director General de Promoción Económica y, en la actualidad, el de Diputado de Promoción Económica y Proyectos Estratégicos. Mi experiencia en diversas empresas del sector privado, así como en agencias de desarrollo, me ha permitido adquirir un profundo conocimiento sobre el ecosistema industrial guipuzcoano y sus retos estratégicos. Mi labor se centra en impulsar el crecimiento económico, fomentar la innovación y fortalecer el tejido productivo del territorio, siempre con una visión de futuro y compromiso con el desarrollo sostenible y el bienestar.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2025_03_27_Unai_Andueza_es.pdf/c271e3d2-c725-563c-5a3c-0f62aef8f4c5?t=1743078891474",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+      "departamento": "Equilibrio Territorial Verde",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Xabier_Arruti_silueta.png/56d7ad9e-767b-6383-7a74-54829fadb967?t=1781505072941",
+      "bio": "Nací en Beizama en 1968, y actualmente resido allí. Me licencié en Ciencias Económicas y Empresariales, y posteriormente cursé el Máster en Desarrollo Rural y Gestión de Empresas Agroalimentarias. He trabajado en diferentes instituciones relacionadas con el medio rural y la agricultura, trabajando durante unos años como autónomo en la gestión forestal y combinando las labores del caserío con mi hermano. Mi función es transmitir a los descendientes estos sentimientos y valores que hemos recibido de los padres como el bertsolarismo, el apego al pueblo de Beizama, el caserío y el campo, nuestra cultura, nuestra identidad, el euskera, la patria Euskal Herria. Y, junto a ello, dotar al medio rural y a la agricultura de la dignidad que le corresponde para que sigan ofreciendo a la sociedad guipuzcoana alimentos saludables, un elegante paisaje, combatir el cambio climático, espacios naturales de esparcimiento y biodiversidad.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Xabier_Arruti_es.pdf/0bead9e8-39d7-8fed-4226-7f100a2754f4?t=1694518677686",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      },
      {
-      "id": "gip-amaia-arregi",
-      "nombre": "Amaia Arregi",
-      "cargo": "Directora de Promoción Económica",
+      "id": "gip-joseba-aramburu",
+      "nombre": "Joseba Aramburu",
+      "cargo": "Director de Agricultura y Equilibrio Territorial",
       "nivel": "director",
-      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "departamento": "Equilibrio Territorial Verde",
       "foto": null,
-      "funciones": "Área dedicada a la promoción económica en los diferentes sectores de nuestro territorio y el impulso de la competitividad empresarial, mediante la promoción del conocimiento, el desarrollo y el emprendizaje.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2025_10_07_Amaia_Arregi_es.pdf",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+      "funciones": "La finalidad de esta Dirección es la coordinación del sector primario y el equilibrio del medio rural, mediante la ordenación y mejora de la agricultura y la ganadería.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Joseba_Aramburu_es.pdf",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      },
      {
-      "id": "gip-jon-gurruchaga",
-      "nombre": "Jon Gurruchaga",
-      "cargo": "Director de Innovación",
+      "id": "gip-arantza-ariztimuno",
+      "nombre": "Arantza Ariztimuño",
+      "cargo": "Directora de Montes y Patrimonio Natural",
       "nivel": "director",
-      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "departamento": "Equilibrio Territorial Verde",
       "foto": null,
-      "funciones": "Es objeto de esta Dirección la promoción de la innovación en las empresas de Gipuzkoa, prestando especial atención a las nuevas tecnologías y a la Sociedad de la Información.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2023_09_22_Jon_Gurrutxaga_es.pdf/f79aecc1-20d8-f0b2-a469-1f471998a128?t=1695365944655",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
-     },
-     {
-      "id": "gip-koldo-pecina",
-      "nombre": "Koldo Peciña",
-      "cargo": "Director de Proyectos Estratégicos",
-      "nivel": "director",
-      "departamento": "Promoción Económica y Proyectos Estratégicos",
-      "foto": null,
-      "funciones": "El objetivo de esta Dirección es el impulso de las estrategias del territorio, en materias de ciberseguridad, envejecimiento saludable, movilidad inteligente y sostenible, gastronomía digital y creación de contenidos audiovisuales en euskera.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2023_10_06_Koldo_+Peci%C3%B1a_es.pdf/2d419e43-4e46-7b4b-fa49-03d807b68c59?t=1696574252750",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+      "funciones": "Trabajamos en base a la protección, ordenación y mejora de los montes y recursos forestales de nuestro territorio, mediante la conservación de la naturaleza y la promoción de su correcto aprovechamiento.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Arantxa_Ariztimu%C3%B1o_es.pdf/81054bd4-b0e9-f0be-8a70-64ef935fdb8a?t=1692343060228",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      },
      {
       "id": "gip-cultura-cooperacion-juventud-y-deportes",
@@ -7702,42 +7735,9 @@
       "funciones": "Nuestro objetivo es promover el deporte dinamizando el tejido deportivo de nuestra sociedad.",
       "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227543/2025_05_12_Roberto_Ramajo_es.pdf/70317df0-cc91-a5b6-d00a-2a98224bd112?t=1747045591878",
       "url": "https://www.gipuzkoa.eus/es/diputacion/cultura-cooperacion-juventud-y-deportes"
-     },
-     {
-      "id": "gip-equilibrio-territorial-verde",
-      "nombre": "Xabier Arruti",
-      "cargo": "Diputado de Equilibrio Territorial Verde",
-      "nivel": "diputado",
-      "departamento": "Equilibrio Territorial Verde",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Xabier_Arruti_silueta.png/56d7ad9e-767b-6383-7a74-54829fadb967?t=1781505072941",
-      "bio": "Nací en Beizama en 1968, y actualmente resido allí. Me licencié en Ciencias Económicas y Empresariales, y posteriormente cursé el Máster en Desarrollo Rural y Gestión de Empresas Agroalimentarias. He trabajado en diferentes instituciones relacionadas con el medio rural y la agricultura, trabajando durante unos años como autónomo en la gestión forestal y combinando las labores del caserío con mi hermano. Mi función es transmitir a los descendientes estos sentimientos y valores que hemos recibido de los padres como el bertsolarismo, el apego al pueblo de Beizama, el caserío y el campo, nuestra cultura, nuestra identidad, el euskera, la patria Euskal Herria. Y, junto a ello, dotar al medio rural y a la agricultura de la dignidad que le corresponde para que sigan ofreciendo a la sociedad guipuzcoana alimentos saludables, un elegante paisaje, combatir el cambio climático, espacios naturales de esparcimiento y biodiversidad.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Xabier_Arruti_es.pdf/0bead9e8-39d7-8fed-4226-7f100a2754f4?t=1694518677686",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
-     },
-     {
-      "id": "gip-joseba-aramburu",
-      "nombre": "Joseba Aramburu",
-      "cargo": "Director de Agricultura y Equilibrio Territorial",
-      "nivel": "director",
-      "departamento": "Equilibrio Territorial Verde",
-      "foto": null,
-      "funciones": "La finalidad de esta Dirección es la coordinación del sector primario y el equilibrio del medio rural, mediante la ordenación y mejora de la agricultura y la ganadería.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Joseba_Aramburu_es.pdf",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
-     },
-     {
-      "id": "gip-arantza-ariztimuno",
-      "nombre": "Arantza Ariztimuño",
-      "cargo": "Directora de Montes y Patrimonio Natural",
-      "nivel": "director",
-      "departamento": "Equilibrio Territorial Verde",
-      "foto": null,
-      "funciones": "Trabajamos en base a la protección, ordenación y mejora de los montes y recursos forestales de nuestro territorio, mediante la conservación de la naturaleza y la promoción de su correcto aprovechamiento.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Arantxa_Ariztimu%C3%B1o_es.pdf/81054bd4-b0e9-f0be-8a70-64ef935fdb8a?t=1692343060228",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      }
     ],
-    "actualizado": "2026-12-09T04:42:25.453Z"
+    "actualizado": "2026-12-10T04:58:09.148Z"
    },
    {
     "id": "bizkaia",
@@ -8488,7 +8488,7 @@
      "gv-777",
      "gv-857"
     ],
-    "comprobado": "2026-12-09T04:42:32.807Z"
+    "comprobado": "2026-12-10T04:58:15.011Z"
    },
    {
     "id": "innobasque",
@@ -8508,7 +8508,7 @@
     "imagen": null,
     "icono": "https://www.innobasque.eus/wp-content/uploads/2025/12/cropped-favicon-innobasque.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:32.759Z"
+    "comprobado": "2026-12-10T04:58:15.451Z"
    },
    {
     "id": "brta",
@@ -8531,7 +8531,7 @@
     "responsables": [
      "gv-567"
     ],
-    "comprobado": "2026-12-09T04:42:32.728Z"
+    "comprobado": "2026-12-10T04:58:15.204Z"
    },
    {
     "id": "ikerbasque",
@@ -8551,7 +8551,7 @@
     "imagen": null,
     "icono": "https://www.ikerbasque.net/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:31.923Z"
+    "comprobado": "2026-12-10T04:58:14.520Z"
    },
    {
     "id": "eve",
@@ -8568,13 +8568,13 @@
     "descripcion": "Agencia energética del Gobierno Vasco: impulsa la transición energética, las renovables y la eficiencia energética.",
     "online": true,
     "titulo": "EVE – Energiaren Euskal Erakundea – Ente Vasco de la Energía",
-    "descripcionWeb": "@media screen and (min-width:0px){ #slider-1796791353-dfceab { height : 100vh ;} }#slider-9743 *:not(.cb-slider__link-btn) { color : rgba(255,255,255,1);} #slider-9743 .cb-slider__bg > [id^=",
+    "descripcionWeb": "@media screen and (min-width:0px){ #slider-1796878695-fdecab { height : 100vh ;} }#slider-9743 *:not(.cb-slider__link-btn) { color : rgba(255,255,255,1);} #slider-9743 .cb-slider__bg > [id^=",
     "imagen": "https://www.eve.eus/assets/themes/core-base-child/assets/images/opengraph_image.jpg",
     "icono": "https://www.eve.eus/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [
      "gv-564"
     ],
-    "comprobado": "2026-12-09T04:42:34.258Z"
+    "comprobado": "2026-12-10T04:58:16.357Z"
    },
    {
     "id": "ihobe",
@@ -8596,7 +8596,7 @@
     "responsables": [
      "gv-502"
     ],
-    "comprobado": "2026-12-09T04:42:32.955Z"
+    "comprobado": "2026-12-10T04:58:16.645Z"
    },
    {
     "id": "basquetrade",
@@ -8616,7 +8616,7 @@
     "imagen": "https://basquetrade.spri.eus//wp-content/uploads/2025/01/banner-home-servicios-min.jpg",
     "icono": "https://basquetrade.spri.eus//wp-content/uploads/2024/05/cropped-favicon-270x270-1.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:34.668Z"
+    "comprobado": "2026-12-10T04:58:16.059Z"
    },
    {
     "id": "bcsc",
@@ -8638,7 +8638,7 @@
     "responsables": [
      "gv-671"
     ],
-    "comprobado": "2026-12-09T04:42:34.977Z"
+    "comprobado": "2026-12-10T04:58:16.376Z"
    },
    {
     "id": "lanbide",
@@ -8665,7 +8665,7 @@
      "gv-620",
      "gv-785"
     ],
-    "comprobado": "2026-12-09T04:42:34.586Z"
+    "comprobado": "2026-12-10T04:58:16.263Z"
    },
    {
     "id": "bioef",
@@ -8685,7 +8685,7 @@
     "imagen": "https://www.bioef.eus/wp-content/uploads/2023/09/BIOEF_180x180.png",
     "icono": "https://www.bioef.eus/wp-content/themes/etg-bioef/img/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:36.780Z"
+    "comprobado": "2026-12-10T04:58:19.049Z"
    },
    {
     "id": "pte",
@@ -8707,7 +8707,7 @@
     "responsables": [
      "gv-199"
     ],
-    "comprobado": "2026-12-09T04:42:34.172Z"
+    "comprobado": "2026-12-10T04:58:16.891Z"
    },
    {
     "id": "adinberri",
@@ -8727,7 +8727,7 @@
     "imagen": "https://www.adinberri.eus/documents/98427/2138366/og_image.png/caef211e-214b-a65a-0107-7b8c4fafb486",
     "icono": "https://www.adinberri.eus/o/dleentitateak-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:37.226Z"
+    "comprobado": "2026-12-10T04:58:19.074Z"
    },
    {
     "id": "beaz",
@@ -8747,7 +8747,7 @@
     "imagen": null,
     "icono": "https://beaz.bizkaia.eus/wp-content/uploads/2023/10/cropped-android-chrome-512x512-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:35.253Z"
+    "comprobado": "2026-12-10T04:58:17.215Z"
    },
    {
     "id": "bizkaiatalent",
@@ -8763,7 +8763,7 @@
     "descripcion": "Atrae, retiene y conecta personas altamente cualificadas con empresas y centros de Euskadi.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:36.421Z"
+    "comprobado": "2026-12-10T04:58:18.324Z"
    },
    {
     "id": "dfg",
@@ -8781,7 +8781,7 @@
     "imagen": "https://www.gipuzkoa.eus/documents/20933/2104259/og_image.png/4479ed33-ed27-4b2d-9401-1ac302eced42",
     "icono": "https://www.gipuzkoa.eus/o/DGN-gipuzkoa2021-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:38.360Z"
+    "comprobado": "2026-12-10T04:58:18.913Z"
    },
    {
     "id": "dfb",
@@ -8799,7 +8799,7 @@
     "imagen": null,
     "icono": "data:;base64,iVBORw0KGgo=",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:36.149Z"
+    "comprobado": "2026-12-10T04:58:17.940Z"
    },
    {
     "id": "dfa",
@@ -8817,7 +8817,7 @@
     "imagen": null,
     "icono": "https://web.araba.eus/documents/1247685/1249564/favicon.ico/b73fc156-f981-e28d-3e5a-f0ad7ff81cfd",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:37.318Z"
+    "comprobado": "2026-12-10T04:58:19.359Z"
    },
    {
     "id": "durangaldea",
@@ -8831,7 +8831,7 @@
     "descripcion": "Agencia de desarrollo de la Mancomunidad de Durangaldea. Atiende a personas desempleadas, promueve nuevas empresas e impulsa el tejido empresarial de Abadiño, Atxondo, Berriz, Durango, Elorrio, Garai, Iurreta, Izurtza, Mañaria y Zaldibar.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:58.514Z"
+    "comprobado": "2026-12-10T04:58:40.380Z"
    },
    {
     "id": "egaz",
@@ -8849,7 +8849,7 @@
     "imagen": null,
     "icono": "https://egaz.eus/wp-content/uploads/2021/12/cropped-logo-egaz-color-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:37.780Z"
+    "comprobado": "2026-12-10T04:58:19.676Z"
    },
    {
     "id": "enkarterri",
@@ -8867,7 +8867,7 @@
     "imagen": "http://www.behargintza-enkarterri.net/wp-content/uploads/2018/02/logo-behargintza-enkartur.jpg",
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:38.973Z"
+    "comprobado": "2026-12-10T04:58:19.778Z"
    },
    {
     "id": "meatzaldea",
@@ -8885,7 +8885,7 @@
     "imagen": null,
     "icono": "https://behargintza-zm.com/wp-content/uploads/2022/04/cropped-mbfavicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:38.350Z"
+    "comprobado": "2026-12-10T04:58:19.851Z"
    },
    {
     "id": "mungialde",
@@ -8903,7 +8903,7 @@
     "imagen": null,
     "icono": "https://www.mungialdeko-behargintza.com/documents/224217/61db4930-b7ee-e10a-e271-6c6b13d25a7e",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:38.849Z"
+    "comprobado": "2026-12-10T04:58:20.285Z"
    },
    {
     "id": "leartibai",
@@ -8915,9 +8915,13 @@
     "web": "https://leartibaifundazioa.eus",
     "claves": [],
     "descripcion": "Entidad de desarrollo local de Lea-Artibai, con los 12 ayuntamientos de la comarca entre sus fundadores. Trabaja en emprendimiento, competitividad industrial, comercio, talento y empleo, y turismo.",
-    "online": false,
+    "online": true,
+    "titulo": "Leartibai Fundazioa",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://leartibaifundazioa.eus/wp-content/uploads/2022/02/cropped-leartibai_favicon-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:00.010Z"
+    "comprobado": "2026-12-10T04:58:20.671Z"
    },
    {
     "id": "urkobe",
@@ -8931,7 +8935,7 @@
     "descripcion": "Promueve el empleo, el emprendimiento y la economía local en Barrika, Berango, Gorliz, Lemoiz, Plentzia, Sopela y Urduliz. Gestiona una incubadora de empresas en Urduliz.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:41.080Z"
+    "comprobado": "2026-12-10T04:58:22.246Z"
    },
    {
     "id": "behargintzabasauri",
@@ -8943,9 +8947,13 @@
     "web": "https://behargintza.eus",
     "claves": [],
     "descripcion": "Sociedad municipal de los ayuntamientos de Basauri y Etxebarri para el empleo, el emprendimiento, el comercio y la formación.",
-    "online": false,
+    "online": true,
+    "titulo": "behargintza - Behargintza",
+    "descripcionWeb": null,
+    "imagen": "https://behargintza.eus/wp-content/uploads/2020/07/boton-castellano.jpg",
+    "icono": "https://behargintza.eus/wp-content/themes/behargintza/assets/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:00.508Z"
+    "comprobado": "2026-12-10T04:58:20.914Z"
    },
    {
     "id": "beterri",
@@ -8963,7 +8971,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:40.751Z"
+    "comprobado": "2026-12-10T04:58:20.838Z"
    },
    {
     "id": "bidasoa",
@@ -8981,7 +8989,7 @@
     "imagen": null,
     "icono": "https://www.bidasoa-activa.com/wp-content/themes/bidasoa-activa/assets/img/favicon.svg?ver=1795145859",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:45.265Z"
+    "comprobado": "2026-12-10T04:58:23.993Z"
    },
    {
     "id": "debagoiena",
@@ -8999,7 +9007,7 @@
     "imagen": null,
     "icono": "https://www.debagoiena.eus/sites/default/files/favicon32_0.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:41.762Z"
+    "comprobado": "2026-12-10T04:58:21.534Z"
    },
    {
     "id": "debegesa",
@@ -9017,7 +9025,7 @@
     "imagen": null,
     "icono": "https://www.debegesa.eus/wp-content/uploads/2023/04/cropped-Diseno-sin-titulo-5-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:42.718Z"
+    "comprobado": "2026-12-10T04:58:22.318Z"
    },
    {
     "id": "goieki",
@@ -9035,7 +9043,7 @@
     "imagen": "https://www.goierri.eus/images/logo-new.png",
     "icono": "https://www.goierri.eus/images/webgunea/favicon.png#2",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:43.497Z"
+    "comprobado": "2026-12-10T04:58:22.520Z"
    },
    {
     "id": "iraurgi",
@@ -9053,7 +9061,7 @@
     "imagen": null,
     "icono": "https://iraurgiberritzen.eus/wp-content/uploads/2024/01/cropped-IRAURGI-BERRITZEN-ikonoa-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:44.364Z"
+    "comprobado": "2026-12-10T04:58:23.052Z"
    },
    {
     "id": "oarsoaldea",
@@ -9071,7 +9079,7 @@
     "imagen": null,
     "icono": "https://www.oarsoaldea.eus/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:44.774Z"
+    "comprobado": "2026-12-10T04:58:23.394Z"
    },
    {
     "id": "tolosaldea",
@@ -9089,7 +9097,7 @@
     "imagen": null,
     "icono": "https://www.tolosaldeagaratzen.eus/wp-content/themes/tolosaldeagaratzen/images/fav/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:48.827Z"
+    "comprobado": "2026-12-10T04:58:26.110Z"
    },
    {
     "id": "uggasa",
@@ -9107,7 +9115,7 @@
     "imagen": null,
     "icono": "https://uggasa.eus/wp-content/uploads/2019/10/favicon_uggasa-1.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:50.359Z"
+    "comprobado": "2026-12-10T04:58:27.760Z"
    },
    {
     "id": "urolakosta",
@@ -9121,7 +9129,7 @@
     "descripcion": "Agencia de la Mancomunidad de Urola Kosta, que agrupa a municipios de la costa guipuzcoana como Zarautz, Zumaia, Orio, Getaria y Aia. Impulsa el empleo, la empresa y el turismo de la comarca.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:48.156Z"
+    "comprobado": "2026-12-10T04:58:25.761Z"
    },
    {
     "id": "anana",
@@ -9133,9 +9141,13 @@
     "web": "https://www.cuadrilladeanana.eus",
     "claves": [],
     "descripcion": "Entidad comarcal del suroeste de Álava, miembro de la asociación Garapen. Agrupa a Añana, Armiñón, Berantevilla, Iruña Oka, Kuartango, Lantarón, Ribera Alta, Ribera Baja, Valdegovía y Zambrana, e impulsa el empleo juvenil y el turismo.",
-    "online": false,
+    "online": true,
+    "titulo": "Cuadrilla Añana – Añanako Kuadrilla",
+    "descripcionWeb": "Cuadrilla de Añana Añanako Kuadrilla Servicios Contacta Municipios Escuela Micaela Portilla Perfil Contratante Añana Turismo Actualidad La Cuadrilla de Añana ofrece 14 puestos de empleo para jóvenes Sin categoría26 de octubre de 2026 La Cuadrilla de Añana impulsa 14 oportunidades de empleo para jóvenes de la comarca   Las ofertas están dirigidas a… Más información…",
+    "imagen": null,
+    "icono": "https://www.cuadrilladeanana.eus/wp-content/uploads/2020/12/Logoflotante.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:10.498Z"
+    "comprobado": "2026-12-10T04:58:24.823Z"
    },
    {
     "id": "ehu",
@@ -9153,7 +9165,7 @@
     "imagen": null,
     "icono": "https://www.ehu.eus/o/upv-theme-favicon/favicon.9d3ee45a513720fc21ff9243d43a004e3625af5d.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:51.751Z"
+    "comprobado": "2026-12-10T04:58:26.367Z"
    },
    {
     "id": "mu",
@@ -9165,9 +9177,13 @@
     "web": "https://www.mondragon.edu",
     "claves": [],
     "descripcion": "Universidad cooperativa vinculada a MONDRAGON, muy orientada a la empresa, la ingeniería y la formación dual.",
-    "online": false,
+    "online": true,
+    "titulo": "Mondragon Unibertsitatea",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.mondragon.edu/documents/20182/20814/favicon-180.ico/",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:22.012Z"
+    "comprobado": "2026-12-10T04:58:29.104Z"
    },
    {
     "id": "deusto",
@@ -9181,7 +9197,7 @@
     "descripcion": "Universidad jesuita con campus en Bilbao y Donostia, referente en ciencias sociales, empresa (Deusto Business School), derecho e ingeniería.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:53.836Z"
+    "comprobado": "2026-12-10T04:58:27.869Z"
    },
    {
     "id": "tecnun",
@@ -9199,7 +9215,7 @@
     "imagen": null,
     "icono": "https://tecnun.unav.edu/o/masteres-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:54.807Z"
+    "comprobado": "2026-12-10T04:58:26.867Z"
    },
    {
     "id": "orkestra",
@@ -9219,7 +9235,7 @@
     "imagen": "https://www.orkestra.deusto.es/images/orkestra-instituto-vasco-competitividad.png",
     "icono": "https://www.orkestra.deusto.es/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:56.553Z"
+    "comprobado": "2026-12-10T04:58:28.158Z"
    },
    {
     "id": "bculinary",
@@ -9237,7 +9253,7 @@
     "imagen": "https://www.bculinary.com/public_images/bculinary_fb.png",
     "icono": "https://www.bculinary.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:58.126Z"
+    "comprobado": "2026-12-10T04:58:28.589Z"
    },
    {
     "id": "euskampus",
@@ -9255,7 +9271,7 @@
     "imagen": null,
     "icono": "https://www.euskampus.eus/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:42:59.885Z"
+    "comprobado": "2026-12-10T04:58:28.932Z"
    },
    {
     "id": "cicbiogune",
@@ -9269,7 +9285,7 @@
     "descripcion": "Investigación biomédica en biología estructural, metabolismo y enfermedades, con foco en la traslación a la clínica.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:00.979Z"
+    "comprobado": "2026-12-10T04:58:30.111Z"
    },
    {
     "id": "cicbiomagune",
@@ -9287,7 +9303,7 @@
     "imagen": null,
     "icono": "https://www.cicbiomagune.es/sites/default/files/logo_biomagune.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:00.922Z"
+    "comprobado": "2026-12-10T04:58:28.949Z"
    },
    {
     "id": "nanogune",
@@ -9305,7 +9321,7 @@
     "imagen": null,
     "icono": "https://www.nanogune.eu/sites/default/files/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:01.668Z"
+    "comprobado": "2026-12-10T04:58:30.175Z"
    },
    {
     "id": "energigune",
@@ -9323,7 +9339,7 @@
     "imagen": "https://cicenergigune.com/media/images/rrss-fallback-image.png",
     "icono": "https://cicenergigune.com/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:03.288Z"
+    "comprobado": "2026-12-10T04:58:31.748Z"
    },
    {
     "id": "bcam",
@@ -9341,7 +9357,7 @@
     "imagen": null,
     "icono": "https://www.bcamath.org/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:02.576Z"
+    "comprobado": "2026-12-10T04:58:30.355Z"
    },
    {
     "id": "bcbl",
@@ -9359,7 +9375,7 @@
     "imagen": null,
     "icono": "https://www.bcbl.eu/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:02.718Z"
+    "comprobado": "2026-12-10T04:58:30.676Z"
    },
    {
     "id": "bc3",
@@ -9377,7 +9393,7 @@
     "imagen": null,
     "icono": "https://www.bc3research.org/wp-content/uploads/2025/04/bc3_icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:03.030Z"
+    "comprobado": "2026-12-10T04:58:31.183Z"
    },
    {
     "id": "dipc",
@@ -9389,13 +9405,9 @@
     "web": "https://dipc.ehu.eus",
     "claves": [],
     "descripcion": "Física de la materia condensada, ciencia de materiales y tecnologías cuánticas; punto de encuentro de investigadores internacionales.",
-    "online": true,
-    "titulo": "DIPC",
-    "descripcionWeb": "El Donostia International Physics Center (DIPC) es un centro de investigación que desarrolla investigación de vanguardia en física y disciplinas afines.",
-    "imagen": "https://dipc.ehu.eus/@@site-logo/dipc-logo.png",
-    "icono": "https://dipc.ehu.eus/++theme++dipc-theme/favicon/apple-icon-57x57.png",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:05.331Z"
+    "comprobado": "2026-12-10T04:58:52.369Z"
    },
    {
     "id": "achucarro",
@@ -9413,7 +9425,7 @@
     "imagen": "https://www.achucarro.org/wp-content/uploads/2022/06/publications_icon.png",
     "icono": "https://www.achucarro.org/wp-content/uploads/2022/01/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:05.501Z"
+    "comprobado": "2026-12-10T04:58:32.649Z"
    },
    {
     "id": "biofisika",
@@ -9431,7 +9443,7 @@
     "imagen": null,
     "icono": "https://www.biofisika.org/sites/default/files/favicon_1.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:04.628Z"
+    "comprobado": "2026-12-10T04:58:31.811Z"
    },
    {
     "id": "polymat",
@@ -9449,7 +9461,7 @@
     "imagen": null,
     "icono": "https://polymat.adibide.eus/site/files/2026/01/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:07.196Z"
+    "comprobado": "2026-12-10T04:58:34.963Z"
    },
    {
     "id": "bcmaterials",
@@ -9467,7 +9479,7 @@
     "imagen": null,
     "icono": "https://www.bcmaterials.net/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:06.445Z"
+    "comprobado": "2026-12-10T04:58:33.109Z"
    },
    {
     "id": "biogipuzkoa",
@@ -9487,7 +9499,7 @@
     "imagen": "https://bio-gipuzkoa.eus/wp-content/uploads/2025/02/BIOGIPUZKOA_logo-web_horizontal1.png",
     "icono": "https://bio-gipuzkoa.eus/wp-content/uploads/2025/03/cropped-bio-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:06.682Z"
+    "comprobado": "2026-12-10T04:58:32.664Z"
    },
    {
     "id": "biobizkaia",
@@ -9507,7 +9519,7 @@
     "imagen": "https://bio-bizkaia.eus/documents/20121/87668/vlcsnap-2020-12-17-12h20m23s690.png/5224bc9b-4b82-adf2-9f66-ef7365d8431b?version=1.0&t=1615544163236&imagePreview=1",
     "icono": "https://bio-bizkaia.eus/o/classic-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:08.784Z"
+    "comprobado": "2026-12-10T04:58:34.996Z"
    },
    {
     "id": "bioaraba",
@@ -9523,7 +9535,7 @@
     "descripcion": "Instituto de investigación sanitaria de Araba, vinculado a Osakidetza y la UPV/EHU.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:09.039Z"
+    "comprobado": "2026-12-10T04:58:36.995Z"
    },
    {
     "id": "biosistemak",
@@ -9543,7 +9555,7 @@
     "imagen": "https://www.bio-sistemak.eus/wp-content/uploads/2025/12/biosistemak-logoyoast.png",
     "icono": "https://www.bio-sistemak.eus/wp-content/uploads/2023/09/BIO_FAVICON_16x16.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:08.700Z"
+    "comprobado": "2026-12-10T04:58:34.938Z"
    },
    {
     "id": "tecnalia",
@@ -9561,7 +9573,7 @@
     "imagen": "https://www.tecnalia.com/fixtures/opengraph.jpg",
     "icono": "https://www.tecnalia.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:08.158Z"
+    "comprobado": "2026-12-10T04:58:35.532Z"
    },
    {
     "id": "ikerlan",
@@ -9573,9 +9585,13 @@
     "web": "https://www.ikerlan.es",
     "claves": [],
     "descripcion": "Centro tecnológico de MONDRAGON especializado en electrónica, sistemas embebidos, IA industrial, ciberseguridad y almacenamiento de energía.",
-    "online": false,
+    "online": true,
+    "titulo": "Transferencia tecnológica a empresas | IKERLAN",
+    "descripcionWeb": "Centro tecnológico especializado en tecnologías digitales e inteligencia artificial, sistemas electrónicos embebidos, ciberseguridad, energía y mecatrónica.",
+    "imagen": "https://www.ikerlan.es/sites/default/files/styles/breakpoint_769/public/2023-12/Ikerlan-home-unete-al-equipo.jpg",
+    "icono": "https://www.ikerlan.es/themes/custom/ikerlan/react/dist/favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:30.490Z"
+    "comprobado": "2026-12-10T04:58:35.653Z"
    },
    {
     "id": "vicomtech",
@@ -9593,7 +9609,7 @@
     "imagen": "https://www.vicomtech.org/dist/img/meta-tag-images/og_image.png",
     "icono": "https://www.vicomtech.org/dist/img/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:09.702Z"
+    "comprobado": "2026-12-10T04:58:36.213Z"
    },
    {
     "id": "ceit",
@@ -9611,7 +9627,7 @@
     "imagen": null,
     "icono": "https://www.ceit.es/documents/24233193/37513955/faviconCeit.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:09.338Z"
+    "comprobado": "2026-12-10T04:58:36.246Z"
    },
    {
     "id": "tekniker",
@@ -9629,7 +9645,7 @@
     "imagen": null,
     "icono": "https://www.tekniker.es/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:10.689Z"
+    "comprobado": "2026-12-10T04:58:37.532Z"
    },
    {
     "id": "azterlan",
@@ -9647,7 +9663,7 @@
     "imagen": "https://www.azterlan.es/wp-content/uploads/2021/12/AluQ_calida-mealurgica.png",
     "icono": "https://www.azterlan.es/wp-content/uploads/2022/05/cropped-A-icono-azterlan-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:15.436Z"
+    "comprobado": "2026-12-10T04:58:41.578Z"
    },
    {
     "id": "gaiker",
@@ -9665,7 +9681,7 @@
     "imagen": "https://www.gaiker.es/wp-content/uploads/2022/10/miguel_romano.jpg",
     "icono": "https://www.gaiker.es/wp-content/uploads/2022/05/cropped-GaikerFavicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:13.922Z"
+    "comprobado": "2026-12-10T04:58:43.005Z"
    },
    {
     "id": "ideko",
@@ -9677,13 +9693,9 @@
     "web": "https://www.ideko.es",
     "claves": [],
     "descripcion": "Tecnologías de fabricación y producción: máquina-herramienta, procesos y digitalización industrial.",
-    "online": true,
-    "titulo": "Centro Tecnológico especializado en Fabricación Avanzada y Producción Industrial | IDEKO",
-    "descripcionWeb": "En IDEKO desarrollamos soluciones tecnológicas para generar valor y diferenciación competitiva en las empresas. ¡Descubre IDEKO!",
-    "imagen": null,
-    "icono": "https://www.ideko.es/img/IDEKO.ico",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:17.308Z"
+    "comprobado": "2026-12-10T04:59:08.648Z"
    },
    {
     "id": "lortek",
@@ -9695,9 +9707,13 @@
     "web": "https://www.lortek.es",
     "claves": [],
     "descripcion": "Tecnologías de unión (soldadura) y fabricación aditiva.",
-    "online": false,
+    "online": true,
+    "titulo": "LORTEK | Member of Basque Research & Technology Alliance",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.lortek.es/assets/images/favicon/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:32.987Z"
+    "comprobado": "2026-12-10T04:58:39.502Z"
    },
    {
     "id": "cidetec",
@@ -9715,7 +9731,7 @@
     "imagen": null,
     "icono": "https://cidetec.es/assets/logos-cidetec/logo-cidetec-corporativo-CONTRACT-android-chrome-favicon-512x512.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:14.602Z"
+    "comprobado": "2026-12-10T04:58:40.016Z"
    },
    {
     "id": "azti",
@@ -9735,7 +9751,7 @@
     "imagen": null,
     "icono": "https://www.azti.es/wp-content/themes/azti/images/cropped-AZTI_A-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:16.132Z"
+    "comprobado": "2026-12-10T04:58:41.396Z"
    },
    {
     "id": "neiker",
@@ -9757,7 +9773,7 @@
     "responsables": [
      "gv-811"
     ],
-    "comprobado": "2026-12-09T04:43:17.644Z"
+    "comprobado": "2026-12-10T04:58:42.008Z"
    },
    {
     "id": "bicaraba",
@@ -9777,7 +9793,7 @@
     "imagen": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_4wpz7pqjpb9ehvdmpsxgawv4df/d118260e54254c141f94ce8843424596_1796539749519.png",
     "icono": "https://bicaraba.eus/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:18.302Z"
+    "comprobado": "2026-12-10T04:58:43.436Z"
    },
    {
     "id": "bicgipuzkoa",
@@ -9797,7 +9813,7 @@
     "imagen": "https://www.bicgipuzkoa.eus/wp-content/uploads/2023/02/fondo-home-1.jpg",
     "icono": "https://www.bicgipuzkoa.eus/wp-content/uploads/2022/11/bic-gipuzkoa-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:19.310Z"
+    "comprobado": "2026-12-10T04:58:43.236Z"
    },
    {
     "id": "bhc",
@@ -9815,7 +9831,7 @@
     "imagen": "https://www.basquehealthcluster.org/assets/themes/core-base-child/assets/images/opengraph_image.jpg",
     "icono": "https://www.basquehealthcluster.org/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:19.363Z"
+    "comprobado": "2026-12-10T04:58:44.133Z"
    },
    {
     "id": "gaia",
@@ -9833,7 +9849,7 @@
     "imagen": "https://gaia.es/web/image/website/4/logo?unique=8b65cfa",
     "icono": "https://gaia.es/web/image/website/4/favicon?unique=8b65cfa",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:19.501Z"
+    "comprobado": "2026-12-10T04:58:44.181Z"
    },
    {
     "id": "acicae",
@@ -9851,7 +9867,7 @@
     "imagen": null,
     "icono": "https://www.acicae.es/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:23.030Z"
+    "comprobado": "2026-12-10T04:58:46.599Z"
    },
    {
     "id": "hegan",
@@ -9869,7 +9885,7 @@
     "imagen": null,
     "icono": "https://www.hegan.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:21.955Z"
+    "comprobado": "2026-12-10T04:58:45.406Z"
    },
    {
     "id": "clusterenergia",
@@ -9883,7 +9899,7 @@
     "descripcion": "Empresas de toda la cadena de valor de la energía: renovables, redes eléctricas, oil & gas e hidrógeno.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:41.984Z"
+    "comprobado": "2026-12-10T04:58:46.554Z"
    },
    {
     "id": "afm",
@@ -9901,7 +9917,7 @@
     "imagen": null,
     "icono": "https://www.afm.es/img/afm.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:23.422Z"
+    "comprobado": "2026-12-10T04:58:45.270Z"
    },
    {
     "id": "basquefood",
@@ -9915,7 +9931,7 @@
     "descripcion": "Clúster de la cadena de valor alimentaria.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:24.580Z"
+    "comprobado": "2026-12-10T04:58:47.591Z"
    },
    {
     "id": "mlc",
@@ -9933,7 +9949,7 @@
     "imagen": "https://mlcluster.com/wp-content/uploads/2026/03/55168296877_41b29b11f1_b.jpg",
     "icono": "https://mlcluster.com/wp-content/uploads/2021/03/favicon-cluster.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:26.211Z"
+    "comprobado": "2026-12-10T04:58:48.135Z"
    },
    {
     "id": "foromaritimo",
@@ -9951,7 +9967,7 @@
     "imagen": null,
     "icono": "https://foromaritimovasco.com/images/favicons/apple-touch-icon-144x144-precomposed.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:24.281Z"
+    "comprobado": "2026-12-10T04:58:47.432Z"
    },
    {
     "id": "aclima",
@@ -9969,7 +9985,7 @@
     "imagen": null,
     "icono": "https://aclima.eus/wp-content/uploads/cropped-favicon_aclima_512x512-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:24.602Z"
+    "comprobado": "2026-12-10T04:58:46.816Z"
    },
    {
     "id": "mondragon",
@@ -9987,7 +10003,7 @@
     "imagen": "https://www.mondragon-corporation.com/wp-content/uploads/2020/05/cropped-logo_out_es_.png",
     "icono": "https://www.mondragon-corporation.com/wp-content/uploads/2019/05/cropped-cropped-logo-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:26.000Z"
+    "comprobado": "2026-12-10T04:58:47.720Z"
    },
    {
     "id": "confebask",
@@ -10005,7 +10021,7 @@
     "imagen": null,
     "icono": "https://www.confebask.eus/sites/default/files/7008Confebask_favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:26.082Z"
+    "comprobado": "2026-12-10T04:58:48.296Z"
    },
    {
     "id": "adegi",
@@ -10019,7 +10035,7 @@
     "descripcion": "Asociación empresarial de Gipuzkoa.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:28.087Z"
+    "comprobado": "2026-12-10T04:59:09.851Z"
    },
    {
     "id": "cebek",
@@ -10033,7 +10049,7 @@
     "descripcion": "Confederación empresarial de Bizkaia.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:28.869Z"
+    "comprobado": "2026-12-10T04:58:50.303Z"
    },
    {
     "id": "sea",
@@ -10047,7 +10063,7 @@
     "descripcion": "Asociación empresarial de Álava.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:48.476Z"
+    "comprobado": "2026-12-10T04:59:10.350Z"
    },
    {
     "id": "bind40",
@@ -10063,7 +10079,7 @@
     "descripcion": "Programa de aceleración del Gobierno Vasco que conecta startups internacionales con grandes empresas industriales vascas.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:29.861Z"
+    "comprobado": "2026-12-10T04:58:50.027Z"
    },
    {
     "id": "kutxa",
@@ -10081,7 +10097,7 @@
     "imagen": null,
     "icono": "https://kutxafundazioa.eus/themes/custom/kutxa/react/build/kutxa-fundazioa-logo.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:30.350Z"
+    "comprobado": "2026-12-10T04:58:51.143Z"
    },
    {
     "id": "bbk",
@@ -10099,7 +10115,7 @@
     "imagen": "https://www.bbk.eus/wp-content/uploads/2022/09/CursoMUBBK.jpg",
     "icono": "https://www.bbk.eus/wp-content/uploads/2018/10/BBK_IGUAL.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:32.117Z"
+    "comprobado": "2026-12-10T04:58:52.191Z"
    },
    {
     "id": "vital",
@@ -10117,7 +10133,7 @@
     "imagen": "https://www.fundacionvital.eus/themes/fundacionvital/images/fundacion-vital-logo.gif",
     "icono": "https://www.fundacionvital.eus/themes/fundacionvital/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:31.554Z"
+    "comprobado": "2026-12-10T04:58:52.460Z"
    },
    {
     "id": "matia",
@@ -10135,7 +10151,7 @@
     "imagen": null,
     "icono": "https://www.matiafundazioa.eus/sites/default/files/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:31.908Z"
+    "comprobado": "2026-12-10T04:58:53.264Z"
    },
    {
     "id": "konfekoop",
@@ -10153,7 +10169,7 @@
     "imagen": null,
     "icono": "https://konfekoop.coop/wp-content/uploads/2019/09/cropped-ico_logo-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:36.458Z"
+    "comprobado": "2026-12-10T04:58:54.314Z"
    },
    {
     "id": "ede",
@@ -10171,7 +10187,7 @@
     "imagen": "https://edefundazioa.org/wp-content/uploads/2020/05/froga-730x510.jpg",
     "icono": "https://edefundazioa.org/wp-content/uploads/2019/12/152x152.png",
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:32.878Z"
+    "comprobado": "2026-12-10T04:58:53.171Z"
    },
    {
     "id": "sareensarea",
@@ -10183,15 +10199,11 @@
     "web": "https://sareensarea.eus",
     "claves": [],
     "descripcion": "Red que agrupa a las organizaciones del tercer sector social vasco.",
-    "online": true,
-    "titulo": "Sareen Sarea – Tercer Sector Social de Euskadi",
-    "descripcionWeb": "Actualidad\r\nNoticias        \r\nPromocionar una sociedad cohesionada, inclusiva y participativa, trabajando por la consolidación del Tercer Sector Social.   \r\nPromover y defender los derechos de las personas, especialmente de aquellas que están en situación más vulnerable.",
-    "imagen": "https://sareensarea.eus/wp-content/uploads/2020/11/logo.png",
-    "icono": "https://sareensarea.eus/wp-content/uploads/2020/11/favicon.ico",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-09T04:43:34.056Z"
+    "comprobado": "2026-12-10T04:58:55.501Z"
    }
   ],
-  "actualizado": "2026-12-09T04:43:48.627Z"
+  "actualizado": "2026-12-10T04:59:10.500Z"
  }
 }
