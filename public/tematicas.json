@@ -91,8 +91,8 @@
       "ecosistema": [
         { "nombre": "Políticas, red tecnológica y aceleración", "participacion": "participa", "ids": ["spri", "brta", "pte", "bind40"] },
         { "nombre": "Centros tecnológicos", "participacion": "participa", "ids": ["tecnalia", "ikerlan", "vicomtech", "ceit", "tekniker", "azterlan", "gaiker", "ideko", "lortek"] },
-        { "nombre": "Clústeres y grupos industriales", "participacion": "participa", "ids": ["afm", "gaia", "acicae", "hegan", "mondragon"] },
-        { "nombre": "Sectores y apoyo a la empresa", "participacion": "podria", "ids": ["bcsc", "innobasque", "basquetrade", "clusterenergia", "foromaritimo", "mlc", "cidetec", "confebask", "adegi", "cebek", "sea", "lanbide", "beaz", "bicgipuzkoa", "bicaraba"] },
+        { "nombre": "Clústeres y grupos industriales", "participacion": "participa", "ids": ["afm", "gaia", "acicae", "hegan", "mondragon", "siderex", "fundicionforja", "cybasque"] },
+        { "nombre": "Sectores y apoyo a la empresa", "participacion": "podria", "ids": ["bcsc", "innobasque", "basquetrade", "clusterenergia", "foromaritimo", "mlc", "cidetec", "confebask", "adegi", "cebek", "sea", "lanbide", "beaz", "bicgipuzkoa", "bicaraba", "habic", "cluspap", "buildinn", "eskuin"] },
         { "nombre": "Universidad y ciencia", "participacion": "podria", "ids": ["mu", "ehu", "deusto", "tecnun", "bcam", "bcmaterials"] },
         { "nombre": "Agencias comarcales con programas industriales o digitales", "participacion": "podria", "ids": ["goieki", "leartibai", "iraurgi", "debegesa", "tolosaldea", "oarsoaldea", "egaz"] }
       ]
@@ -114,7 +114,7 @@
         { "institucion": "araba", "departamento": "Movilidad Sostenible e Infraestructuras Viarias", "participacion": "participa", "papel": "Transporte y red de carreteras del territorio.", "cargos": ["@titular", "Directora? de Infraestructuras Viarias", "Movilidad y Transportes"] }
       ],
       "ecosistema": [
-        { "nombre": "Clústeres de movilidad, automoción, aeronáutica y mar", "participacion": "participa", "ids": ["mlc", "acicae", "hegan", "foromaritimo"] },
+        { "nombre": "Clústeres de movilidad, automoción, aeronáutica y mar", "participacion": "participa", "ids": ["mlc", "acicae", "hegan", "foromaritimo", "mafex", "uniport"] },
         { "nombre": "Tecnología para el transporte", "participacion": "participa", "ids": ["tecnalia", "ceit"] },
         { "nombre": "Baterías, energía y datos", "participacion": "podria", "ids": ["cidetec", "energigune", "ikerlan", "vicomtech", "clusterenergia", "eve"] },
         { "nombre": "Sostenibilidad y apoyo a la industria", "participacion": "podria", "ids": ["ihobe", "spri"] }
