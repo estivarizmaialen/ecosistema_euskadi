@@ -1,4 +1,4 @@
-# Euskadi: quién es quién
+# Euskadi: Ecosistema y agentes
 
 Web que muestra, con foto y explicación de cada cargo:
 
