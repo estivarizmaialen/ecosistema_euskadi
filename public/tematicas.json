@@ -42,7 +42,7 @@
       "ecosistema": [
         { "nombre": "Institutos de investigación sanitaria", "participacion": "participa", "ids": ["biogipuzkoa", "biobizkaia", "bioaraba", "biosistemak", "bioef"] },
         { "nombre": "Ciencia biomédica y biofísica", "participacion": "participa", "ids": ["cicbiogune", "cicbiomagune", "achucarro", "biofisika"] },
-        { "nombre": "Tecnología aplicada y empresa", "participacion": "participa", "ids": ["bhc", "gaiker", "cidetec"] },
+        { "nombre": "Tecnología aplicada y empresa", "participacion": "participa", "ids": ["bhc", "gaiker", "cidetec", "gantt"] },
         { "nombre": "Capacidades científicas relacionadas", "participacion": "podria", "ids": ["ehu", "tecnun", "ikerbasque", "nanogune", "polymat", "bcmaterials", "bcam", "bcbl", "neiker", "azti", "tecnalia", "ceit"] },
         { "nombre": "Impulso y creación de empresas", "participacion": "podria", "ids": ["brta", "spri", "bind40", "beaz", "bicgipuzkoa", "bicaraba"] }
       ]
@@ -92,7 +92,7 @@
         { "nombre": "Políticas, red tecnológica y aceleración", "participacion": "participa", "ids": ["spri", "brta", "bind40"] },
         { "nombre": "Centros tecnológicos", "participacion": "participa", "ids": ["tecnalia", "ikerlan", "vicomtech", "ceit", "tekniker", "azterlan", "gaiker", "ideko", "lortek"] },
         { "nombre": "Clústeres y grupos industriales", "participacion": "participa", "ids": ["afm", "gaia", "acicae", "hegan", "mondragon", "siderex", "fundicionforja", "cybasque"] },
-        { "nombre": "Sectores y apoyo a la empresa", "participacion": "podria", "ids": ["bcsc", "innobasque", "basquetrade", "clusterenergia", "foromaritimo", "mlc", "cidetec", "confebask", "adegi", "cebek", "sea", "lanbide", "beaz", "bicgipuzkoa", "bicaraba", "habic", "cluspap", "buildinn", "eskuin"] },
+        { "nombre": "Sectores y apoyo a la empresa", "participacion": "podria", "ids": ["bcsc", "innobasque", "basquetrade", "clusterenergia", "foromaritimo", "mlc", "cidetec", "confebask", "adegi", "cebek", "sea", "lanbide", "beaz", "bicgipuzkoa", "bicaraba", "habic", "cluspap", "buildinn", "eskuin", "ziur"] },
         { "nombre": "Universidad y ciencia", "participacion": "podria", "ids": ["mu", "ehu", "deusto", "tecnun", "bcam", "bcmaterials"] },
         { "nombre": "Agencias comarcales con programas industriales o digitales", "participacion": "podria", "ids": ["goieki", "leartibai", "iraurgi", "debegesa", "tolosaldea", "oarsoaldea", "egaz"] }
       ]
@@ -116,7 +116,7 @@
       "ecosistema": [
         { "nombre": "Clústeres de movilidad, automoción, aeronáutica y mar", "participacion": "participa", "ids": ["mlc", "acicae", "hegan", "foromaritimo", "mafex", "uniport"] },
         { "nombre": "Tecnología para el transporte", "participacion": "participa", "ids": ["tecnalia", "ceit"] },
-        { "nombre": "Baterías, energía y datos", "participacion": "podria", "ids": ["cidetec", "energigune", "ikerlan", "vicomtech", "clusterenergia", "eve"] },
+        { "nombre": "Baterías, energía y datos", "participacion": "podria", "ids": ["cidetec", "energigune", "ikerlan", "vicomtech", "clusterenergia", "eve", "mubil"] },
         { "nombre": "Sostenibilidad y apoyo a la industria", "participacion": "podria", "ids": ["ihobe", "spri"] }
       ]
     }

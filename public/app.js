@@ -325,6 +325,7 @@ const FAMILIAS_TIPO = [
   { id: 'fundaciones', nombre: 'Fundaciones', tipos: ['Fundación pública', 'Fundación foral', 'Fundación universitaria', 'Fundación', 'Fundación (cuidados y envejecimiento)'] },
   { id: 'institutos', nombre: 'Institutos y centros de investigación', tipos: ['BERC – Centro de excelencia', 'CIC – Centro de Investigación Cooperativa', 'Instituto de Investigación Sanitaria (IIS)', 'Instituto de investigación', 'Instituto de investigación en servicios de salud', 'Centro de investigación (CSIC-UPV/EHU)', 'Organización de I+D sanitaria'] },
   { id: 'centrostec', nombre: 'Centros tecnológicos', tipos: ['Centro tecnológico (BRTA)', 'Centro tecnológico sectorial'] },
+  { id: 'gipuzkoa', nombre: 'Centros de referencia de Gipuzkoa', tipos: ['Centro de referencia de Gipuzkoa (fundación foral)', 'Centro de referencia de Gipuzkoa (laboratorio)', 'Centro de referencia de Gipuzkoa (consorcio)', 'Centro de referencia de Gipuzkoa (programa foral)'] },
   { id: 'agencias', nombre: 'Agencias', tipos: ['Agencia pública', 'Agencia de innovación (público-privada)', 'Alianza de investigación', 'Agencia foral (BIC Bizkaia)', 'Agencia de desarrollo comarcal'] },
 ];
 const familiaTipo = (valor) => FAMILIAS_TIPO.find((f) => `familia:${f.id}` === valor);
@@ -391,6 +392,7 @@ function modalEco(a) {
     <div class="m-sec"><h3>Qué es</h3><p>${esc(a.descripcion)}</p></div>
     ${a.descripcionWeb ? `<div class="m-sec"><h3>Cómo se presenta en su web</h3><p>${esc(a.descripcionWeb)}</p></div>` : ''}
     <div class="m-sec"><h3>Papel en la cuádruple hélice</h3><p class="explica">${esc(H.descripcion)}</p></div>
+    ${a.planes?.length ? `<div class="m-sec"><h3>Plan estratégico</h3><ul class="roles">${a.planes.map((p) => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.titulo)} ↗</a><small>${esc(p.tipo)}${p.tipo === 'Plan estratégico' || p.tipo === 'Estrategia' ? '' : ' (no es un plan estratégico propio)'}</small></li>`).join('')}</ul></div>` : ''}
     ${resp.length ? `<div class="m-sec"><h3>Responsables públicos (Gobierno Vasco)</h3><ul class="roles">${resp.map((c) => `<li><a href="#" data-open="gob:${c.id}">${esc(c.nombre)}</a><small>${esc(c.cargo)}</small></li>`).join('')}</ul></div>` : ''}
     ${a.web ? `<div class="links"><a class="btn primary" href="${esc(a.web)}" target="_blank" rel="noopener">Visitar web ↗</a></div>` : ''}
     ${a.online === false ? `<p class="card-role" style="margin-top:10px">⚠️ La web no respondió en la última comprobación (${fecha(a.comprobado)}).</p>` : ''}`;
