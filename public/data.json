@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T15:48:26.147Z",
+ "generado": "2026-12-13T17:35:39.214Z",
  "errores": [
   "Parlamento: https://www.legebiltzarra.eus/portal/es/parlamentarios-y-organos/parlamentarios: fetch failed",
   "Diputación Foral de Bizkaia: sólo 0 diputados",
@@ -7179,7 +7179,7 @@
     "email": null
    }
   ],
-  "actualizado": "2026-12-13T15:47:05.551Z"
+  "actualizado": "2026-12-13T17:34:25.205Z"
  },
  "forales": {
   "territorios": [
@@ -7190,14 +7190,14 @@
     "fuente": "https://www.gipuzkoa.eus/es/diputacion",
     "departamentos": [
      {
-      "nombre": "Sostenibilidad",
-      "descripcion": "El departamento de Sostenibilidad tiene como objetivo impulsar políticas transversales en todos los sectores para acelerar la transformación ecológica, digital y demográfica, desde el equilibrio de las tres componentes de la sostenibilidad: la social, la económica y la medioambiental. Avanzar hacia una economía verde es la obligación ética y de solidaridad que nos hemos impuesto desde el Departamento de Sostenibilidad. No sólo para salvaguardar el futuro del planeta sino también como una oportunidad económica de futuro, de crecimiento y de empleo. Para ello, buscaremos constantemente las buenas prácticas, las sinergias y la cooperación entre empresas e instituciones. Colaboraremos con todos los sectores de la sociedad para implementar políticas de sostenibilidad y transformar nuestro modelo socioeconómico. Necesitamos avanzar hacia una economía más circular y menos contaminante, apostar por las energías renovables, priorizar la calidad de vida de nuestra ciudadanía y optar siempre por minimizar las desigualdades sociales. Solo así avanzaremos hacia una sociedad más justa, más democrática y más sostenible.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
-     },
-     {
       "nombre": "Área de la Diputada General",
       "descripcion": "Nuestro compromiso es extender la gobernanza colaborativa en todo el territorio, a todos los niveles, con el objetivo de impulsar una Gipuzkoa colaborativa que avanza hacia el futuro. Construir un territorio cohesionado que, poniendo a las personas en el centro, garantice el bienestar integral de la ciudadanía, con una economía competitiva, que ponga límite a las desigualdades, integrador y sostenible. Para ello, el área de la diputada general se divide en cinco direcciones: Igualdad Lingüística, Igualdad de Mujeres y Hombres, Derechos Humanos y Cultura Democrática, Estrategia, y Comunicación. Queremos que Gipuzkoa sea un referente a nivel europeo en políticas públicas contra las desigualdades, tanto desde el punto de vista del género como desde el lingüístico. Un territorio diverso e inclusivo que refuerce la memoria y la convivencia basada en los Derechos Humanos. También tenemos como reto transformar las formas de gobernanza potenciando la participación ciudadana en el desarrollo de políticas públicas a medio y largo plazo, así como fomentando la comunicación directa.",
       "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
+      "nombre": "Sostenibilidad",
+      "descripcion": "El departamento de Sostenibilidad tiene como objetivo impulsar políticas transversales en todos los sectores para acelerar la transformación ecológica, digital y demográfica, desde el equilibrio de las tres componentes de la sostenibilidad: la social, la económica y la medioambiental. Avanzar hacia una economía verde es la obligación ética y de solidaridad que nos hemos impuesto desde el Departamento de Sostenibilidad. No sólo para salvaguardar el futuro del planeta sino también como una oportunidad económica de futuro, de crecimiento y de empleo. Para ello, buscaremos constantemente las buenas prácticas, las sinergias y la cooperación entre empresas e instituciones. Colaboraremos con todos los sectores de la sociedad para implementar políticas de sostenibilidad y transformar nuestro modelo socioeconómico. Necesitamos avanzar hacia una economía más circular y menos contaminante, apostar por las energías renovables, priorizar la calidad de vida de nuestra ciudadanía y optar siempre por minimizar las desigualdades sociales. Solo así avanzaremos hacia una sociedad más justa, más democrática y más sostenible.",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
      },
      {
       "nombre": "Cuidados y Políticas Sociales",
@@ -7241,50 +7241,6 @@
      }
     ],
     "cargos": [
-     {
-      "id": "gip-sostenibilidad",
-      "nombre": "José Ignacio Asensio",
-      "cargo": "Diputado de Sostenibilidad",
-      "nivel": "diputado",
-      "departamento": "Sostenibilidad",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Jose_Ignacio_Asensio_silueta.png/644fc6a1-4cef-841f-a2e8-ff9e2c2fb375?t=1781505048623",
-      "bio": "Nací en 1966. Soy tolosarra y euskaldun. Estudié Ciencias Económicas y Empresariales y tengo un máster en gestión de empresas y en finanzas públicas. Durante el mandato del Lehendakari Patxi Lopez fui Director General de Eusko Trenbideak. También he sido profesor en la Universidad de Zaragoza, aunque la mayor parte de mi vida laboral ha transcurrido en la empresa privada. Desde 2011 soy concejal en Tolosa por el por el Partido Socialista, una actividad que me permite el contacto con la realidad cotidiana de mi pueblo. Actualmente, soy el Diputado de Sostenibilidad de la Diputación Foral de Gipuzkoa.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/Jose+Ignacio+Asensio+%28es%29.pdf/110d6efa-6e82-b6a1-9954-8d36b227bdea?t=1695283698880",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
-     },
-     {
-      "id": "gip-monica-pedreira",
-      "nombre": "Mónica Pedreira",
-      "cargo": "Directora de Transición Ecológica",
-      "nivel": "director",
-      "departamento": "Sostenibilidad",
-      "foto": null,
-      "funciones": "Área dedicada a liderar la propuesta y ejecución de la política foral en materia de lucha contra el cambio climático y sostenibilidad energética.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/Monica_+Pedreira_es.pdf/24399f81-056e-a16b-4810-708e240bf323?t=1692359599502",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
-     },
-     {
-      "id": "gip-gloria-vazquez",
-      "nombre": "Gloria Vazquez",
-      "cargo": "Directora de Administración Ambiental",
-      "nivel": "director",
-      "departamento": "Sostenibilidad",
-      "foto": null,
-      "funciones": "Área dedicada a la protección del medio ambiente mediante la aplicación del marco normativo vigente en la implantación de usos y actividades en el territorio y el impulso de instrumentos voluntarios de mejora ambiental.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/CV_Gloria_Vazquez_cas.pdf",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
-     },
-     {
-      "id": "gip-ernesto-martinez-de-cabredo",
-      "nombre": "Ernesto Martínez de Cabredo",
-      "cargo": "Director de Obras Hidráulicas",
-      "nivel": "director",
-      "departamento": "Sostenibilidad",
-      "foto": null,
-      "funciones": "Área dedicada a completar la red de saneamiento de aguas residuales y abastecimiento de agua potable, la renovación y modernización de las estaciones de aforo y la recuperación morfológica y ambiental de los ecosistemas acuáticos.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/2024_10_21_Ernesto_Martinez_de_Cabredo%28es%29.pdf/9fdeb0a7-36df-d1c6-4c9e-53ecf6ef3ea7?t=1743155533313",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
-     },
      {
       "id": "gip-area-de-la-diputada-general",
       "nombre": "Eider Mendoza",
@@ -7350,6 +7306,50 @@
       "funciones": "Es objeto de Órgano promover tanto en la sociedad guipuzcoana como en la administración foral la igualdad de hombres y mujeres.",
       "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/2023_09_18_Nerea_+Isasi+%28es%29.pdf/aad7d999-207d-9d1e-45af-d85fef8b103c?t=1695109834802",
       "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
+      "id": "gip-sostenibilidad",
+      "nombre": "José Ignacio Asensio",
+      "cargo": "Diputado de Sostenibilidad",
+      "nivel": "diputado",
+      "departamento": "Sostenibilidad",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Jose_Ignacio_Asensio_silueta.png/644fc6a1-4cef-841f-a2e8-ff9e2c2fb375?t=1781505048623",
+      "bio": "Nací en 1966. Soy tolosarra y euskaldun. Estudié Ciencias Económicas y Empresariales y tengo un máster en gestión de empresas y en finanzas públicas. Durante el mandato del Lehendakari Patxi Lopez fui Director General de Eusko Trenbideak. También he sido profesor en la Universidad de Zaragoza, aunque la mayor parte de mi vida laboral ha transcurrido en la empresa privada. Desde 2011 soy concejal en Tolosa por el por el Partido Socialista, una actividad que me permite el contacto con la realidad cotidiana de mi pueblo. Actualmente, soy el Diputado de Sostenibilidad de la Diputación Foral de Gipuzkoa.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/Jose+Ignacio+Asensio+%28es%29.pdf/110d6efa-6e82-b6a1-9954-8d36b227bdea?t=1695283698880",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
+     },
+     {
+      "id": "gip-monica-pedreira",
+      "nombre": "Mónica Pedreira",
+      "cargo": "Directora de Transición Ecológica",
+      "nivel": "director",
+      "departamento": "Sostenibilidad",
+      "foto": null,
+      "funciones": "Área dedicada a liderar la propuesta y ejecución de la política foral en materia de lucha contra el cambio climático y sostenibilidad energética.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/Monica_+Pedreira_es.pdf/24399f81-056e-a16b-4810-708e240bf323?t=1692359599502",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
+     },
+     {
+      "id": "gip-gloria-vazquez",
+      "nombre": "Gloria Vazquez",
+      "cargo": "Directora de Administración Ambiental",
+      "nivel": "director",
+      "departamento": "Sostenibilidad",
+      "foto": null,
+      "funciones": "Área dedicada a la protección del medio ambiente mediante la aplicación del marco normativo vigente en la implantación de usos y actividades en el territorio y el impulso de instrumentos voluntarios de mejora ambiental.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/CV_Gloria_Vazquez_cas.pdf",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
+     },
+     {
+      "id": "gip-ernesto-martinez-de-cabredo",
+      "nombre": "Ernesto Martínez de Cabredo",
+      "cargo": "Director de Obras Hidráulicas",
+      "nivel": "director",
+      "departamento": "Sostenibilidad",
+      "foto": null,
+      "funciones": "Área dedicada a completar la red de saneamiento de aguas residuales y abastecimiento de agua potable, la renovación y modernización de las estaciones de aforo y la recuperación morfológica y ambiental de los ecosistemas acuáticos.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/2024_10_21_Ernesto_Martinez_de_Cabredo%28es%29.pdf/9fdeb0a7-36df-d1c6-4c9e-53ecf6ef3ea7?t=1743155533313",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
      },
      {
       "id": "gip-cuidados-politicas-sociales",
@@ -7737,7 +7737,7 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/cultura-cooperacion-juventud-y-deportes"
      }
     ],
-    "actualizado": "2026-12-13T15:47:19.986Z"
+    "actualizado": "2026-12-13T17:34:32.332Z"
    },
    {
     "id": "bizkaia",
@@ -8488,7 +8488,7 @@
      "gv-777",
      "gv-857"
     ],
-    "comprobado": "2026-12-13T15:47:27.460Z"
+    "comprobado": "2026-12-13T17:34:39.315Z"
    },
    {
     "id": "innobasque",
@@ -8508,7 +8508,7 @@
     "imagen": null,
     "icono": "https://www.innobasque.eus/wp-content/uploads/2025/12/cropped-favicon-innobasque.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:27.774Z"
+    "comprobado": "2026-12-13T17:34:39.859Z"
    },
    {
     "id": "brta",
@@ -8531,7 +8531,7 @@
     "responsables": [
      "gv-567"
     ],
-    "comprobado": "2026-12-13T15:47:27.636Z"
+    "comprobado": "2026-12-13T17:34:39.986Z"
    },
    {
     "id": "ikerbasque",
@@ -8551,7 +8551,7 @@
     "imagen": null,
     "icono": "https://www.ikerbasque.net/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:27.019Z"
+    "comprobado": "2026-12-13T17:34:39.032Z"
    },
    {
     "id": "eve",
@@ -8568,13 +8568,13 @@
     "descripcion": "Agencia energética del Gobierno Vasco: impulsa la transición energética, las renovables y la eficiencia energética.",
     "online": true,
     "titulo": "EVE – Energiaren Euskal Erakundea – Ente Vasco de la Energía",
-    "descripcionWeb": "@media screen and (min-width:0px){ #slider-1797176848-eabfcd { height : 100vh ;} }#slider-29456 *:not(.cb-slider__link-btn) { color : rgba(255,255,255,1);} #slider-29456 .cb-slider__bg > [id^=",
+    "descripcionWeb": "@media screen and (min-width:0px){ #slider-1797183280-cfaebd { height : 100vh ;} }#slider-29456 *:not(.cb-slider__link-btn) { color : rgba(255,255,255,1);} #slider-29456 .cb-slider__bg > [id^=",
     "imagen": "https://www.eve.eus/assets/themes/core-base-child/assets/images/opengraph_image.jpg",
     "icono": "https://www.eve.eus/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [
      "gv-564"
     ],
-    "comprobado": "2026-12-13T15:47:29.149Z"
+    "comprobado": "2026-12-13T17:34:41.259Z"
    },
    {
     "id": "ihobe",
@@ -8596,7 +8596,7 @@
     "responsables": [
      "gv-502"
     ],
-    "comprobado": "2026-12-13T15:47:28.629Z"
+    "comprobado": "2026-12-13T17:34:40.711Z"
    },
    {
     "id": "basquetrade",
@@ -8616,7 +8616,7 @@
     "imagen": "https://basquetrade.spri.eus//wp-content/uploads/2025/01/banner-home-servicios-min.jpg",
     "icono": "https://basquetrade.spri.eus//wp-content/uploads/2024/05/cropped-favicon-270x270-1.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:29.331Z"
+    "comprobado": "2026-12-13T17:34:41.105Z"
    },
    {
     "id": "bcsc",
@@ -8638,7 +8638,7 @@
     "responsables": [
      "gv-671"
     ],
-    "comprobado": "2026-12-13T15:47:29.278Z"
+    "comprobado": "2026-12-13T17:34:41.188Z"
    },
    {
     "id": "lanbide",
@@ -8665,7 +8665,7 @@
      "gv-620",
      "gv-785"
     ],
-    "comprobado": "2026-12-13T15:47:29.273Z"
+    "comprobado": "2026-12-13T17:34:41.288Z"
    },
    {
     "id": "bioef",
@@ -8685,7 +8685,7 @@
     "imagen": "https://www.bioef.eus/wp-content/uploads/2023/09/BIOEF_180x180.png",
     "icono": "https://www.bioef.eus/wp-content/themes/etg-bioef/img/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:31.875Z"
+    "comprobado": "2026-12-13T17:34:44.100Z"
    },
    {
     "id": "pte",
@@ -8707,7 +8707,7 @@
     "responsables": [
      "gv-199"
     ],
-    "comprobado": "2026-12-13T15:47:29.732Z"
+    "comprobado": "2026-12-13T17:34:41.708Z"
    },
    {
     "id": "adinberri",
@@ -8727,7 +8727,7 @@
     "imagen": "https://www.adinberri.eus/documents/98427/2138366/og_image.png/caef211e-214b-a65a-0107-7b8c4fafb486",
     "icono": "https://www.adinberri.eus/o/dleentitateak-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:32.435Z"
+    "comprobado": "2026-12-13T17:34:44.319Z"
    },
    {
     "id": "beaz",
@@ -8747,7 +8747,7 @@
     "imagen": null,
     "icono": "https://beaz.bizkaia.eus/wp-content/uploads/2023/10/cropped-android-chrome-512x512-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:30.256Z"
+    "comprobado": "2026-12-13T17:34:42.152Z"
    },
    {
     "id": "bizkaiatalent",
@@ -8763,7 +8763,7 @@
     "descripcion": "Atrae, retiene y conecta personas altamente cualificadas con empresas y centros de Euskadi.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:31.258Z"
+    "comprobado": "2026-12-13T17:34:43.322Z"
    },
    {
     "id": "dfg",
@@ -8781,7 +8781,7 @@
     "imagen": "https://www.gipuzkoa.eus/documents/20933/2104259/og_image.png/4479ed33-ed27-4b2d-9401-1ac302eced42",
     "icono": "https://www.gipuzkoa.eus/o/DGN-gipuzkoa2021-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:32.812Z"
+    "comprobado": "2026-12-13T17:34:44.199Z"
    },
    {
     "id": "dfb",
@@ -8799,7 +8799,7 @@
     "imagen": null,
     "icono": "data:;base64,iVBORw0KGgo=",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:30.822Z"
+    "comprobado": "2026-12-13T17:34:42.818Z"
    },
    {
     "id": "dfa",
@@ -8817,7 +8817,7 @@
     "imagen": null,
     "icono": "https://web.araba.eus/documents/1247685/1249564/favicon.ico/b73fc156-f981-e28d-3e5a-f0ad7ff81cfd",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:33.345Z"
+    "comprobado": "2026-12-13T17:34:44.898Z"
    },
    {
     "id": "durangaldea",
@@ -8831,7 +8831,7 @@
     "descripcion": "Agencia de desarrollo de la Mancomunidad de Durangaldea. Atiende a personas desempleadas, promueve nuevas empresas e impulsa el tejido empresarial de Abadiño, Atxondo, Berriz, Durango, Elorrio, Garai, Iurreta, Izurtza, Mañaria y Zaldibar.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:53.023Z"
+    "comprobado": "2026-12-13T17:35:05.105Z"
    },
    {
     "id": "egaz",
@@ -8845,7 +8845,7 @@
     "descripcion": "Iniciativa de los ayuntamientos de Derio, Larrabetzu, Lezama, Loiu, Sondika y Zamudio para impulsar el empleo, el tejido empresarial y las infraestructuras económicas de Txorierri.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:34.343Z"
+    "comprobado": "2026-12-13T17:34:46.226Z"
    },
    {
     "id": "enkarterri",
@@ -8863,7 +8863,7 @@
     "imagen": "http://www.behargintza-enkarterri.net/wp-content/uploads/2018/02/logo-behargintza-enkartur.jpg",
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:33.068Z"
+    "comprobado": "2026-12-13T17:34:45.119Z"
    },
    {
     "id": "meatzaldea",
@@ -8881,7 +8881,7 @@
     "imagen": null,
     "icono": "https://behargintza-zm.com/wp-content/uploads/2022/04/cropped-mbfavicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:33.538Z"
+    "comprobado": "2026-12-13T17:34:45.172Z"
    },
    {
     "id": "mungialde",
@@ -8899,7 +8899,7 @@
     "imagen": null,
     "icono": "https://www.mungialdeko-behargintza.com/documents/224217/61db4930-b7ee-e10a-e271-6c6b13d25a7e",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:34.847Z"
+    "comprobado": "2026-12-13T17:34:45.951Z"
    },
    {
     "id": "leartibai",
@@ -8917,7 +8917,7 @@
     "imagen": null,
     "icono": "https://leartibaifundazioa.eus/wp-content/uploads/2022/02/cropped-leartibai_favicon-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:34.809Z"
+    "comprobado": "2026-12-13T17:34:46.595Z"
    },
    {
     "id": "urkobe",
@@ -8931,7 +8931,7 @@
     "descripcion": "Promueve el empleo, el emprendimiento y la economía local en Barrika, Berango, Gorliz, Lemoiz, Plentzia, Sopela y Urduliz. Gestiona una incubadora de empresas en Urduliz.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:37.513Z"
+    "comprobado": "2026-12-13T17:34:48.232Z"
    },
    {
     "id": "behargintzabasauri",
@@ -8949,7 +8949,7 @@
     "imagen": "https://behargintza.eus/wp-content/uploads/2020/07/boton-castellano.jpg",
     "icono": "https://behargintza.eus/wp-content/themes/behargintza/assets/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:35.408Z"
+    "comprobado": "2026-12-13T17:34:46.639Z"
    },
    {
     "id": "beterri",
@@ -8967,7 +8967,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:36.235Z"
+    "comprobado": "2026-12-13T17:34:47.716Z"
    },
    {
     "id": "bidasoa",
@@ -8985,7 +8985,7 @@
     "imagen": null,
     "icono": "https://www.bidasoa-activa.com/wp-content/themes/bidasoa-activa/assets/img/favicon.svg?ver=1795145859",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:37.568Z"
+    "comprobado": "2026-12-13T17:34:48.844Z"
    },
    {
     "id": "debagoiena",
@@ -9003,7 +9003,7 @@
     "imagen": null,
     "icono": "https://www.debagoiena.eus/sites/default/files/favicon32_0.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:35.794Z"
+    "comprobado": "2026-12-13T17:34:47.623Z"
    },
    {
     "id": "debegesa",
@@ -9021,7 +9021,7 @@
     "imagen": null,
     "icono": "https://www.debegesa.eus/wp-content/uploads/2023/04/cropped-Diseno-sin-titulo-5-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:37.138Z"
+    "comprobado": "2026-12-13T17:34:48.411Z"
    },
    {
     "id": "goieki",
@@ -9039,7 +9039,7 @@
     "imagen": "https://www.goierri.eus/images/logo-new.png",
     "icono": "https://www.goierri.eus/images/webgunea/favicon.png#2",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:37.469Z"
+    "comprobado": "2026-12-13T17:34:49.135Z"
    },
    {
     "id": "iraurgi",
@@ -9057,7 +9057,7 @@
     "imagen": null,
     "icono": "https://iraurgiberritzen.eus/wp-content/uploads/2024/01/cropped-IRAURGI-BERRITZEN-ikonoa-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:38.559Z"
+    "comprobado": "2026-12-13T17:34:49.350Z"
    },
    {
     "id": "oarsoaldea",
@@ -9075,7 +9075,7 @@
     "imagen": null,
     "icono": "https://www.oarsoaldea.eus/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:38.380Z"
+    "comprobado": "2026-12-13T17:34:49.416Z"
    },
    {
     "id": "tolosaldea",
@@ -9093,7 +9093,7 @@
     "imagen": null,
     "icono": "https://www.tolosaldeagaratzen.eus/wp-content/themes/tolosaldeagaratzen/images/fav/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:40.609Z"
+    "comprobado": "2026-12-13T17:34:51.330Z"
    },
    {
     "id": "uggasa",
@@ -9111,7 +9111,7 @@
     "imagen": null,
     "icono": "https://uggasa.eus/wp-content/uploads/2019/10/favicon_uggasa-1.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:41.596Z"
+    "comprobado": "2026-12-13T17:34:53.269Z"
    },
    {
     "id": "urolakosta",
@@ -9125,7 +9125,7 @@
     "descripcion": "Agencia de la Mancomunidad de Urola Kosta, que agrupa a municipios de la costa guipuzcoana como Zarautz, Zumaia, Orio, Getaria y Aia. Impulsa el empleo, la empresa y el turismo de la comarca.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:41.031Z"
+    "comprobado": "2026-12-13T17:34:52.374Z"
    },
    {
     "id": "anana",
@@ -9143,7 +9143,7 @@
     "imagen": null,
     "icono": "https://www.cuadrilladeanana.eus/wp-content/uploads/2020/12/Logoflotante.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:40.666Z"
+    "comprobado": "2026-12-13T17:34:51.108Z"
    },
    {
     "id": "ehu",
@@ -9161,7 +9161,7 @@
     "imagen": null,
     "icono": "https://www.ehu.eus/o/upv-theme-favicon/favicon.9d3ee45a513720fc21ff9243d43a004e3625af5d.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:41.578Z"
+    "comprobado": "2026-12-13T17:34:52.318Z"
    },
    {
     "id": "mu",
@@ -9179,7 +9179,7 @@
     "imagen": null,
     "icono": "https://www.mondragon.edu/documents/20182/20814/favicon-180.ico/",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:42.524Z"
+    "comprobado": "2026-12-13T17:34:55.706Z"
    },
    {
     "id": "deusto",
@@ -9193,7 +9193,7 @@
     "descripcion": "Universidad jesuita con campus en Bilbao y Donostia, referente en ciencias sociales, empresa (Deusto Business School), derecho e ingeniería.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:42.560Z"
+    "comprobado": "2026-12-13T17:34:53.532Z"
    },
    {
     "id": "tecnun",
@@ -9211,7 +9211,7 @@
     "imagen": null,
     "icono": "https://tecnun.unav.edu/o/masteres-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:41.823Z"
+    "comprobado": "2026-12-13T17:34:53.445Z"
    },
    {
     "id": "orkestra",
@@ -9231,7 +9231,7 @@
     "imagen": "https://www.orkestra.deusto.es/images/orkestra-instituto-vasco-competitividad.png",
     "icono": "https://www.orkestra.deusto.es/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:42.950Z"
+    "comprobado": "2026-12-13T17:34:54.541Z"
    },
    {
     "id": "bculinary",
@@ -9249,7 +9249,7 @@
     "imagen": "https://www.bculinary.com/public_images/bculinary_fb.png",
     "icono": "https://www.bculinary.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:43.726Z"
+    "comprobado": "2026-12-13T17:34:55.214Z"
    },
    {
     "id": "euskampus",
@@ -9267,7 +9267,7 @@
     "imagen": null,
     "icono": "https://www.euskampus.eus/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:43.419Z"
+    "comprobado": "2026-12-13T17:34:55.384Z"
    },
    {
     "id": "cicbiogune",
@@ -9281,7 +9281,7 @@
     "descripcion": "Investigación biomédica en biología estructural, metabolismo y enfermedades, con foco en la traslación a la clínica.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:44.956Z"
+    "comprobado": "2026-12-13T17:34:56.261Z"
    },
    {
     "id": "cicbiomagune",
@@ -9299,7 +9299,7 @@
     "imagen": null,
     "icono": "https://www.cicbiomagune.es/sites/default/files/logo_biomagune.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:43.693Z"
+    "comprobado": "2026-12-13T17:34:55.956Z"
    },
    {
     "id": "nanogune",
@@ -9317,7 +9317,7 @@
     "imagen": null,
     "icono": "https://www.nanogune.eu/sites/default/files/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:45.087Z"
+    "comprobado": "2026-12-13T17:34:57.071Z"
    },
    {
     "id": "energigune",
@@ -9335,7 +9335,7 @@
     "imagen": "https://cicenergigune.com/media/images/rrss-fallback-image.png",
     "icono": "https://cicenergigune.com/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:46.792Z"
+    "comprobado": "2026-12-13T17:34:58.648Z"
    },
    {
     "id": "bcam",
@@ -9353,7 +9353,7 @@
     "imagen": null,
     "icono": "https://www.bcamath.org/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:45.241Z"
+    "comprobado": "2026-12-13T17:34:57.459Z"
    },
    {
     "id": "bcbl",
@@ -9371,7 +9371,7 @@
     "imagen": null,
     "icono": "https://www.bcbl.eu/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:45.679Z"
+    "comprobado": "2026-12-13T17:34:57.630Z"
    },
    {
     "id": "bc3",
@@ -9389,7 +9389,7 @@
     "imagen": null,
     "icono": "https://www.bc3research.org/wp-content/uploads/2025/04/bc3_icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:46.284Z"
+    "comprobado": "2026-12-13T17:34:57.596Z"
    },
    {
     "id": "dipc",
@@ -9407,7 +9407,7 @@
     "imagen": "https://dipc.ehu.eus/@@site-logo/dipc-logo.png",
     "icono": "https://dipc.ehu.eus/++theme++dipc-theme/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:47.673Z"
+    "comprobado": "2026-12-13T17:35:00.254Z"
    },
    {
     "id": "achucarro",
@@ -9425,7 +9425,7 @@
     "imagen": "https://www.achucarro.org/wp-content/uploads/2022/06/publications_icon.png",
     "icono": "https://www.achucarro.org/wp-content/uploads/2022/01/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:48.155Z"
+    "comprobado": "2026-12-13T17:35:00.234Z"
    },
    {
     "id": "biofisika",
@@ -9443,7 +9443,7 @@
     "imagen": null,
     "icono": "https://www.biofisika.org/sites/default/files/favicon_1.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:47.242Z"
+    "comprobado": "2026-12-13T17:34:59.197Z"
    },
    {
     "id": "polymat",
@@ -9461,7 +9461,7 @@
     "imagen": null,
     "icono": "https://polymat.adibide.eus/site/files/2026/01/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:49.797Z"
+    "comprobado": "2026-12-13T17:35:01.488Z"
    },
    {
     "id": "bcmaterials",
@@ -9479,7 +9479,7 @@
     "imagen": null,
     "icono": "https://www.bcmaterials.net/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:48.867Z"
+    "comprobado": "2026-12-13T17:35:00.580Z"
    },
    {
     "id": "biogipuzkoa",
@@ -9499,7 +9499,7 @@
     "imagen": "https://bio-gipuzkoa.eus/wp-content/uploads/2025/02/BIOGIPUZKOA_logo-web_horizontal1.png",
     "icono": "https://bio-gipuzkoa.eus/wp-content/uploads/2025/03/cropped-bio-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:48.326Z"
+    "comprobado": "2026-12-13T17:35:06.017Z"
    },
    {
     "id": "biobizkaia",
@@ -9519,7 +9519,7 @@
     "imagen": "https://bio-bizkaia.eus/documents/20121/87668/vlcsnap-2020-12-17-12h20m23s690.png/5224bc9b-4b82-adf2-9f66-ef7365d8431b?version=1.0&t=1615544163236&imagePreview=1",
     "icono": "https://bio-bizkaia.eus/o/classic-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:50.700Z"
+    "comprobado": "2026-12-13T17:35:03.353Z"
    },
    {
     "id": "bioaraba",
@@ -9535,7 +9535,7 @@
     "descripcion": "Instituto de investigación sanitaria de Araba, vinculado a Osakidetza y la UPV/EHU.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:50.799Z"
+    "comprobado": "2026-12-13T17:35:02.925Z"
    },
    {
     "id": "biosistemak",
@@ -9555,7 +9555,7 @@
     "imagen": "https://www.bio-sistemak.eus/wp-content/uploads/2025/12/biosistemak-logoyoast.png",
     "icono": "https://www.bio-sistemak.eus/wp-content/uploads/2023/09/BIO_FAVICON_16x16.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:50.086Z"
+    "comprobado": "2026-12-13T17:35:02.437Z"
    },
    {
     "id": "tecnalia",
@@ -9573,7 +9573,7 @@
     "imagen": "https://www.tecnalia.com/fixtures/opengraph.jpg",
     "icono": "https://www.tecnalia.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:49.800Z"
+    "comprobado": "2026-12-13T17:35:02.381Z"
    },
    {
     "id": "ikerlan",
@@ -9591,7 +9591,7 @@
     "imagen": "https://www.ikerlan.es/sites/default/files/styles/breakpoint_769/public/2023-12/Ikerlan-home-unete-al-equipo.jpg",
     "icono": "https://www.ikerlan.es/themes/custom/ikerlan/react/dist/favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:50.637Z"
+    "comprobado": "2026-12-13T17:35:03.142Z"
    },
    {
     "id": "vicomtech",
@@ -9609,7 +9609,7 @@
     "imagen": "https://www.vicomtech.org/dist/img/meta-tag-images/og_image.png",
     "icono": "https://www.vicomtech.org/dist/img/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:51.058Z"
+    "comprobado": "2026-12-13T17:35:03.626Z"
    },
    {
     "id": "ceit",
@@ -9627,7 +9627,7 @@
     "imagen": null,
     "icono": "https://www.ceit.es/documents/24233193/37513955/faviconCeit.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:50.611Z"
+    "comprobado": "2026-12-13T17:35:03.600Z"
    },
    {
     "id": "tekniker",
@@ -9645,7 +9645,7 @@
     "imagen": null,
     "icono": "https://www.tekniker.es/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:52.534Z"
+    "comprobado": "2026-12-13T17:35:05.048Z"
    },
    {
     "id": "azterlan",
@@ -9663,7 +9663,7 @@
     "imagen": "https://www.azterlan.es/wp-content/uploads/2021/12/AluQ_calida-mealurgica.png",
     "icono": "https://www.azterlan.es/wp-content/uploads/2022/05/cropped-A-icono-azterlan-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:56.383Z"
+    "comprobado": "2026-12-13T17:35:09.430Z"
    },
    {
     "id": "gaiker",
@@ -9681,7 +9681,7 @@
     "imagen": "https://www.gaiker.es/wp-content/uploads/2022/10/miguel_romano.jpg",
     "icono": "https://www.gaiker.es/wp-content/uploads/2022/05/cropped-GaikerFavicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:56.078Z"
+    "comprobado": "2026-12-13T17:35:08.748Z"
    },
    {
     "id": "ideko",
@@ -9699,7 +9699,7 @@
     "imagen": null,
     "icono": "https://www.ideko.es/img/IDEKO.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:56.994Z"
+    "comprobado": "2026-12-13T17:35:10.604Z"
    },
    {
     "id": "lortek",
@@ -9717,7 +9717,7 @@
     "imagen": null,
     "icono": "https://www.lortek.es/assets/images/favicon/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:53.171Z"
+    "comprobado": "2026-12-13T17:35:06.228Z"
    },
    {
     "id": "cidetec",
@@ -9735,7 +9735,7 @@
     "imagen": null,
     "icono": "https://cidetec.es/assets/logos-cidetec/logo-cidetec-corporativo-CONTRACT-android-chrome-favicon-512x512.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:53.207Z"
+    "comprobado": "2026-12-13T17:35:05.796Z"
    },
    {
     "id": "azti",
@@ -9755,7 +9755,7 @@
     "imagen": null,
     "icono": "https://www.azti.es/wp-content/themes/azti/images/cropped-AZTI_A-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:55.002Z"
+    "comprobado": "2026-12-13T17:35:07.823Z"
    },
    {
     "id": "neiker",
@@ -9777,7 +9777,7 @@
     "responsables": [
      "gv-811"
     ],
-    "comprobado": "2026-12-13T15:47:55.046Z"
+    "comprobado": "2026-12-13T17:35:08.027Z"
    },
    {
     "id": "bicaraba",
@@ -9797,7 +9797,7 @@
     "imagen": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_4wpz7pqjpb9ehvdmpsxgawv4df/9ab911275f0f5af3d14d3c8873524875_1796899402322.png",
     "icono": "https://bicaraba.eus/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:55.185Z"
+    "comprobado": "2026-12-13T17:35:07.916Z"
    },
    {
     "id": "bicgipuzkoa",
@@ -9817,7 +9817,7 @@
     "imagen": "https://www.bicgipuzkoa.eus/wp-content/uploads/2023/02/fondo-home-1.jpg",
     "icono": "https://www.bicgipuzkoa.eus/wp-content/uploads/2022/11/bic-gipuzkoa-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:57.039Z"
+    "comprobado": "2026-12-13T17:35:09.761Z"
    },
    {
     "id": "bhc",
@@ -9835,7 +9835,7 @@
     "imagen": "https://www.basquehealthcluster.org/assets/themes/core-base-child/assets/images/opengraph_image.jpg",
     "icono": "https://www.basquehealthcluster.org/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:56.836Z"
+    "comprobado": "2026-12-13T17:35:09.977Z"
    },
    {
     "id": "gaia",
@@ -9853,7 +9853,7 @@
     "imagen": "https://gaia.es/web/image/website/4/logo?unique=8b65cfa",
     "icono": "https://gaia.es/web/image/website/4/favicon?unique=8b65cfa",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:56.520Z"
+    "comprobado": "2026-12-13T17:35:09.328Z"
    },
    {
     "id": "acicae",
@@ -9871,7 +9871,7 @@
     "imagen": null,
     "icono": "https://www.acicae.es/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:59.572Z"
+    "comprobado": "2026-12-13T17:35:11.947Z"
    },
    {
     "id": "hegan",
@@ -9889,7 +9889,7 @@
     "imagen": null,
     "icono": "https://www.hegan.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:58.784Z"
+    "comprobado": "2026-12-13T17:35:11.729Z"
    },
    {
     "id": "clusterenergia",
@@ -9903,7 +9903,7 @@
     "descripcion": "Empresas de toda la cadena de valor de la energía: renovables, redes eléctricas, oil & gas e hidrógeno.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:59.337Z"
+    "comprobado": "2026-12-13T17:35:12.211Z"
    },
    {
     "id": "afm",
@@ -9921,7 +9921,7 @@
     "imagen": null,
     "icono": "https://www.afm.es/img/afm.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:58.197Z"
+    "comprobado": "2026-12-13T17:35:11.110Z"
    },
    {
     "id": "basquefood",
@@ -9935,7 +9935,7 @@
     "descripcion": "Clúster de la cadena de valor alimentaria. Su nombre oficial es Asociación Clúster de Alimentación de Euskadi (CLUAE).",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:59.647Z"
+    "comprobado": "2026-12-13T17:35:12.523Z"
    },
    {
     "id": "mlc",
@@ -9953,7 +9953,7 @@
     "imagen": "https://mlcluster.com/wp-content/uploads/2026/03/55168296877_41b29b11f1_b.jpg",
     "icono": "https://mlcluster.com/wp-content/uploads/2021/03/favicon-cluster.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:00.077Z"
+    "comprobado": "2026-12-13T17:35:13.421Z"
    },
    {
     "id": "foromaritimo",
@@ -9971,7 +9971,7 @@
     "imagen": null,
     "icono": "https://foromaritimovasco.com/images/favicons/apple-touch-icon-144x144-precomposed.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:58.973Z"
+    "comprobado": "2026-12-13T17:35:12.071Z"
    },
    {
     "id": "aclima",
@@ -9989,7 +9989,7 @@
     "imagen": null,
     "icono": "https://aclima.eus/wp-content/uploads/cropped-favicon_aclima_512x512-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:47:59.058Z"
+    "comprobado": "2026-12-13T17:35:12.067Z"
    },
    {
     "id": "buildinn",
@@ -10003,7 +10003,7 @@
     "descripcion": "Clúster de toda la cadena de valor de la construcción (antes Eraikune): rehabilitación energética, construcción industrializada, digitalización y sostenibilidad.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:05.519Z"
+    "comprobado": "2026-12-13T17:35:18.274Z"
    },
    {
     "id": "habic",
@@ -10021,7 +10021,7 @@
     "imagen": null,
     "icono": "https://habic.eus/wp-content/uploads/2024/03/habic-favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:00.760Z"
+    "comprobado": "2026-12-13T17:35:14.190Z"
    },
    {
     "id": "cluspap",
@@ -10039,7 +10039,7 @@
     "imagen": "https://clusterpapel.com/wp-content/uploads/2026/09/Boton-Web-330.png",
     "icono": "https://clusterpapel.com/wp-content/uploads/2021/05/cluster-fav-300x300.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:01.288Z"
+    "comprobado": "2026-12-13T17:35:14.914Z"
    },
    {
     "id": "siderex",
@@ -10057,7 +10057,7 @@
     "imagen": "https://www.siderex.es/uploads/2024/11/siderex-og.jpg",
     "icono": "https://www.siderex.es/themes/siderex/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:01.484Z"
+    "comprobado": "2026-12-13T17:35:14.877Z"
    },
    {
     "id": "fundicionforja",
@@ -10075,7 +10075,7 @@
     "imagen": null,
     "icono": "https://feaf.es/wp-content/uploads/2025/11/cropped-FEAF_favicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:01.440Z"
+    "comprobado": "2026-12-13T17:35:14.380Z"
    },
    {
     "id": "mafex",
@@ -10093,7 +10093,7 @@
     "imagen": null,
     "icono": "https://mafex.es/wp-content/uploads/fbrfg/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:03.708Z"
+    "comprobado": "2026-12-13T17:35:16.898Z"
    },
    {
     "id": "uniport",
@@ -10111,7 +10111,7 @@
     "imagen": null,
     "icono": "https://www.uniportbilbao.es/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:02.905Z"
+    "comprobado": "2026-12-13T17:35:15.693Z"
    },
    {
     "id": "cybasque",
@@ -10129,7 +10129,7 @@
     "imagen": "https://www.cybasque.eus/web/image/website/5/logo?unique=20366e6",
     "icono": "https://www.cybasque.eus/web/image/website/5/favicon?unique=20366e6",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:02.781Z"
+    "comprobado": "2026-12-13T17:35:16.703Z"
    },
    {
     "id": "langune",
@@ -10147,7 +10147,7 @@
     "imagen": "https://www.langune.eus/@@site-logo/logo.png",
     "icono": "https://www.langune.eus/++theme++langune-theme/img/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:03.558Z"
+    "comprobado": "2026-12-13T17:35:16.766Z"
    },
    {
     "id": "eskuin",
@@ -10165,7 +10165,7 @@
     "imagen": null,
     "icono": "https://www.eskuin.com/img/afm.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:03.375Z"
+    "comprobado": "2026-12-13T17:35:16.400Z"
    },
    {
     "id": "mondragon",
@@ -10183,7 +10183,7 @@
     "imagen": "https://www.mondragon-corporation.com/wp-content/uploads/2020/05/cropped-logo_out_es_.png",
     "icono": "https://www.mondragon-corporation.com/wp-content/uploads/2019/05/cropped-cropped-logo-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:04.031Z"
+    "comprobado": "2026-12-13T17:35:16.935Z"
    },
    {
     "id": "confebask",
@@ -10201,7 +10201,7 @@
     "imagen": null,
     "icono": "https://www.confebask.eus/sites/default/files/7008Confebask_favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:04.215Z"
+    "comprobado": "2026-12-13T17:35:17.560Z"
    },
    {
     "id": "adegi",
@@ -10215,7 +10215,7 @@
     "descripcion": "Asociación empresarial de Gipuzkoa.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:25.995Z"
+    "comprobado": "2026-12-13T17:35:39.062Z"
    },
    {
     "id": "cebek",
@@ -10229,7 +10229,7 @@
     "descripcion": "Confederación empresarial de Bizkaia.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:06.470Z"
+    "comprobado": "2026-12-13T17:35:20.265Z"
    },
    {
     "id": "sea",
@@ -10243,7 +10243,7 @@
     "descripcion": "Asociación empresarial de Álava.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:25.995Z"
+    "comprobado": "2026-12-13T17:35:39.062Z"
    },
    {
     "id": "bind40",
@@ -10259,7 +10259,7 @@
     "descripcion": "Programa de aceleración del Gobierno Vasco que conecta startups internacionales con grandes empresas industriales vascas.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:05.793Z"
+    "comprobado": "2026-12-13T17:35:19.052Z"
    },
    {
     "id": "kutxa",
@@ -10277,7 +10277,7 @@
     "imagen": null,
     "icono": "https://kutxafundazioa.eus/themes/custom/kutxa/react/build/kutxa-fundazioa-logo.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:05.759Z"
+    "comprobado": "2026-12-13T17:35:19.019Z"
    },
    {
     "id": "bbk",
@@ -10295,7 +10295,7 @@
     "imagen": "https://www.bbk.eus/wp-content/uploads/2022/09/CursoMUBBK.jpg",
     "icono": "https://www.bbk.eus/wp-content/uploads/2018/10/BBK_IGUAL.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:06.694Z"
+    "comprobado": "2026-12-13T17:35:19.406Z"
    },
    {
     "id": "vital",
@@ -10313,7 +10313,7 @@
     "imagen": "https://www.fundacionvital.eus/themes/fundacionvital/images/fundacion-vital-logo.gif",
     "icono": "https://www.fundacionvital.eus/themes/fundacionvital/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:06.941Z"
+    "comprobado": "2026-12-13T17:35:20.616Z"
    },
    {
     "id": "matia",
@@ -10331,7 +10331,7 @@
     "imagen": null,
     "icono": "https://www.matiafundazioa.eus/sites/default/files/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:07.338Z"
+    "comprobado": "2026-12-13T17:35:20.446Z"
    },
    {
     "id": "konfekoop",
@@ -10349,7 +10349,7 @@
     "imagen": null,
     "icono": "https://konfekoop.coop/wp-content/uploads/2019/09/cropped-ico_logo-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:11.267Z"
+    "comprobado": "2026-12-13T17:35:24.596Z"
    },
    {
     "id": "ede",
@@ -10367,7 +10367,7 @@
     "imagen": "https://edefundazioa.org/wp-content/uploads/2020/05/froga-730x510.jpg",
     "icono": "https://edefundazioa.org/wp-content/uploads/2019/12/152x152.png",
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:07.695Z"
+    "comprobado": "2026-12-13T17:35:21.250Z"
    },
    {
     "id": "sareensarea",
@@ -10381,9 +10381,9 @@
     "descripcion": "Red que agrupa a las organizaciones del tercer sector social vasco.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T15:48:09.468Z"
+    "comprobado": "2026-12-13T17:35:22.828Z"
    }
   ],
-  "actualizado": "2026-12-13T15:48:26.146Z"
+  "actualizado": "2026-12-13T17:35:39.213Z"
  }
 }
