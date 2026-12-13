@@ -325,7 +325,7 @@ const FAMILIAS_TIPO = [
   { id: 'fundaciones', nombre: 'Fundaciones', tipos: ['Fundación pública', 'Fundación foral', 'Fundación universitaria', 'Fundación', 'Fundación (cuidados y envejecimiento)'] },
   { id: 'institutos', nombre: 'Institutos y centros de investigación', tipos: ['BERC – Centro de excelencia', 'CIC – Centro de Investigación Cooperativa', 'Instituto de Investigación Sanitaria (IIS)', 'Instituto de investigación', 'Instituto de investigación en servicios de salud', 'Centro de investigación (CSIC-UPV/EHU)', 'Organización de I+D sanitaria'] },
   { id: 'centrostec', nombre: 'Centros tecnológicos', tipos: ['Centro tecnológico (BRTA)', 'Centro tecnológico sectorial'] },
-  { id: 'gipuzkoa', nombre: 'Centros de referencia de Gipuzkoa', tipos: ['Centro de referencia de Gipuzkoa (fundación foral)', 'Centro de referencia de Gipuzkoa (laboratorio)', 'Centro de referencia de Gipuzkoa (consorcio)', 'Centro de referencia de Gipuzkoa (programa foral)'] },
+  { id: 'gipuzkoa', nombre: 'Centros de referencia de Gipuzkoa', tipos: ['Centro de referencia de Gipuzkoa (fundación foral)', 'Centro de referencia de Gipuzkoa (laboratorio)', 'Centro de referencia de Gipuzkoa (programa foral)'] },
   { id: 'agencias', nombre: 'Agencias', tipos: ['Agencia pública', 'Agencia de innovación (público-privada)', 'Alianza de investigación', 'Agencia foral (BIC Bizkaia)', 'Agencia de desarrollo comarcal'] },
 ];
 const familiaTipo = (valor) => FAMILIAS_TIPO.find((f) => `familia:${f.id}` === valor);
