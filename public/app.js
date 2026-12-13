@@ -329,12 +329,19 @@ const FAMILIAS_TIPO = [
   { id: 'agencias', nombre: 'Agencias', tipos: ['Agencia pública', 'Agencia de innovación (público-privada)', 'Alianza de investigación', 'Agencia foral (BIC Bizkaia)', 'Agencia de desarrollo comarcal'] },
 ];
 const familiaTipo = (valor) => FAMILIAS_TIPO.find((f) => `familia:${f.id}` === valor);
+// Redes a las que pertenece una entidad (campos 'rvcti' y 'brta' del catálogo)
+const REDES = [
+  { id: 'rvcti', nombre: 'Agentes de la RVCTI', es: (a) => !!a.rvcti, grupo: (a) => a.rvcti },
+  { id: 'brta', nombre: 'Miembros de BRTA', es: (a) => !!a.brta, grupo: (a) => a.tipo },
+];
+const redTipo = (valor) => REDES.find((r) => `red:${r.id}` === valor);
 
 function opcionesTipo(tipos) {
   const opcion = (valor, texto) => `<option value="${esc(valor)}" ${S.eTipo === valor ? 'selected' : ''}>${esc(texto)}</option>`;
   const agrupados = new Set(FAMILIAS_TIPO.flatMap((f) => f.tipos));
   const familias = FAMILIAS_TIPO.filter((f) => f.tipos.some((t) => tipos.includes(t))).map((f) => opcion(`familia:${f.id}`, f.nombre)).join('');
-  return familias + tipos.filter((t) => !agrupados.has(t)).map((t) => opcion(t, t)).join('');
+  const redes = REDES.map((r) => opcion(`red:${r.id}`, `${r.nombre} (${S.data.ecosistema.agentes.filter(r.es).length})`)).join('');
+  return `<optgroup label="Redes">${redes}</optgroup><optgroup label="Tipos">` + familias + tipos.filter((t) => !agrupados.has(t)).map((t) => opcion(t, t)).join('') + '</optgroup>';
 }
 
 function renderEcosistema() {
@@ -353,13 +360,16 @@ function renderEcosistema() {
     (S.eHelice || S.eTerr || S.eTipo ? `<button class="chip" data-ereset>Quitar filtros ✕</button>` : '');
 
   const familia = familiaTipo(S.eTipo);
-  const okTipo = (a) => !S.eTipo || (familia ? familia.tipos.includes(a.tipo) : a.tipo === S.eTipo);
+  const red = redTipo(S.eTipo);
+  const okTipo = (a) => !S.eTipo || (red ? red.es(a) : familia ? familia.tipos.includes(a.tipo) : a.tipo === S.eTipo);
   const lista = base.filter((a) => (!S.eTerr || a.territorio === S.eTerr) && okTipo(a) && match(a.nombre, a.siglas, a.tipo, a.descripcion, a.territorio));
   // Al elegir un grupo, las entidades se muestran por subgrupos
-  const html = familia
-    ? familia.tipos
+  const grupos = red ? [...new Set(lista.map(red.grupo))].sort((x, y) => x.localeCompare(y, 'es')) : familia?.tipos;
+  const enGrupo = (a, t) => (red ? red.grupo(a) : a.tipo) === t;
+  const html = grupos
+    ? grupos
         .map((t) => {
-          const items = lista.filter((a) => a.tipo === t);
+          const items = lista.filter((a) => enGrupo(a, t));
           return items.length ? `<section class="dept"><div class="dept-head"><h2>${esc(t)}</h2><span>${items.length} entidad${items.length > 1 ? 'es' : ''}</span></div><div class="grid grid-eco">${items.map(cardEco).join('')}</div></section>` : '';
         })
         .join('')
@@ -392,6 +402,7 @@ function modalEco(a) {
     <div class="m-sec"><h3>Qué es</h3><p>${esc(a.descripcion)}</p></div>
     ${a.descripcionWeb ? `<div class="m-sec"><h3>Cómo se presenta en su web</h3><p>${esc(a.descripcionWeb)}</p></div>` : ''}
     <div class="m-sec"><h3>Papel en la cuádruple hélice</h3><p class="explica">${esc(H.descripcion)}</p></div>
+    ${a.rvcti || a.brta ? `<div class="m-sec"><h3>Redes</h3><ul class="roles">${a.rvcti ? `<li>Agente acreditado de la Red Vasca de Ciencia, Tecnología e Innovación (RVCTI)<small>Categoría: ${esc(a.rvcti)}</small></li>` : ''}${a.brta ? `<li>Miembro de BRTA – Basque Research &amp; Technology Alliance</li>` : ''}</ul></div>` : ''}
     ${a.planes?.length ? `<div class="m-sec"><h3>Plan estratégico</h3><ul class="roles">${a.planes.map((p) => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.titulo)} ↗</a><small>${esc(p.tipo)}${p.tipo === 'Plan estratégico' || p.tipo === 'Estrategia' ? '' : ' (no es un plan estratégico propio)'}</small></li>`).join('')}</ul></div>` : ''}
     ${resp.length ? `<div class="m-sec"><h3>Responsables públicos (Gobierno Vasco)</h3><ul class="roles">${resp.map((c) => `<li><a href="#" data-open="gob:${c.id}">${esc(c.nombre)}</a><small>${esc(c.cargo)}</small></li>`).join('')}</ul></div>` : ''}
     ${a.web ? `<div class="links"><a class="btn primary" href="${esc(a.web)}" target="_blank" rel="noopener">Visitar web ↗</a></div>` : ''}
