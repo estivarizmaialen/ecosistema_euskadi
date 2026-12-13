@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T19:34:24.321Z",
+ "generado": "2026-12-13T19:59:14.061Z",
  "errores": [
   "Parlamento: https://www.legebiltzarra.eus/portal/es/parlamentarios-y-organos/parlamentarios: fetch failed",
   "Diputación Foral de Bizkaia: sólo 0 diputados",
@@ -7179,7 +7179,7 @@
     "email": null
    }
   ],
-  "actualizado": "2026-12-13T19:32:51.717Z"
+  "actualizado": "2026-12-13T19:56:53.401Z"
  },
  "forales": {
   "territorios": [
@@ -7190,9 +7190,9 @@
     "fuente": "https://www.gipuzkoa.eus/es/diputacion",
     "departamentos": [
      {
-      "nombre": "Área de la Diputada General",
-      "descripcion": "Nuestro compromiso es extender la gobernanza colaborativa en todo el territorio, a todos los niveles, con el objetivo de impulsar una Gipuzkoa colaborativa que avanza hacia el futuro. Construir un territorio cohesionado que, poniendo a las personas en el centro, garantice el bienestar integral de la ciudadanía, con una economía competitiva, que ponga límite a las desigualdades, integrador y sostenible. Para ello, el área de la diputada general se divide en cinco direcciones: Igualdad Lingüística, Igualdad de Mujeres y Hombres, Derechos Humanos y Cultura Democrática, Estrategia, y Comunicación. Queremos que Gipuzkoa sea un referente a nivel europeo en políticas públicas contra las desigualdades, tanto desde el punto de vista del género como desde el lingüístico. Un territorio diverso e inclusivo que refuerce la memoria y la convivencia basada en los Derechos Humanos. También tenemos como reto transformar las formas de gobernanza potenciando la participación ciudadana en el desarrollo de políticas públicas a medio y largo plazo, así como fomentando la comunicación directa.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+      "nombre": "Cuidados y Políticas Sociales",
+      "descripcion": "El Departamento de Cuidados y Políticas Sociales pretende cumplir con la responsabilidad pública de la Diputación Foral de Gipuzkoa de garantizar los derechos de la ciudadanía y contribuir así a la mejora de las condiciones de vida de las personas y a la cohesión social en Gipuzkoa, desarrollando esta labor en colaboración con otros agentes sociales. Nuestra labor se sustenta sobre cuatro ejes de actuación: protección a la infancia y adolescencia, inserción social, víctimas de violencia machista y atención a la dependencia, siempre con la persona como eje central de nuestras actuaciones y con la colaboración del voluntariado, muy desarrollado en Gipuzkoa.",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/cuidados-politicas-sociales"
      },
      {
       "nombre": "Sostenibilidad",
@@ -7200,9 +7200,9 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
      },
      {
-      "nombre": "Cuidados y Políticas Sociales",
-      "descripcion": "El Departamento de Cuidados y Políticas Sociales pretende cumplir con la responsabilidad pública de la Diputación Foral de Gipuzkoa de garantizar los derechos de la ciudadanía y contribuir así a la mejora de las condiciones de vida de las personas y a la cohesión social en Gipuzkoa, desarrollando esta labor en colaboración con otros agentes sociales. Nuestra labor se sustenta sobre cuatro ejes de actuación: protección a la infancia y adolescencia, inserción social, víctimas de violencia machista y atención a la dependencia, siempre con la persona como eje central de nuestras actuaciones y con la colaboración del voluntariado, muy desarrollado en Gipuzkoa.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/cuidados-politicas-sociales"
+      "nombre": "Promoción Económica y Proyectos Estratégicos",
+      "descripcion": "El Departamento de Promoción Económica, Turismo y Medio Rural trata de impulsar dos objetivos principales: el desarrollo de la economía de Gipuzkoa y la gestión y la protección del entorno natural. Para ello ponemos en marcha iniciativas que impulsan la innovación y la promoción económica en todos los sectores, entre ellos el primer sector. Además trabajamos para garantizar la gestión y la conservación de los bosques y entornos naturales. Sin olvidar la labor de impulso al dinamismo y a los servicios en los municipios pequeños del territorio.",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
      },
      {
       "nombre": "Gobernanza",
@@ -7210,9 +7210,9 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
      },
      {
-      "nombre": "Promoción Económica y Proyectos Estratégicos",
-      "descripcion": "El Departamento de Promoción Económica, Turismo y Medio Rural trata de impulsar dos objetivos principales: el desarrollo de la economía de Gipuzkoa y la gestión y la protección del entorno natural. Para ello ponemos en marcha iniciativas que impulsan la innovación y la promoción económica en todos los sectores, entre ellos el primer sector. Además trabajamos para garantizar la gestión y la conservación de los bosques y entornos naturales. Sin olvidar la labor de impulso al dinamismo y a los servicios en los municipios pequeños del territorio.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+      "nombre": "Área de la Diputada General",
+      "descripcion": "Nuestro compromiso es extender la gobernanza colaborativa en todo el territorio, a todos los niveles, con el objetivo de impulsar una Gipuzkoa colaborativa que avanza hacia el futuro. Construir un territorio cohesionado que, poniendo a las personas en el centro, garantice el bienestar integral de la ciudadanía, con una economía competitiva, que ponga límite a las desigualdades, integrador y sostenible. Para ello, el área de la diputada general se divide en cinco direcciones: Igualdad Lingüística, Igualdad de Mujeres y Hombres, Derechos Humanos y Cultura Democrática, Estrategia, y Comunicación. Queremos que Gipuzkoa sea un referente a nivel europeo en políticas públicas contra las desigualdades, tanto desde el punto de vista del género como desde el lingüístico. Un territorio diverso e inclusivo que refuerce la memoria y la convivencia basada en los Derechos Humanos. También tenemos como reto transformar las formas de gobernanza potenciando la participación ciudadana en el desarrollo de políticas públicas a medio y largo plazo, así como fomentando la comunicación directa.",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
      },
      {
       "nombre": "Infraestructuras Viarias y Estrategia Territorial",
@@ -7220,137 +7220,27 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/infraestructuras-viarias-y-estrategia-territorial"
      },
      {
-      "nombre": "Hacienda y Finanzas",
-      "descripcion": "El Departamento de Hacienda y Finanzas tiene por objetivo ser una herramienta para la redistribución de riqueza y la promoción económica. Gestionar correctamente los recursos de la Diputación Foral, asegurar la sostenibilidad de los ingresos y reforzar las dinámicas de lucha contra el fraude fiscal guiarán las líneas de trabajo en el día a día del departamento. En el ámbito económico, el área de Hacienda y Finanzas busca ser agente activo para la mejora de la competitividad del territorio y, desde su ámbito, hacer su aportación a la promoción económica.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/hacienda-y-finanzas"
-     },
-     {
       "nombre": "Movilidad, Turismo y Ordenación del Territorio",
       "descripcion": "La Dirección General de Movilidad tiene como objetivos fomentar la movilidad sostenible, el uso del transporte público y la intermodalidad. Fortalece la cohesión, y por lo tanto la igualdad de oportunidades. Además, trabajamos por la optimización y modernización del servicio de autobús interurbano, con el establecimiento de estándares mínimos de calidad y la creación de un servicio integral de información y atención ciudadana para los clientes de Lurraldebus. También nos fijamos como objetivo potenciar los diferentes modos de transporte de la Red Foral como elemento esencial y sostenible de comunicación y conexión del territorio. Por su parte, desde la Dirección General de Ordenación del Territorio tenemos como áreas de actuación la ordenación y la cohesión territorial con el compromiso de conseguir una progresiva regeneración de la bahía de Pasaia. Por lo que respecta al urbanismo, tenemos el objetivo de fomento y supervisión del planeamiento urbanístico y la información territorial. También nos ocupamos de la promoción del Territorio y la gestión del suelo y del patrimonio. Por último, la construcción, rehabilitación y gestión técnica de los edificios de la Diputación Foral. Desde la Dirección de Turismo, buscamos posicionar Gipuzkoa como el referente turístico dentro de Euskadi, a través de políticas, acciones y un liderazgo compartido para afrontar los desafíos que se nos presentan y generar un modelo de turismo resiliente, moderno y competitivo. Un modelo de turismo sostenible y equilibrado que genere empleo y revierta positivamente en la economía del país.",
       "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
      },
      {
-      "nombre": "Cultura, Cooperación, Juventud y Deportes",
-      "descripcion": "La cultura es el sistema de valores que vertebra una sociedad. Es, además, un instrumento de convivencia y palanca de cambio social. Para ello contamos con cuatro grandes áreas: cultura, acercándola a los ciudadanos e impulsando las industrias culturales como fuente de riqueza y empleo; deporte, como instrumento de cohesión e igualdad; y juventud, con el fin de reforzar la presencia social de los jóvenes y aumentar sus opciones; y la cooperación, como pauta de convivencia solidaria entre personas para ayudar a construir un mundo más justo e igualitario.",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/cultura-cooperacion-juventud-y-deportes"
+      "nombre": "Hacienda y Finanzas",
+      "descripcion": "El Departamento de Hacienda y Finanzas tiene por objetivo ser una herramienta para la redistribución de riqueza y la promoción económica. Gestionar correctamente los recursos de la Diputación Foral, asegurar la sostenibilidad de los ingresos y reforzar las dinámicas de lucha contra el fraude fiscal guiarán las líneas de trabajo en el día a día del departamento. En el ámbito económico, el área de Hacienda y Finanzas busca ser agente activo para la mejora de la competitividad del territorio y, desde su ámbito, hacer su aportación a la promoción económica.",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/hacienda-y-finanzas"
      },
      {
       "nombre": "Equilibrio Territorial Verde",
       "descripcion": "El Departamento de Promoción Económica, Turismo y Medio Rural trata de impulsar dos objetivos principales: el desarrollo de la economía de Gipuzkoa y la gestión y la protección del entorno natural. Para ello ponemos en marcha iniciativas que impulsan la innovación y la promoción económica en todos los sectores, entre ellos el primer sector. Además trabajamos para garantizar la gestión y la conservación de los bosques y entornos naturales. Sin olvidar la labor de impulso al dinamismo y a los servicios en los municipios pequeños del territorio.",
       "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
+     },
+     {
+      "nombre": "Cultura, Cooperación, Juventud y Deportes",
+      "descripcion": "La cultura es el sistema de valores que vertebra una sociedad. Es, además, un instrumento de convivencia y palanca de cambio social. Para ello contamos con cuatro grandes áreas: cultura, acercándola a los ciudadanos e impulsando las industrias culturales como fuente de riqueza y empleo; deporte, como instrumento de cohesión e igualdad; y juventud, con el fin de reforzar la presencia social de los jóvenes y aumentar sus opciones; y la cooperación, como pauta de convivencia solidaria entre personas para ayudar a construir un mundo más justo e igualitario.",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/cultura-cooperacion-juventud-y-deportes"
      }
     ],
     "cargos": [
-     {
-      "id": "gip-area-de-la-diputada-general",
-      "nombre": "Eider Mendoza",
-      "cargo": "Diputada General de Gipuzkoa",
-      "nivel": "general",
-      "departamento": "Área de la Diputada General",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Eider_Mendoza_silueta.png/c8451de0-84f9-ad66-561b-baa684a800a6?t=1781505004033",
-      "bio": "Hondarribiarra nacida en Azpeitia (1974). Soy trilingüe (euskera, castellano y francés) y me defiendo en inglés. Estudié Ciencias Empresariales, con especialización en Comercio Internacional, en la universidad École de Commerce Européenne de Bordeaux. Inicié mi andadura profesional en la empresa privada, pero pronto (con 26 años) me incorporé a la política en el ámbito institucional. Con amplia experiencia parlamentaria, primero en el Parlamento Vasco donde ejercí de coordinadora de grupo y portavoz de políticas sociales y después en las Juntas Generales de Gipuzkoa donde desempeñé la coordinación del grupo político y asumí la presidencia de la institución. Tras asumir el cargo de diputada de Gobernanza y portavocía la pasada legislatura, actualmente tengo el honor de ser la Diputada General de Gipuzkoa.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Eider+Mendoza_cas.pdf/e9bc6030-1c56-c8d4-c566-3b2f35c197e9?t=1695110381110",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-iosu-arraiz",
-      "nombre": "Iosu Arraiz",
-      "cargo": "Director de Estrategia",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "Área dedicada a definir el Plan Estratégico de Gestión de la Diputación, y organizar y garantizar su seguimiento.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Iosu_Arraiz_es_2025.pdf",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-elene-arrazola",
-      "nombre": "Elene Arrazola",
-      "cargo": "Directora de Comunicación",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "Nuestro objetivo es garantizar que la comunicación entre el Gobierno Foral y la sociedad sea continua y eficaz.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/2023_09_18_Elene_Arrazola+%28es%29.pdf/9b0b8da3-cac3-53db-62b3-895e5382219e?t=1695110759294",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-miren-aintzane-ezenarro",
-      "nombre": "Miren Aintzane Ezenarro",
-      "cargo": "Directora de Derechos Humanos y Cultura Democrática",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "La finalidad de esta Dirección es promover la convivencia y los derechos humanos.",
-      "cv": null,
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-miren-garbine-mendizabal",
-      "nombre": "Miren Garbiñe Mendizabal",
-      "cargo": "Directora de Igualdad Lingüística",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "Nuestro compromiso es promover políticas para la normalización y el uso del euskera en la sociedad y en la administración foral.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Garbi%C3%B1e+Mendizabal+%28es%29.pdf/cab29d60-cea6-30c4-2ddc-08acac0771e7?t=1695281345507",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-nerea-isasi",
-      "nombre": "Nerea Isasi",
-      "cargo": "Directora para la Igualdad de Mujeres y Hombres",
-      "nivel": "director",
-      "departamento": "Área de la Diputada General",
-      "foto": null,
-      "funciones": "Es objeto de Órgano promover tanto en la sociedad guipuzcoana como en la administración foral la igualdad de hombres y mujeres.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/2023_09_18_Nerea_+Isasi+%28es%29.pdf/aad7d999-207d-9d1e-45af-d85fef8b103c?t=1695109834802",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
-     },
-     {
-      "id": "gip-sostenibilidad",
-      "nombre": "José Ignacio Asensio",
-      "cargo": "Diputado de Sostenibilidad",
-      "nivel": "diputado",
-      "departamento": "Sostenibilidad",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Jose_Ignacio_Asensio_silueta.png/644fc6a1-4cef-841f-a2e8-ff9e2c2fb375?t=1781505048623",
-      "bio": "Nací en 1966. Soy tolosarra y euskaldun. Estudié Ciencias Económicas y Empresariales y tengo un máster en gestión de empresas y en finanzas públicas. Durante el mandato del Lehendakari Patxi Lopez fui Director General de Eusko Trenbideak. También he sido profesor en la Universidad de Zaragoza, aunque la mayor parte de mi vida laboral ha transcurrido en la empresa privada. Desde 2011 soy concejal en Tolosa por el por el Partido Socialista, una actividad que me permite el contacto con la realidad cotidiana de mi pueblo. Actualmente, soy el Diputado de Sostenibilidad de la Diputación Foral de Gipuzkoa.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/Jose+Ignacio+Asensio+%28es%29.pdf/110d6efa-6e82-b6a1-9954-8d36b227bdea?t=1695283698880",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
-     },
-     {
-      "id": "gip-monica-pedreira",
-      "nombre": "Mónica Pedreira",
-      "cargo": "Directora de Transición Ecológica",
-      "nivel": "director",
-      "departamento": "Sostenibilidad",
-      "foto": null,
-      "funciones": "Área dedicada a liderar la propuesta y ejecución de la política foral en materia de lucha contra el cambio climático y sostenibilidad energética.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/Monica_+Pedreira_es.pdf/24399f81-056e-a16b-4810-708e240bf323?t=1692359599502",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
-     },
-     {
-      "id": "gip-gloria-vazquez",
-      "nombre": "Gloria Vazquez",
-      "cargo": "Directora de Administración Ambiental",
-      "nivel": "director",
-      "departamento": "Sostenibilidad",
-      "foto": null,
-      "funciones": "Área dedicada a la protección del medio ambiente mediante la aplicación del marco normativo vigente en la implantación de usos y actividades en el territorio y el impulso de instrumentos voluntarios de mejora ambiental.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/CV_Gloria_Vazquez_cas.pdf",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
-     },
-     {
-      "id": "gip-ernesto-martinez-de-cabredo",
-      "nombre": "Ernesto Martínez de Cabredo",
-      "cargo": "Director de Obras Hidráulicas",
-      "nivel": "director",
-      "departamento": "Sostenibilidad",
-      "foto": null,
-      "funciones": "Área dedicada a completar la red de saneamiento de aguas residuales y abastecimiento de agua potable, la renovación y modernización de las estaciones de aforo y la recuperación morfológica y ambiental de los ecosistemas acuáticos.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/2024_10_21_Ernesto_Martinez_de_Cabredo%28es%29.pdf/9fdeb0a7-36df-d1c6-4c9e-53ecf6ef3ea7?t=1743155533313",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
-     },
      {
       "id": "gip-cuidados-politicas-sociales",
       "nombre": "Maite Peña",
@@ -7416,6 +7306,94 @@
       "funciones": "La finalidad de esta Dirección es mantener estrechas relaciones con otros organismos públicos a la hora de organizar los servicios de Políticas Sociales.",
       "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227496/2023_10_19_Irune_Galarraga_es.pdf/f3ffa4a2-c7c6-d911-857c-929509760158?t=1697707492279",
       "url": "https://www.gipuzkoa.eus/es/diputacion/cuidados-politicas-sociales"
+     },
+     {
+      "id": "gip-sostenibilidad",
+      "nombre": "José Ignacio Asensio",
+      "cargo": "Diputado de Sostenibilidad",
+      "nivel": "diputado",
+      "departamento": "Sostenibilidad",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Jose_Ignacio_Asensio_silueta.png/644fc6a1-4cef-841f-a2e8-ff9e2c2fb375?t=1781505048623",
+      "bio": "Nací en 1966. Soy tolosarra y euskaldun. Estudié Ciencias Económicas y Empresariales y tengo un máster en gestión de empresas y en finanzas públicas. Durante el mandato del Lehendakari Patxi Lopez fui Director General de Eusko Trenbideak. También he sido profesor en la Universidad de Zaragoza, aunque la mayor parte de mi vida laboral ha transcurrido en la empresa privada. Desde 2011 soy concejal en Tolosa por el por el Partido Socialista, una actividad que me permite el contacto con la realidad cotidiana de mi pueblo. Actualmente, soy el Diputado de Sostenibilidad de la Diputación Foral de Gipuzkoa.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/Jose+Ignacio+Asensio+%28es%29.pdf/110d6efa-6e82-b6a1-9954-8d36b227bdea?t=1695283698880",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
+     },
+     {
+      "id": "gip-monica-pedreira",
+      "nombre": "Mónica Pedreira",
+      "cargo": "Directora de Transición Ecológica",
+      "nivel": "director",
+      "departamento": "Sostenibilidad",
+      "foto": null,
+      "funciones": "Área dedicada a liderar la propuesta y ejecución de la política foral en materia de lucha contra el cambio climático y sostenibilidad energética.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/Monica_+Pedreira_es.pdf/24399f81-056e-a16b-4810-708e240bf323?t=1692359599502",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
+     },
+     {
+      "id": "gip-gloria-vazquez",
+      "nombre": "Gloria Vazquez",
+      "cargo": "Directora de Administración Ambiental",
+      "nivel": "director",
+      "departamento": "Sostenibilidad",
+      "foto": null,
+      "funciones": "Área dedicada a la protección del medio ambiente mediante la aplicación del marco normativo vigente en la implantación de usos y actividades en el territorio y el impulso de instrumentos voluntarios de mejora ambiental.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/CV_Gloria_Vazquez_cas.pdf",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
+     },
+     {
+      "id": "gip-ernesto-martinez-de-cabredo",
+      "nombre": "Ernesto Martínez de Cabredo",
+      "cargo": "Director de Obras Hidráulicas",
+      "nivel": "director",
+      "departamento": "Sostenibilidad",
+      "foto": null,
+      "funciones": "Área dedicada a completar la red de saneamiento de aguas residuales y abastecimiento de agua potable, la renovación y modernización de las estaciones de aforo y la recuperación morfológica y ambiental de los ecosistemas acuáticos.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227828/2024_10_21_Ernesto_Martinez_de_Cabredo%28es%29.pdf/9fdeb0a7-36df-d1c6-4c9e-53ecf6ef3ea7?t=1743155533313",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/sostenibilidad"
+     },
+     {
+      "id": "gip-promocion-economica-y-proyectos-estrategicos",
+      "nombre": "Unai Andueza",
+      "cargo": "Diputado de Promoción Económica y Proyectos Estratégicos",
+      "nivel": "diputado",
+      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Unai_Andueza_silueta.png/7ebf3b99-fd62-a5c0-71b5-23a631a9306d?t=1781505064681",
+      "bio": "Natural de Azkoitia, soy Ingeniero Industrial de formación y cuento con una trayectoria profesional marcada por el conocimiento y la gestión del tejido industrial de Gipuzkoa. Desde el año 2020, formo parte de la Diputación Foral de Gipuzkoa, desempeñando inicialmente el cargo de Director General de Proyectos Estratégicos, posteriormente el de Director General de Promoción Económica y, en la actualidad, el de Diputado de Promoción Económica y Proyectos Estratégicos. Mi experiencia en diversas empresas del sector privado, así como en agencias de desarrollo, me ha permitido adquirir un profundo conocimiento sobre el ecosistema industrial guipuzcoano y sus retos estratégicos. Mi labor se centra en impulsar el crecimiento económico, fomentar la innovación y fortalecer el tejido productivo del territorio, siempre con una visión de futuro y compromiso con el desarrollo sostenible y el bienestar.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2025_03_27_Unai_Andueza_es.pdf/c271e3d2-c725-563c-5a3c-0f62aef8f4c5?t=1743078891474",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+     },
+     {
+      "id": "gip-amaia-arregi",
+      "nombre": "Amaia Arregi",
+      "cargo": "Directora de Promoción Económica",
+      "nivel": "director",
+      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "foto": null,
+      "funciones": "Área dedicada a la promoción económica en los diferentes sectores de nuestro territorio y el impulso de la competitividad empresarial, mediante la promoción del conocimiento, el desarrollo y el emprendizaje.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2025_10_07_Amaia_Arregi_es.pdf",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+     },
+     {
+      "id": "gip-jon-gurruchaga",
+      "nombre": "Jon Gurruchaga",
+      "cargo": "Director de Innovación",
+      "nivel": "director",
+      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "foto": null,
+      "funciones": "Es objeto de esta Dirección la promoción de la innovación en las empresas de Gipuzkoa, prestando especial atención a las nuevas tecnologías y a la Sociedad de la Información.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2023_09_22_Jon_Gurrutxaga_es.pdf/f79aecc1-20d8-f0b2-a469-1f471998a128?t=1695365944655",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+     },
+     {
+      "id": "gip-koldo-pecina",
+      "nombre": "Koldo Peciña",
+      "cargo": "Director de Proyectos Estratégicos",
+      "nivel": "director",
+      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "foto": null,
+      "funciones": "El objetivo de esta Dirección es el impulso de las estrategias del territorio, en materias de ciberseguridad, envejecimiento saludable, movilidad inteligente y sostenible, gastronomía digital y creación de contenidos audiovisuales en euskera.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2023_10_06_Koldo_+Peci%C3%B1a_es.pdf/2d419e43-4e46-7b4b-fa49-03d807b68c59?t=1696574252750",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
      },
      {
       "id": "gip-gobernanza",
@@ -7484,48 +7462,70 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/gobernanza"
      },
      {
-      "id": "gip-promocion-economica-y-proyectos-estrategicos",
-      "nombre": "Unai Andueza",
-      "cargo": "Diputado de Promoción Económica y Proyectos Estratégicos",
-      "nivel": "diputado",
-      "departamento": "Promoción Económica y Proyectos Estratégicos",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Unai_Andueza_silueta.png/7ebf3b99-fd62-a5c0-71b5-23a631a9306d?t=1781505064681",
-      "bio": "Natural de Azkoitia, soy Ingeniero Industrial de formación y cuento con una trayectoria profesional marcada por el conocimiento y la gestión del tejido industrial de Gipuzkoa. Desde el año 2020, formo parte de la Diputación Foral de Gipuzkoa, desempeñando inicialmente el cargo de Director General de Proyectos Estratégicos, posteriormente el de Director General de Promoción Económica y, en la actualidad, el de Diputado de Promoción Económica y Proyectos Estratégicos. Mi experiencia en diversas empresas del sector privado, así como en agencias de desarrollo, me ha permitido adquirir un profundo conocimiento sobre el ecosistema industrial guipuzcoano y sus retos estratégicos. Mi labor se centra en impulsar el crecimiento económico, fomentar la innovación y fortalecer el tejido productivo del territorio, siempre con una visión de futuro y compromiso con el desarrollo sostenible y el bienestar.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2025_03_27_Unai_Andueza_es.pdf/c271e3d2-c725-563c-5a3c-0f62aef8f4c5?t=1743078891474",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+      "id": "gip-area-de-la-diputada-general",
+      "nombre": "Eider Mendoza",
+      "cargo": "Diputada General de Gipuzkoa",
+      "nivel": "general",
+      "departamento": "Área de la Diputada General",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Eider_Mendoza_silueta.png/c8451de0-84f9-ad66-561b-baa684a800a6?t=1781505004033",
+      "bio": "Hondarribiarra nacida en Azpeitia (1974). Soy trilingüe (euskera, castellano y francés) y me defiendo en inglés. Estudié Ciencias Empresariales, con especialización en Comercio Internacional, en la universidad École de Commerce Européenne de Bordeaux. Inicié mi andadura profesional en la empresa privada, pero pronto (con 26 años) me incorporé a la política en el ámbito institucional. Con amplia experiencia parlamentaria, primero en el Parlamento Vasco donde ejercí de coordinadora de grupo y portavoz de políticas sociales y después en las Juntas Generales de Gipuzkoa donde desempeñé la coordinación del grupo político y asumí la presidencia de la institución. Tras asumir el cargo de diputada de Gobernanza y portavocía la pasada legislatura, actualmente tengo el honor de ser la Diputada General de Gipuzkoa.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Eider+Mendoza_cas.pdf/e9bc6030-1c56-c8d4-c566-3b2f35c197e9?t=1695110381110",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
      },
      {
-      "id": "gip-amaia-arregi",
-      "nombre": "Amaia Arregi",
-      "cargo": "Directora de Promoción Económica",
+      "id": "gip-iosu-arraiz",
+      "nombre": "Iosu Arraiz",
+      "cargo": "Director de Estrategia",
       "nivel": "director",
-      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "departamento": "Área de la Diputada General",
       "foto": null,
-      "funciones": "Área dedicada a la promoción económica en los diferentes sectores de nuestro territorio y el impulso de la competitividad empresarial, mediante la promoción del conocimiento, el desarrollo y el emprendizaje.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2025_10_07_Amaia_Arregi_es.pdf",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+      "funciones": "Área dedicada a definir el Plan Estratégico de Gestión de la Diputación, y organizar y garantizar su seguimiento.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Iosu_Arraiz_es_2025.pdf",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
      },
      {
-      "id": "gip-jon-gurruchaga",
-      "nombre": "Jon Gurruchaga",
-      "cargo": "Director de Innovación",
+      "id": "gip-elene-arrazola",
+      "nombre": "Elene Arrazola",
+      "cargo": "Directora de Comunicación",
       "nivel": "director",
-      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "departamento": "Área de la Diputada General",
       "foto": null,
-      "funciones": "Es objeto de esta Dirección la promoción de la innovación en las empresas de Gipuzkoa, prestando especial atención a las nuevas tecnologías y a la Sociedad de la Información.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2023_09_22_Jon_Gurrutxaga_es.pdf/f79aecc1-20d8-f0b2-a469-1f471998a128?t=1695365944655",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+      "funciones": "Nuestro objetivo es garantizar que la comunicación entre el Gobierno Foral y la sociedad sea continua y eficaz.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/2023_09_18_Elene_Arrazola+%28es%29.pdf/9b0b8da3-cac3-53db-62b3-895e5382219e?t=1695110759294",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
      },
      {
-      "id": "gip-koldo-pecina",
-      "nombre": "Koldo Peciña",
-      "cargo": "Director de Proyectos Estratégicos",
+      "id": "gip-miren-aintzane-ezenarro",
+      "nombre": "Miren Aintzane Ezenarro",
+      "cargo": "Directora de Derechos Humanos y Cultura Democrática",
       "nivel": "director",
-      "departamento": "Promoción Económica y Proyectos Estratégicos",
+      "departamento": "Área de la Diputada General",
       "foto": null,
-      "funciones": "El objetivo de esta Dirección es el impulso de las estrategias del territorio, en materias de ciberseguridad, envejecimiento saludable, movilidad inteligente y sostenible, gastronomía digital y creación de contenidos audiovisuales en euskera.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227394/2023_10_06_Koldo_+Peci%C3%B1a_es.pdf/2d419e43-4e46-7b4b-fa49-03d807b68c59?t=1696574252750",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/promocion-economica-y-proyectos-estrategicos"
+      "funciones": "La finalidad de esta Dirección es promover la convivencia y los derechos humanos.",
+      "cv": null,
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
+      "id": "gip-miren-garbine-mendizabal",
+      "nombre": "Miren Garbiñe Mendizabal",
+      "cargo": "Directora de Igualdad Lingüística",
+      "nivel": "director",
+      "departamento": "Área de la Diputada General",
+      "foto": null,
+      "funciones": "Nuestro compromiso es promover políticas para la normalización y el uso del euskera en la sociedad y en la administración foral.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/Garbi%C3%B1e+Mendizabal+%28es%29.pdf/cab29d60-cea6-30c4-2ddc-08acac0771e7?t=1695281345507",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
+     },
+     {
+      "id": "gip-nerea-isasi",
+      "nombre": "Nerea Isasi",
+      "cargo": "Directora para la Igualdad de Mujeres y Hombres",
+      "nivel": "director",
+      "departamento": "Área de la Diputada General",
+      "foto": null,
+      "funciones": "Es objeto de Órgano promover tanto en la sociedad guipuzcoana como en la administración foral la igualdad de hombres y mujeres.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227781/2023_09_18_Nerea_+Isasi+%28es%29.pdf/aad7d999-207d-9d1e-45af-d85fef8b103c?t=1695109834802",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/area-de-la-diputada-general"
      },
      {
       "id": "gip-infraestructuras-viarias-y-estrategia-territorial",
@@ -7548,6 +7548,50 @@
       "funciones": "Es objeto de esta Dirección la construcción de la Red de Carreteras de Gipuzkoa, para responder de manera eficaz a las necesidades de la sociedad.",
       "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230964/Mikel_Uribetxebarria_2023_08_21%28es%29.pdf/7b0a518b-11aa-f896-ea00-11ec5de2104f?t=1694506008750",
       "url": "https://www.gipuzkoa.eus/es/diputacion/infraestructuras-viarias-y-estrategia-territorial"
+     },
+     {
+      "id": "gip-movilidad-turismo-y-ordenacion-del-territorio",
+      "nombre": "Azahara Domínguez",
+      "cargo": "Diputada de Movilidad, Turismo y Ordenación del Territorio",
+      "nivel": "diputado",
+      "departamento": "Movilidad, Turismo y Ordenación del Territorio",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Azahara_Dominguez_silueta.png/c1f67cae-7f71-5d04-a08d-6b0367cfb7bb?t=1781505141603",
+      "bio": "Nací en Irún en 1990. Lurraldebus es el servicio foral que más personas usuarias atiende al año y queremos que siga creciendo. Por eso trabajo para ofrecerte cada día un mejor servicio, con nuevas líneas y horarios que se ajustan a tus necesidades para que no necesites del coche para moverte por Gipuzkoa. Además, velo por un turismo equilibrado, que cuide de nuestro territorio y de quienes vivimos en él y que sea fuente de riqueza para miles de familias de todas las comarcas. Y apuesto por un planeamiento urbanístico que tenga en cuenta a todas las personas y que sea capaz de dar respuesta a desafíos como el cambio climático o la despoblación de los núcleos rurales. De esta forma, creo que podemos construir una Gipuzkoa donde todas y todos tengamos las mismas oportunidades de desarrollar nuestra vida.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230961/Azahara_Dominguez_es.pdf/8ffe17a2-d4bc-1109-808e-bd782a54cafe?t=1695367799209",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
+     },
+     {
+      "id": "gip-ruben-dario",
+      "nombre": "Ruben Dario",
+      "cargo": "Director de Movilidad y Transporte Público",
+      "nivel": "director",
+      "departamento": "Movilidad, Turismo y Ordenación del Territorio",
+      "foto": null,
+      "funciones": "Es objeto de esta dirección la ordenación y planificación de la movilidad en nuestro territorio, priorizando el transporte público.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230961/2026_06_01_Ruben_Urrestarazu_es.pdf",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
+     },
+     {
+      "id": "gip-libe-otegui",
+      "nombre": "Libe Otegui",
+      "cargo": "Directora de Turismo",
+      "nivel": "director",
+      "departamento": "Movilidad, Turismo y Ordenación del Territorio",
+      "foto": null,
+      "funciones": "Es objeto de esta Dirección promover e impulsar el turismo en nuestro territorio.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230961/24_10_21_Libe_Otegui+%28es%29.pdf/3987cc59-04fb-b081-a6b2-b57a645e9778?t=1740560930322",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
+     },
+     {
+      "id": "gip-lore-suarez",
+      "nombre": "Lore Suárez",
+      "cargo": "Directora de Ordenación del Territorio",
+      "nivel": "director",
+      "departamento": "Movilidad, Turismo y Ordenación del Territorio",
+      "foto": null,
+      "funciones": "Los principales objetivos de esta Dirección son la ordenación y la cohesión territorial, el fomento y la supervisión del planeamiento urbanístico, la promoción del territorio, la gestión del suelo, y la gestión del patrimonio inmobiliario de la Diputación.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230961/2025_03_24_Lore+Suarez+%28es%29.pdf/53972ba7-aedf-674a-ec47-9db70880ceaa?t=1742898082929",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
      },
      {
       "id": "gip-hacienda-y-finanzas",
@@ -7605,48 +7649,37 @@
       "url": "https://www.gipuzkoa.eus/es/diputacion/hacienda-y-finanzas"
      },
      {
-      "id": "gip-movilidad-turismo-y-ordenacion-del-territorio",
-      "nombre": "Azahara Domínguez",
-      "cargo": "Diputada de Movilidad, Turismo y Ordenación del Territorio",
+      "id": "gip-equilibrio-territorial-verde",
+      "nombre": "Xabier Arruti",
+      "cargo": "Diputado de Equilibrio Territorial Verde",
       "nivel": "diputado",
-      "departamento": "Movilidad, Turismo y Ordenación del Territorio",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Azahara_Dominguez_silueta.png/c1f67cae-7f71-5d04-a08d-6b0367cfb7bb?t=1781505141603",
-      "bio": "Nací en Irún en 1990. Lurraldebus es el servicio foral que más personas usuarias atiende al año y queremos que siga creciendo. Por eso trabajo para ofrecerte cada día un mejor servicio, con nuevas líneas y horarios que se ajustan a tus necesidades para que no necesites del coche para moverte por Gipuzkoa. Además, velo por un turismo equilibrado, que cuide de nuestro territorio y de quienes vivimos en él y que sea fuente de riqueza para miles de familias de todas las comarcas. Y apuesto por un planeamiento urbanístico que tenga en cuenta a todas las personas y que sea capaz de dar respuesta a desafíos como el cambio climático o la despoblación de los núcleos rurales. De esta forma, creo que podemos construir una Gipuzkoa donde todas y todos tengamos las mismas oportunidades de desarrollar nuestra vida.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230961/Azahara_Dominguez_es.pdf/8ffe17a2-d4bc-1109-808e-bd782a54cafe?t=1695367799209",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
+      "departamento": "Equilibrio Territorial Verde",
+      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Xabier_Arruti_silueta.png/56d7ad9e-767b-6383-7a74-54829fadb967?t=1781505072941",
+      "bio": "Nací en Beizama en 1968, y actualmente resido allí. Me licencié en Ciencias Económicas y Empresariales, y posteriormente cursé el Máster en Desarrollo Rural y Gestión de Empresas Agroalimentarias. He trabajado en diferentes instituciones relacionadas con el medio rural y la agricultura, trabajando durante unos años como autónomo en la gestión forestal y combinando las labores del caserío con mi hermano. Mi función es transmitir a los descendientes estos sentimientos y valores que hemos recibido de los padres como el bertsolarismo, el apego al pueblo de Beizama, el caserío y el campo, nuestra cultura, nuestra identidad, el euskera, la patria Euskal Herria. Y, junto a ello, dotar al medio rural y a la agricultura de la dignidad que le corresponde para que sigan ofreciendo a la sociedad guipuzcoana alimentos saludables, un elegante paisaje, combatir el cambio climático, espacios naturales de esparcimiento y biodiversidad.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Xabier_Arruti_es.pdf/0bead9e8-39d7-8fed-4226-7f100a2754f4?t=1694518677686",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      },
      {
-      "id": "gip-ruben-dario",
-      "nombre": "Ruben Dario",
-      "cargo": "Director de Movilidad y Transporte Público",
+      "id": "gip-joseba-aramburu",
+      "nombre": "Joseba Aramburu",
+      "cargo": "Director de Agricultura y Equilibrio Territorial",
       "nivel": "director",
-      "departamento": "Movilidad, Turismo y Ordenación del Territorio",
+      "departamento": "Equilibrio Territorial Verde",
       "foto": null,
-      "funciones": "Es objeto de esta dirección la ordenación y planificación de la movilidad en nuestro territorio, priorizando el transporte público.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230961/2026_06_01_Ruben_Urrestarazu_es.pdf",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
+      "funciones": "La finalidad de esta Dirección es la coordinación del sector primario y el equilibrio del medio rural, mediante la ordenación y mejora de la agricultura y la ganadería.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Joseba_Aramburu_es.pdf",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      },
      {
-      "id": "gip-libe-otegui",
-      "nombre": "Libe Otegui",
-      "cargo": "Directora de Turismo",
+      "id": "gip-arantza-ariztimuno",
+      "nombre": "Arantza Ariztimuño",
+      "cargo": "Directora de Montes y Patrimonio Natural",
       "nivel": "director",
-      "departamento": "Movilidad, Turismo y Ordenación del Territorio",
+      "departamento": "Equilibrio Territorial Verde",
       "foto": null,
-      "funciones": "Es objeto de esta Dirección promover e impulsar el turismo en nuestro territorio.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230961/24_10_21_Libe_Otegui+%28es%29.pdf/3987cc59-04fb-b081-a6b2-b57a645e9778?t=1740560930322",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
-     },
-     {
-      "id": "gip-lore-suarez",
-      "nombre": "Lore Suárez",
-      "cargo": "Directora de Ordenación del Territorio",
-      "nivel": "director",
-      "departamento": "Movilidad, Turismo y Ordenación del Territorio",
-      "foto": null,
-      "funciones": "Los principales objetivos de esta Dirección son la ordenación y la cohesión territorial, el fomento y la supervisión del planeamiento urbanístico, la promoción del territorio, la gestión del suelo, y la gestión del patrimonio inmobiliario de la Diputación.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2230961/2025_03_24_Lore+Suarez+%28es%29.pdf/53972ba7-aedf-674a-ec47-9db70880ceaa?t=1742898082929",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/movilidad-turismo-y-ordenacion-del-territorio"
+      "funciones": "Trabajamos en base a la protección, ordenación y mejora de los montes y recursos forestales de nuestro territorio, mediante la conservación de la naturaleza y la promoción de su correcto aprovechamiento.",
+      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Arantxa_Ariztimu%C3%B1o_es.pdf/81054bd4-b0e9-f0be-8a70-64ef935fdb8a?t=1692343060228",
+      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      },
      {
       "id": "gip-cultura-cooperacion-juventud-y-deportes",
@@ -7702,42 +7735,9 @@
       "funciones": "Nuestro objetivo es promover el deporte dinamizando el tejido deportivo de nuestra sociedad.",
       "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227543/2025_05_12_Roberto_Ramajo_es.pdf/70317df0-cc91-a5b6-d00a-2a98224bd112?t=1747045591878",
       "url": "https://www.gipuzkoa.eus/es/diputacion/cultura-cooperacion-juventud-y-deportes"
-     },
-     {
-      "id": "gip-equilibrio-territorial-verde",
-      "nombre": "Xabier Arruti",
-      "cargo": "Diputado de Equilibrio Territorial Verde",
-      "nivel": "diputado",
-      "departamento": "Equilibrio Territorial Verde",
-      "foto": "https://www.gipuzkoa.eus/documents/20933/88170794/DFG_2026_Xabier_Arruti_silueta.png/56d7ad9e-767b-6383-7a74-54829fadb967?t=1781505072941",
-      "bio": "Nací en Beizama en 1968, y actualmente resido allí. Me licencié en Ciencias Económicas y Empresariales, y posteriormente cursé el Máster en Desarrollo Rural y Gestión de Empresas Agroalimentarias. He trabajado en diferentes instituciones relacionadas con el medio rural y la agricultura, trabajando durante unos años como autónomo en la gestión forestal y combinando las labores del caserío con mi hermano. Mi función es transmitir a los descendientes estos sentimientos y valores que hemos recibido de los padres como el bertsolarismo, el apego al pueblo de Beizama, el caserío y el campo, nuestra cultura, nuestra identidad, el euskera, la patria Euskal Herria. Y, junto a ello, dotar al medio rural y a la agricultura de la dignidad que le corresponde para que sigan ofreciendo a la sociedad guipuzcoana alimentos saludables, un elegante paisaje, combatir el cambio climático, espacios naturales de esparcimiento y biodiversidad.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Xabier_Arruti_es.pdf/0bead9e8-39d7-8fed-4226-7f100a2754f4?t=1694518677686",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
-     },
-     {
-      "id": "gip-joseba-aramburu",
-      "nombre": "Joseba Aramburu",
-      "cargo": "Director de Agricultura y Equilibrio Territorial",
-      "nivel": "director",
-      "departamento": "Equilibrio Territorial Verde",
-      "foto": null,
-      "funciones": "La finalidad de esta Dirección es la coordinación del sector primario y el equilibrio del medio rural, mediante la ordenación y mejora de la agricultura y la ganadería.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Joseba_Aramburu_es.pdf",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
-     },
-     {
-      "id": "gip-arantza-ariztimuno",
-      "nombre": "Arantza Ariztimuño",
-      "cargo": "Directora de Montes y Patrimonio Natural",
-      "nivel": "director",
-      "departamento": "Equilibrio Territorial Verde",
-      "foto": null,
-      "funciones": "Trabajamos en base a la protección, ordenación y mejora de los montes y recursos forestales de nuestro territorio, mediante la conservación de la naturaleza y la promoción de su correcto aprovechamiento.",
-      "cv": "https://www.gipuzkoairekia.eus/documents/85515/2227443/Arantxa_Ariztimu%C3%B1o_es.pdf/81054bd4-b0e9-f0be-8a70-64ef935fdb8a?t=1692343060228",
-      "url": "https://www.gipuzkoa.eus/es/diputacion/equilibrio-territorial-verde"
      }
     ],
-    "actualizado": "2026-12-13T19:32:58.796Z"
+    "actualizado": "2026-12-13T19:57:01.067Z"
    },
    {
     "id": "bizkaia",
@@ -8488,7 +8488,7 @@
      "gv-777",
      "gv-857"
     ],
-    "comprobado": "2026-12-13T19:33:06.947Z"
+    "comprobado": "2026-12-13T19:57:08.975Z"
    },
    {
     "id": "innobasque",
@@ -8509,7 +8509,7 @@
     "imagen": null,
     "icono": "https://www.innobasque.eus/wp-content/uploads/2025/12/cropped-favicon-innobasque.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:04.659Z"
+    "comprobado": "2026-12-13T19:57:06.907Z"
    },
    {
     "id": "brta",
@@ -8533,7 +8533,7 @@
     "responsables": [
      "gv-567"
     ],
-    "comprobado": "2026-12-13T19:33:04.490Z"
+    "comprobado": "2026-12-13T19:57:06.728Z"
    },
    {
     "id": "ikerbasque",
@@ -8554,7 +8554,7 @@
     "imagen": null,
     "icono": "https://www.ikerbasque.net/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:03.884Z"
+    "comprobado": "2026-12-13T19:57:06.166Z"
    },
    {
     "id": "euskalit",
@@ -8569,7 +8569,7 @@
     "rvcti": "Agentes singulares",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:06.542Z"
+    "comprobado": "2026-12-13T19:57:08.510Z"
    },
    {
     "id": "eve",
@@ -8586,13 +8586,13 @@
     "descripcion": "Agencia energética del Gobierno Vasco: impulsa la transición energética, las renovables y la eficiencia energética.",
     "online": true,
     "titulo": "EVE – Energiaren Euskal Erakundea – Ente Vasco de la Energía",
-    "descripcionWeb": "@media screen and (min-width:0px){ #slider-1797190385-adbfec { height : 100vh ;} }#slider-29456 *:not(.cb-slider__link-btn) { color : rgba(255,255,255,1);} #slider-29456 .cb-slider__bg > [id^=",
+    "descripcionWeb": "@media screen and (min-width:0px){ #slider-1797191827-fbecda { height : 100vh ;} }#slider-29456 *:not(.cb-slider__link-btn) { color : rgba(255,255,255,1);} #slider-29456 .cb-slider__bg > [id^=",
     "imagen": "https://www.eve.eus/assets/themes/core-base-child/assets/images/opengraph_image.jpg",
     "icono": "https://www.eve.eus/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [
      "gv-564"
     ],
-    "comprobado": "2026-12-13T19:33:06.462Z"
+    "comprobado": "2026-12-13T19:57:08.845Z"
    },
    {
     "id": "ihobe",
@@ -8614,7 +8614,7 @@
     "responsables": [
      "gv-502"
     ],
-    "comprobado": "2026-12-13T19:33:06.146Z"
+    "comprobado": "2026-12-13T19:57:09.266Z"
    },
    {
     "id": "basquetrade",
@@ -8634,7 +8634,7 @@
     "imagen": "https://basquetrade.spri.eus//wp-content/uploads/2025/01/banner-home-servicios-min.jpg",
     "icono": "https://basquetrade.spri.eus//wp-content/uploads/2024/05/cropped-favicon-270x270-1.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:06.001Z"
+    "comprobado": "2026-12-13T19:57:08.107Z"
    },
    {
     "id": "bcsc",
@@ -8656,7 +8656,7 @@
     "responsables": [
      "gv-671"
     ],
-    "comprobado": "2026-12-13T19:33:06.180Z"
+    "comprobado": "2026-12-13T19:57:08.438Z"
    },
    {
     "id": "lanbide",
@@ -8683,7 +8683,7 @@
      "gv-620",
      "gv-785"
     ],
-    "comprobado": "2026-12-13T19:33:07.215Z"
+    "comprobado": "2026-12-13T19:57:09.375Z"
    },
    {
     "id": "bioef",
@@ -8704,7 +8704,7 @@
     "imagen": "https://www.bioef.eus/wp-content/uploads/2023/09/BIOEF_180x180.png",
     "icono": "https://www.bioef.eus/wp-content/themes/etg-bioef/img/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:09.735Z"
+    "comprobado": "2026-12-13T19:57:11.883Z"
    },
    {
     "id": "adinberri",
@@ -8726,13 +8726,17 @@
      }
     ],
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)",
+     "Fundación foral"
+    ],
     "online": true,
     "titulo": "Hasiera",
     "descripcionWeb": null,
     "imagen": "https://www.adinberri.eus/documents/98427/2138366/og_image.png/caef211e-214b-a65a-0107-7b8c4fafb486",
     "icono": "https://www.adinberri.eus/o/dleentitateak-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:08.158Z"
+    "comprobado": "2026-12-13T19:57:10.460Z"
    },
    {
     "id": "naturklima",
@@ -8756,13 +8760,16 @@
       "url": "https://www.naturklima.eus/documentos/documentos/Memoria-Naturklima-2019-2021-V71-ES-web.pdf"
      }
     ],
+    "tiposExtra": [
+     "Fundación foral"
+    ],
     "online": true,
     "titulo": "NATURKLIMA: Fundación de Cambio Climático de Gipuzkoa",
     "descripcionWeb": "NATURKLIMA: Fundación de Cambio Climático de Gipuzkoa",
     "imagen": null,
     "icono": "https://www.naturklima.eus/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:10.685Z"
+    "comprobado": "2026-12-13T19:57:11.588Z"
    },
    {
     "id": "mubil",
@@ -8781,13 +8788,16 @@
       "url": "https://www.mubil.eus/en/w/mubilek-mugikortasunaren-balio-kateko-enpresa-liderrak-bildu-ditu-aholku-batzordearen-lehen-bileran"
      }
     ],
+    "tiposExtra": [
+     "Fundación foral"
+    ],
     "online": true,
     "titulo": "Inicio",
     "descripcionWeb": null,
     "imagen": null,
     "icono": "https://www.mubil.eus/o/dle-mubilhub-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:07.881Z"
+    "comprobado": "2026-12-13T19:57:10.462Z"
    },
    {
     "id": "ziur",
@@ -8806,13 +8816,16 @@
       "url": "https://www.ziur.eus/en/-/ziurrek-gipuzkoako-500-enpresen-zibersegurtasuna-hobetzen-lagundu-zuen-iaz"
      }
     ],
+    "tiposExtra": [
+     "Fundación foral"
+    ],
     "online": true,
     "titulo": "ZIUR | Centro de Ciberseguridad Industrial de Gipuzkoa",
     "descripcionWeb": "ZIUR es el Centro de Ciberseguridad Industrial de Gipuzkoa. Ayudamos a las empresas industriales en sus capacidades de ciberseguridad.",
     "imagen": "https://www.ziur.eus/documents/98427/2138366/og_image.png/caef211e-214b-a65a-0107-7b8c4fafb486",
     "icono": "https://www.ziur.eus/o/dleentitateak-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:08.245Z"
+    "comprobado": "2026-12-13T19:57:10.535Z"
    },
    {
     "id": "arantzazulab",
@@ -8842,7 +8855,7 @@
     "imagen": "https://arantzazulab.eus/wp-content/uploads/2021/01/arantzazulab-logo-v3.gif",
     "icono": "https://arantzazulab.eus/wp-content/uploads/2020/12/cropped-favicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:07.935Z"
+    "comprobado": "2026-12-13T19:57:09.992Z"
    },
    {
     "id": "gantt",
@@ -8867,7 +8880,7 @@
     "imagen": "https://www.gantt.eus/documents/98427/2138366/og_image.png/caef211e-214b-a65a-0107-7b8c4fafb486",
     "icono": "https://www.gantt.eus/o/dleentitateak-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:09.478Z"
+    "comprobado": "2026-12-13T19:57:11.454Z"
    },
    {
     "id": "gipuzkoaquantum",
@@ -8892,7 +8905,7 @@
     "imagen": "https://www.gipuzkoa.eus/documents/20933/2104259/og_image.png/4479ed33-ed27-4b2d-9401-1ac302eced42",
     "icono": "https://www.gipuzkoa.eus/o/DGNFrameworkOrain-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:09.218Z"
+    "comprobado": "2026-12-13T19:57:11.596Z"
    },
    {
     "id": "elkarekin",
@@ -8917,7 +8930,7 @@
     "imagen": null,
     "icono": "https://www.gipuzkoa.eus/o/DGNEtorkizunaEraikiz-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:09.489Z"
+    "comprobado": "2026-12-13T19:57:13.781Z"
    },
    {
     "id": "beaz",
@@ -8937,7 +8950,7 @@
     "imagen": null,
     "icono": "https://beaz.bizkaia.eus/wp-content/uploads/2023/10/cropped-android-chrome-512x512-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:08.950Z"
+    "comprobado": "2026-12-13T19:57:11.410Z"
    },
    {
     "id": "bizkaiatalent",
@@ -8953,7 +8966,7 @@
     "descripcion": "Atrae, retiene y conecta personas altamente cualificadas con empresas y centros de Euskadi.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:10.740Z"
+    "comprobado": "2026-12-13T19:57:13.127Z"
    },
    {
     "id": "dfg",
@@ -8971,7 +8984,7 @@
     "imagen": "https://www.gipuzkoa.eus/documents/20933/2104259/og_image.png/4479ed33-ed27-4b2d-9401-1ac302eced42",
     "icono": "https://www.gipuzkoa.eus/o/DGN-gipuzkoa2021-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:10.543Z"
+    "comprobado": "2026-12-13T19:57:13.846Z"
    },
    {
     "id": "dfb",
@@ -8989,7 +9002,7 @@
     "imagen": null,
     "icono": "data:;base64,iVBORw0KGgo=",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:10.211Z"
+    "comprobado": "2026-12-13T19:57:12.339Z"
    },
    {
     "id": "dfa",
@@ -9007,7 +9020,7 @@
     "imagen": null,
     "icono": "https://web.araba.eus/documents/1247685/1249564/favicon.ico/b73fc156-f981-e28d-3e5a-f0ad7ff81cfd",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:11.371Z"
+    "comprobado": "2026-12-13T19:57:12.880Z"
    },
    {
     "id": "durangaldea",
@@ -9021,7 +9034,7 @@
     "descripcion": "Agencia de desarrollo de la Mancomunidad de Durangaldea. Atiende a personas desempleadas, promueve nuevas empresas e impulsa el tejido empresarial de Abadiño, Atxondo, Berriz, Durango, Elorrio, Garai, Iurreta, Izurtza, Mañaria y Zaldibar.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:32.347Z"
+    "comprobado": "2026-12-13T19:57:34.509Z"
    },
    {
     "id": "egaz",
@@ -9035,7 +9048,7 @@
     "descripcion": "Iniciativa de los ayuntamientos de Derio, Larrabetzu, Lezama, Loiu, Sondika y Zamudio para impulsar el empleo, el tejido empresarial y las infraestructuras económicas de Txorierri.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:12.659Z"
+    "comprobado": "2026-12-13T19:57:14.416Z"
    },
    {
     "id": "enkarterri",
@@ -9053,7 +9066,7 @@
     "imagen": "http://www.behargintza-enkarterri.net/wp-content/uploads/2018/02/logo-behargintza-enkartur.jpg",
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:11.378Z"
+    "comprobado": "2026-12-13T19:57:13.655Z"
    },
    {
     "id": "meatzaldea",
@@ -9071,7 +9084,7 @@
     "imagen": null,
     "icono": "https://behargintza-zm.com/wp-content/uploads/2022/04/cropped-mbfavicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:11.390Z"
+    "comprobado": "2026-12-13T19:57:13.827Z"
    },
    {
     "id": "mungialde",
@@ -9089,7 +9102,7 @@
     "imagen": null,
     "icono": "https://www.mungialdeko-behargintza.com/documents/224217/61db4930-b7ee-e10a-e271-6c6b13d25a7e",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:12.109Z"
+    "comprobado": "2026-12-13T19:57:14.798Z"
    },
    {
     "id": "leartibai",
@@ -9102,13 +9115,12 @@
     "claves": [],
     "descripcion": "Entidad de desarrollo local de Lea-Artibai, con los 12 ayuntamientos de la comarca entre sus fundadores. Trabaja en emprendimiento, competitividad industrial, comercio, talento y empleo, y turismo.",
     "rvcti": "Agentes de intermediación oferta-demanda",
-    "online": true,
-    "titulo": "Leartibai Fundazioa",
-    "descripcionWeb": null,
-    "imagen": null,
-    "icono": "https://leartibaifundazioa.eus/wp-content/uploads/2022/02/cropped-leartibai_favicon-1-180x180.png",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:12.610Z"
+    "comprobado": "2026-12-13T19:57:36.009Z"
    },
    {
     "id": "urkobe",
@@ -9120,9 +9132,13 @@
     "web": "https://urkobe.eus",
     "claves": [],
     "descripcion": "Promueve el empleo, el emprendimiento y la economía local en Barrika, Berango, Gorliz, Lemoiz, Plentzia, Sopela y Urduliz. Gestiona una incubadora de empresas en Urduliz.",
-    "online": false,
+    "online": true,
+    "titulo": null,
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "data:;",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:13.966Z"
+    "comprobado": "2026-12-13T19:57:14.381Z"
    },
    {
     "id": "behargintzabasauri",
@@ -9134,13 +9150,9 @@
     "web": "https://behargintza.eus",
     "claves": [],
     "descripcion": "Sociedad municipal de los ayuntamientos de Basauri y Etxebarri para el empleo, el emprendimiento, el comercio y la formación.",
-    "online": true,
-    "titulo": "behargintza - Behargintza",
-    "descripcionWeb": null,
-    "imagen": "https://behargintza.eus/wp-content/uploads/2020/07/boton-castellano.jpg",
-    "icono": "https://behargintza.eus/wp-content/themes/behargintza/assets/images/favicon.png",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:12.625Z"
+    "comprobado": "2026-12-13T19:57:36.009Z"
    },
    {
     "id": "beterri",
@@ -9158,7 +9170,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:13.570Z"
+    "comprobado": "2026-12-13T19:57:15.886Z"
    },
    {
     "id": "bidasoa",
@@ -9176,7 +9188,7 @@
     "imagen": null,
     "icono": "https://www.bidasoa-activa.com/wp-content/themes/bidasoa-activa/assets/img/favicon.svg?ver=1795145859",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:18.481Z"
+    "comprobado": "2026-12-13T19:57:16.298Z"
    },
    {
     "id": "debagoiena",
@@ -9194,7 +9206,7 @@
     "imagen": null,
     "icono": "https://www.debagoiena.eus/sites/default/files/favicon32_0.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:13.239Z"
+    "comprobado": "2026-12-13T19:57:15.397Z"
    },
    {
     "id": "debegesa",
@@ -9212,7 +9224,7 @@
     "imagen": null,
     "icono": "https://www.debegesa.eus/wp-content/uploads/2023/04/cropped-Diseno-sin-titulo-5-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:13.910Z"
+    "comprobado": "2026-12-13T19:57:16.798Z"
    },
    {
     "id": "goieki",
@@ -9230,7 +9242,7 @@
     "imagen": "https://www.goierri.eus/images/logo-new.png",
     "icono": "https://www.goierri.eus/images/webgunea/favicon.png#2",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:14.554Z"
+    "comprobado": "2026-12-13T19:57:17.000Z"
    },
    {
     "id": "iraurgi",
@@ -9248,7 +9260,7 @@
     "imagen": null,
     "icono": "https://iraurgiberritzen.eus/wp-content/uploads/2024/01/cropped-IRAURGI-BERRITZEN-ikonoa-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:14.915Z"
+    "comprobado": "2026-12-13T19:57:17.549Z"
    },
    {
     "id": "oarsoaldea",
@@ -9266,7 +9278,7 @@
     "imagen": null,
     "icono": "https://www.oarsoaldea.eus/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:14.717Z"
+    "comprobado": "2026-12-13T19:57:17.625Z"
    },
    {
     "id": "tolosaldea",
@@ -9284,7 +9296,7 @@
     "imagen": null,
     "icono": "https://www.tolosaldeagaratzen.eus/wp-content/themes/tolosaldeagaratzen/images/fav/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:17.058Z"
+    "comprobado": "2026-12-13T19:57:20.157Z"
    },
    {
     "id": "uggasa",
@@ -9302,7 +9314,7 @@
     "imagen": null,
     "icono": "https://uggasa.eus/wp-content/uploads/2019/10/favicon_uggasa-1.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:18.209Z"
+    "comprobado": "2026-12-13T19:57:22.642Z"
    },
    {
     "id": "urolakosta",
@@ -9316,7 +9328,7 @@
     "descripcion": "Agencia de la Mancomunidad de Urola Kosta, que agrupa a municipios de la costa guipuzcoana como Zarautz, Zumaia, Orio, Getaria y Aia. Impulsa el empleo, la empresa y el turismo de la comarca.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:17.274Z"
+    "comprobado": "2026-12-13T19:57:19.940Z"
    },
    {
     "id": "anana",
@@ -9328,13 +9340,9 @@
     "web": "https://www.cuadrilladeanana.eus",
     "claves": [],
     "descripcion": "Entidad comarcal del suroeste de Álava, miembro de la asociación Garapen. Agrupa a Añana, Armiñón, Berantevilla, Iruña Oka, Kuartango, Lantarón, Ribera Alta, Ribera Baja, Valdegovía y Zambrana, e impulsa el empleo juvenil y el turismo.",
-    "online": true,
-    "titulo": "Cuadrilla Añana – Añanako Kuadrilla",
-    "descripcionWeb": "Cuadrilla de Añana Añanako Kuadrilla Servicios Contacta Municipios Escuela Micaela Portilla Perfil Contratante Añana Turismo Actualidad La Cuadrilla de Añana ofrece 14 puestos de empleo para jóvenes Sin categoría26 de octubre de 2026 La Cuadrilla de Añana impulsa 14 oportunidades de empleo para jóvenes de la comarca   Las ofertas están dirigidas a… Más información…",
-    "imagen": null,
-    "icono": "https://www.cuadrilladeanana.eus/wp-content/uploads/2020/12/Logoflotante.png",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:16.355Z"
+    "comprobado": "2026-12-13T19:57:42.505Z"
    },
    {
     "id": "ehu",
@@ -9353,7 +9361,7 @@
     "imagen": null,
     "icono": "https://www.ehu.eus/o/upv-theme-favicon/favicon.9d3ee45a513720fc21ff9243d43a004e3625af5d.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:18.594Z"
+    "comprobado": "2026-12-13T19:57:21.916Z"
    },
    {
     "id": "mu",
@@ -9372,7 +9380,7 @@
     "imagen": null,
     "icono": "https://www.mondragon.edu/documents/20182/20814/favicon-180.ico/",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:18.467Z"
+    "comprobado": "2026-12-13T19:57:23.023Z"
    },
    {
     "id": "deusto",
@@ -9387,7 +9395,7 @@
     "rvcti": "Estructuras de investigación de las universidades",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:19.434Z"
+    "comprobado": "2026-12-13T19:57:24.561Z"
    },
    {
     "id": "tecnun",
@@ -9406,7 +9414,7 @@
     "imagen": null,
     "icono": "https://tecnun.unav.edu/o/masteres-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:18.791Z"
+    "comprobado": "2026-12-13T19:57:23.565Z"
    },
    {
     "id": "orkestra",
@@ -9426,7 +9434,7 @@
     "imagen": "https://www.orkestra.deusto.es/images/orkestra-instituto-vasco-competitividad.png",
     "icono": "https://www.orkestra.deusto.es/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:19.479Z"
+    "comprobado": "2026-12-13T19:57:24.684Z"
    },
    {
     "id": "bculinary",
@@ -9439,13 +9447,16 @@
     "claves": [],
     "descripcion": "Facultad de Ciencias Gastronómicas (Mondragon Unibertsitatea) y centro de innovación en alimentación y gastronomía.",
     "rvcti": "Centros tecnológicos sectoriales",
+    "tiposExtra": [
+     "Centro tecnológico sectorial"
+    ],
     "online": true,
     "titulo": "Home - Basque Culinary Center",
     "descripcionWeb": "La Fundación Basque Culinary Center fue creada gracias a Mondragon Unibertsitatea, los cocineros vascos y el apoyo de las instituciones públicas. El centro cuenta con una Facultad de Ciencias Gastronómicas, una variedad de Oferta Formativa y un Centro de Investigación e Innovación en Alimentación y Gastronomía.",
     "imagen": "https://www.bculinary.com/public_images/bculinary_fb.png",
     "icono": "https://www.bculinary.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:19.926Z"
+    "comprobado": "2026-12-13T19:57:25.599Z"
    },
    {
     "id": "euskampus",
@@ -9458,9 +9469,12 @@
     "claves": [],
     "descripcion": "Fundación de la UPV/EHU, Tecnalia y DIPC para proyectos de excelencia, transición sostenible y colaboración universidad-territorio.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:20.739Z"
+    "comprobado": "2026-12-13T19:57:26.975Z"
    },
    {
     "id": "cicbiogune",
@@ -9476,7 +9490,7 @@
     "brta": true,
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:20.928Z"
+    "comprobado": "2026-12-13T19:57:27.635Z"
    },
    {
     "id": "cicbiomagune",
@@ -9496,7 +9510,7 @@
     "imagen": null,
     "icono": "https://www.cicbiomagune.es/sites/default/files/logo_biomagune.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:20.213Z"
+    "comprobado": "2026-12-13T19:57:27.645Z"
    },
    {
     "id": "nanogune",
@@ -9516,7 +9530,7 @@
     "imagen": null,
     "icono": "https://www.nanogune.eu/sites/default/files/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:21.081Z"
+    "comprobado": "2026-12-13T19:57:29.005Z"
    },
    {
     "id": "energigune",
@@ -9536,7 +9550,7 @@
     "imagen": "https://cicenergigune.com/media/images/rrss-fallback-image.png",
     "icono": "https://cicenergigune.com/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:22.583Z"
+    "comprobado": "2026-12-13T19:57:29.884Z"
    },
    {
     "id": "bcam",
@@ -9551,7 +9565,7 @@
     "rvcti": "Centros de investigación básica y de excelencia (BERC)",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:22.476Z"
+    "comprobado": "2026-12-13T19:57:31.382Z"
    },
    {
     "id": "bcbl",
@@ -9570,7 +9584,7 @@
     "imagen": null,
     "icono": "https://www.bcbl.eu/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:22.010Z"
+    "comprobado": "2026-12-13T19:57:31.069Z"
    },
    {
     "id": "bc3",
@@ -9589,7 +9603,7 @@
     "imagen": null,
     "icono": "https://www.bc3research.org/wp-content/uploads/2025/04/bc3_icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:22.017Z"
+    "comprobado": "2026-12-13T19:57:32.329Z"
    },
    {
     "id": "dipc",
@@ -9608,7 +9622,7 @@
     "imagen": "https://dipc.ehu.eus/@@site-logo/dipc-logo.png",
     "icono": "https://dipc.ehu.eus/++theme++dipc-theme/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:23.061Z"
+    "comprobado": "2026-12-13T19:57:33.553Z"
    },
    {
     "id": "achucarro",
@@ -9627,7 +9641,7 @@
     "imagen": "https://www.achucarro.org/wp-content/uploads/2022/06/publications_icon.png",
     "icono": "https://www.achucarro.org/wp-content/uploads/2022/01/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:24.254Z"
+    "comprobado": "2026-12-13T19:57:34.193Z"
    },
    {
     "id": "biofisika",
@@ -9640,9 +9654,12 @@
     "claves": [],
     "descripcion": "Biofísica de membranas, proteínas y biología estructural.",
     "rvcti": "Centros de investigación básica y de excelencia (BERC)",
+    "tiposExtra": [
+     "BERC – Centro de excelencia"
+    ],
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:24.359Z"
+    "comprobado": "2026-12-13T19:57:35.944Z"
    },
    {
     "id": "polymat",
@@ -9661,7 +9678,7 @@
     "imagen": null,
     "icono": "https://polymat.adibide.eus/site/files/2026/01/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:25.351Z"
+    "comprobado": "2026-12-13T19:57:37.431Z"
    },
    {
     "id": "bcmaterials",
@@ -9676,7 +9693,7 @@
     "rvcti": "Centros de investigación básica y de excelencia (BERC)",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:24.953Z"
+    "comprobado": "2026-12-13T19:57:36.969Z"
    },
    {
     "id": "mpc",
@@ -9695,7 +9712,7 @@
     "imagen": null,
     "icono": "https://bercmpc.org/wp-content/uploads/2024/03/cropped-MPC-3-300x300.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:29.928Z"
+    "comprobado": "2026-12-13T19:57:42.226Z"
    },
    {
     "id": "biogipuzkoa",
@@ -9716,7 +9733,7 @@
     "imagen": "https://bio-gipuzkoa.eus/wp-content/uploads/2025/02/BIOGIPUZKOA_logo-web_horizontal1.png",
     "icono": "https://bio-gipuzkoa.eus/wp-content/uploads/2025/03/cropped-bio-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:24.964Z"
+    "comprobado": "2026-12-13T19:57:36.936Z"
    },
    {
     "id": "biobizkaia",
@@ -9737,7 +9754,7 @@
     "imagen": "https://bio-bizkaia.eus/documents/20121/87668/vlcsnap-2020-12-17-12h20m23s690.png/5224bc9b-4b82-adf2-9f66-ef7365d8431b?version=1.0&t=1615544163236&imagePreview=1",
     "icono": "https://bio-bizkaia.eus/o/classic-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:26.355Z"
+    "comprobado": "2026-12-13T19:57:38.676Z"
    },
    {
     "id": "bioaraba",
@@ -9752,9 +9769,13 @@
     ],
     "descripcion": "Instituto de investigación sanitaria de Araba, vinculado a Osakidetza y la UPV/EHU.",
     "rvcti": "Institutos de investigación sanitaria",
-    "online": false,
+    "online": true,
+    "titulo": null,
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "data:;",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:27.223Z"
+    "comprobado": "2026-12-13T19:57:37.463Z"
    },
    {
     "id": "biosistemak",
@@ -9769,13 +9790,16 @@
     ],
     "descripcion": "Antiguo Kronikgune. Investiga en organización y gestión de servicios de salud, cronicidad y evaluación de políticas sanitarias.",
     "rvcti": "Institutos de investigación sanitaria",
+    "tiposExtra": [
+     "Instituto de Investigación Sanitaria (IIS)"
+    ],
     "online": true,
     "titulo": "Instituto de Investigación en Sistemas de Salud Biosistemak",
     "descripcionWeb": "Centrados la investigación en la organización y gestión de servicios de salud y sociosanitarios, y orientados a la generación y aplicación de conocimiento y de valor social y económico.",
     "imagen": "https://www.bio-sistemak.eus/wp-content/uploads/2025/12/biosistemak-logoyoast.png",
     "icono": "https://www.bio-sistemak.eus/wp-content/uploads/2023/09/BIO_FAVICON_16x16.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:26.364Z"
+    "comprobado": "2026-12-13T19:57:38.806Z"
    },
    {
     "id": "citaalzheimer",
@@ -9790,7 +9814,7 @@
     "rvcti": "Organizaciones de I+D sanitaria",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:27.989Z"
+    "comprobado": "2026-12-13T19:57:40.243Z"
    },
    {
     "id": "tecnalia",
@@ -9810,7 +9834,7 @@
     "imagen": "https://www.tecnalia.com/fixtures/opengraph.jpg",
     "icono": "https://www.tecnalia.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:27.011Z"
+    "comprobado": "2026-12-13T19:57:38.147Z"
    },
    {
     "id": "ikerlan",
@@ -9824,13 +9848,9 @@
     "descripcion": "Centro tecnológico de MONDRAGON especializado en electrónica, sistemas embebidos, IA industrial, ciberseguridad y almacenamiento de energía.",
     "rvcti": "Centros tecnológicos multifocalizados",
     "brta": true,
-    "online": true,
-    "titulo": "Transferencia tecnológica a empresas | IKERLAN",
-    "descripcionWeb": "Centro tecnológico especializado en tecnologías digitales e inteligencia artificial, sistemas electrónicos embebidos, ciberseguridad, energía y mecatrónica.",
-    "imagen": "https://www.ikerlan.es/sites/default/files/styles/breakpoint_769/public/2023-12/Ikerlan-home-unete-al-equipo.jpg",
-    "icono": "https://www.ikerlan.es/themes/custom/ikerlan/react/dist/favicon.svg",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:26.895Z"
+    "comprobado": "2026-12-13T19:58:00.493Z"
    },
    {
     "id": "vicomtech",
@@ -9850,7 +9870,7 @@
     "imagen": "https://www.vicomtech.org/dist/img/meta-tag-images/og_image.png",
     "icono": "https://www.vicomtech.org/dist/img/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:27.962Z"
+    "comprobado": "2026-12-13T19:57:39.348Z"
    },
    {
     "id": "ceit",
@@ -9870,7 +9890,7 @@
     "imagen": null,
     "icono": "https://www.ceit.es/documents/24233193/37513955/faviconCeit.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:27.518Z"
+    "comprobado": "2026-12-13T19:57:39.269Z"
    },
    {
     "id": "tekniker",
@@ -9890,7 +9910,7 @@
     "imagen": null,
     "icono": "https://www.tekniker.es/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:28.308Z"
+    "comprobado": "2026-12-13T19:57:40.504Z"
    },
    {
     "id": "azterlan",
@@ -9910,7 +9930,7 @@
     "imagen": "https://www.azterlan.es/wp-content/uploads/2021/12/AluQ_calida-mealurgica.png",
     "icono": "https://www.azterlan.es/wp-content/uploads/2022/05/cropped-A-icono-azterlan-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:33.428Z"
+    "comprobado": "2026-12-13T19:57:45.694Z"
    },
    {
     "id": "gaiker",
@@ -9930,7 +9950,7 @@
     "imagen": "https://www.gaiker.es/wp-content/uploads/2022/10/miguel_romano.jpg",
     "icono": "https://www.gaiker.es/wp-content/uploads/2022/05/cropped-GaikerFavicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:57.476Z"
+    "comprobado": "2026-12-13T19:57:46.439Z"
    },
    {
     "id": "ideko",
@@ -9950,7 +9970,7 @@
     "imagen": null,
     "icono": "https://www.ideko.es/img/IDEKO.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:34.052Z"
+    "comprobado": "2026-12-13T19:57:46.870Z"
    },
    {
     "id": "lortek",
@@ -9964,13 +9984,9 @@
     "descripcion": "Tecnologías de unión (soldadura) y fabricación aditiva.",
     "rvcti": "Centros tecnológicos multifocalizados",
     "brta": true,
-    "online": true,
-    "titulo": "LORTEK | Member of Basque Research & Technology Alliance",
-    "descripcionWeb": null,
-    "imagen": null,
-    "icono": "https://www.lortek.es/assets/images/favicon/apple-touch-icon.png",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:29.156Z"
+    "comprobado": "2026-12-13T19:58:04.491Z"
    },
    {
     "id": "cidetec",
@@ -9990,7 +10006,7 @@
     "imagen": null,
     "icono": "https://cidetec.es/assets/logos-cidetec/logo-cidetec-corporativo-CONTRACT-android-chrome-favicon-512x512.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:29.637Z"
+    "comprobado": "2026-12-13T19:57:42.947Z"
    },
    {
     "id": "azti",
@@ -10006,13 +10022,16 @@
     "descripcion": "Investigación marina y alimentaria: pesca sostenible, océanos y alimentación.",
     "rvcti": "Centros tecnológicos sectoriales",
     "brta": true,
+    "tiposExtra": [
+     "Centro tecnológico sectorial"
+    ],
     "online": true,
     "titulo": "AZTI: Centro de investigación marina y alimentaria",
     "descripcionWeb": "AZTI: Centro tecnológico especializado en investigación marina y alimentaria. Soluciones innovadoras para empresas y el sector público.",
     "imagen": null,
     "icono": "https://www.azti.es/wp-content/themes/azti/images/cropped-AZTI_A-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:31.435Z"
+    "comprobado": "2026-12-13T19:57:44.600Z"
    },
    {
     "id": "neiker",
@@ -10028,6 +10047,9 @@
     "descripcion": "Centro público de I+D agrario: producción vegetal y animal, sanidad animal y recursos naturales.",
     "rvcti": "Centros tecnológicos sectoriales",
     "brta": true,
+    "tiposExtra": [
+     "Centro tecnológico sectorial"
+    ],
     "online": true,
     "titulo": "NEIKER | Instituto Vasco de Investigación y Desarrollo Agrario",
     "descripcionWeb": "Investigación, innovación y desarrollo agrario. Mejoramos la competitividad y la sostenibilidad del sector primario a través de la investigación agraria.",
@@ -10036,7 +10058,7 @@
     "responsables": [
      "gv-811"
     ],
-    "comprobado": "2026-12-13T19:33:31.172Z"
+    "comprobado": "2026-12-13T19:57:46.100Z"
    },
    {
     "id": "leartiker",
@@ -10056,7 +10078,7 @@
     "imagen": "https://www.leartiker.com/images/logo_beltza.png",
     "icono": "https://www.leartiker.com/images/leartiker.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:32.338Z"
+    "comprobado": "2026-12-13T19:57:46.590Z"
    },
    {
     "id": "cta",
@@ -10075,7 +10097,7 @@
     "imagen": null,
     "icono": "https://cta.aero/wp-content/uploads/2022/06/cropped-cta-icon_Mesa-de-trabajo-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:34.254Z"
+    "comprobado": "2026-12-13T19:57:48.214Z"
    },
    {
     "id": "mik",
@@ -10094,7 +10116,7 @@
     "imagen": null,
     "icono": "https://mik.mondragon.edu/documents/100267/106615/favicon.ico/f2907374-502c-4a13-b972-d42f791a6b78",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:35.011Z"
+    "comprobado": "2026-12-13T19:57:47.918Z"
    },
    {
     "id": "bicaraba",
@@ -10114,7 +10136,7 @@
     "imagen": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_4wpz7pqjpb9ehvdmpsxgawv4df/9ab911275f0f5af3d14d3c8873524875_1796899402322.png",
     "icono": "https://bicaraba.eus/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:34.385Z"
+    "comprobado": "2026-12-13T19:57:48.214Z"
    },
    {
     "id": "bicgipuzkoa",
@@ -10134,7 +10156,7 @@
     "imagen": "https://www.bicgipuzkoa.eus/wp-content/uploads/2023/02/fondo-home-1.jpg",
     "icono": "https://www.bicgipuzkoa.eus/wp-content/uploads/2022/11/bic-gipuzkoa-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:34.947Z"
+    "comprobado": "2026-12-13T19:57:48.293Z"
    },
    {
     "id": "bhc",
@@ -10147,13 +10169,16 @@
     "claves": [],
     "descripcion": "Clúster de salud y biociencias: empresas biotech, medtech, salud digital y agentes sanitarios.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": true,
     "titulo": "Basque Health Cluster – BHC",
     "descripcionWeb": "Actualidad<br />      Blog<br />      Aktualitatea.Gate2Health aterriza en Euskadi: GSK y Basque Health Cluster unen fuerzas para impulsar la innovación sanitaria.3 Dic 2026<br />Noticias.La compañía farmacéutica GSK, Business Partner de Basque...",
     "imagen": "https://www.basquehealthcluster.org/assets/themes/core-base-child/assets/images/opengraph_image.jpg",
     "icono": "https://www.basquehealthcluster.org/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:35.547Z"
+    "comprobado": "2026-12-13T19:57:49.122Z"
    },
    {
     "id": "gaia",
@@ -10166,13 +10191,16 @@
     "claves": [],
     "descripcion": "Asociación de empresas de tecnologías electrónicas, de la información y telecomunicaciones.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": true,
     "titulo": "GAIA Home View | GAIA Website",
     "descripcionWeb": null,
     "imagen": "https://gaia.es/web/image/website/4/logo?unique=8b65cfa",
     "icono": "https://gaia.es/web/image/website/4/favicon?unique=8b65cfa",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:35.128Z"
+    "comprobado": "2026-12-13T19:57:49.079Z"
    },
    {
     "id": "acicae",
@@ -10190,7 +10218,7 @@
     "imagen": null,
     "icono": "https://www.acicae.es/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:38.100Z"
+    "comprobado": "2026-12-13T19:57:51.772Z"
    },
    {
     "id": "hegan",
@@ -10203,13 +10231,16 @@
     "claves": [],
     "descripcion": "Clúster de la industria aeronáutica y espacial vasca.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": true,
     "titulo": "HEGAN-Basque Aerospace Cluster",
     "descripcionWeb": null,
     "imagen": null,
     "icono": "https://www.hegan.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:36.674Z"
+    "comprobado": "2026-12-13T19:57:49.911Z"
    },
    {
     "id": "clusterenergia",
@@ -10222,9 +10253,12 @@
     "claves": [],
     "descripcion": "Empresas de toda la cadena de valor de la energía: renovables, redes eléctricas, oil & gas e hidrógeno.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:37.270Z"
+    "comprobado": "2026-12-13T19:58:11.486Z"
    },
    {
     "id": "afm",
@@ -10242,7 +10276,7 @@
     "imagen": null,
     "icono": "https://www.afm.es/img/afm.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:36.242Z"
+    "comprobado": "2026-12-13T19:57:50.192Z"
    },
    {
     "id": "basquefood",
@@ -10255,9 +10289,16 @@
     "claves": [],
     "descripcion": "Clúster de la cadena de valor alimentaria. Su nombre oficial es Asociación Clúster de Alimentación de Euskadi (CLUAE).",
     "rvcti": "Agentes de intermediación oferta-demanda",
-    "online": false,
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
+    "online": true,
+    "titulo": null,
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "data:;",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:37.838Z"
+    "comprobado": "2026-12-13T19:57:50.356Z"
    },
    {
     "id": "mlc",
@@ -10270,13 +10311,16 @@
     "claves": [],
     "descripcion": "Clúster de movilidad, transporte y logística.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": true,
     "titulo": "Clúster de Movilidad y Logística de Euskadi",
     "descripcionWeb": null,
     "imagen": "https://mlcluster.com/wp-content/uploads/2026/03/55168296877_41b29b11f1_b.jpg",
     "icono": "https://mlcluster.com/wp-content/uploads/2021/03/favicon-cluster.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:38.660Z"
+    "comprobado": "2026-12-13T19:57:52.735Z"
    },
    {
     "id": "foromaritimo",
@@ -10289,13 +10333,16 @@
     "claves": [],
     "descripcion": "Clúster de la industria marítima: construcción naval, energías marinas y puertos.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": true,
     "titulo": "Foro Marítimo Vasco - Presentación",
     "descripcionWeb": null,
     "imagen": null,
     "icono": "https://foromaritimovasco.com/images/favicons/apple-touch-icon-144x144-precomposed.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:37.633Z"
+    "comprobado": "2026-12-13T19:57:51.281Z"
    },
    {
     "id": "aclima",
@@ -10308,13 +10355,16 @@
     "claves": [],
     "descripcion": "Clúster de empresas medioambientales y de economía circular.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": true,
     "titulo": "Inicio - Aclima",
     "descripcionWeb": "Somos referente y aglutinante de la industria medioambiental de Euskadi con más de 27 años de camino recorrido (ON THE GREEN ROAD).",
     "imagen": null,
     "icono": "https://aclima.eus/wp-content/uploads/cropped-favicon_aclima_512x512-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:37.517Z"
+    "comprobado": "2026-12-13T19:57:51.517Z"
    },
    {
     "id": "buildinn",
@@ -10327,9 +10377,12 @@
     "claves": [],
     "descripcion": "Clúster de toda la cadena de valor de la construcción (antes Eraikune): rehabilitación energética, construcción industrializada, digitalización y sostenibilidad.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:42.031Z"
+    "comprobado": "2026-12-13T19:58:09.066Z"
    },
    {
     "id": "habic",
@@ -10342,13 +10395,16 @@
     "claves": [],
     "descripcion": "Clúster del equipamiento y el mobiliario para hogares, oficinas, hoteles, hospitales y espacios públicos, y de la industria de la madera.",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": true,
     "titulo": "Habic",
     "descripcionWeb": null,
     "imagen": null,
     "icono": "https://habic.eus/wp-content/uploads/2024/03/habic-favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:39.054Z"
+    "comprobado": "2026-12-13T19:57:53.081Z"
    },
    {
     "id": "cluspap",
@@ -10366,7 +10422,7 @@
     "imagen": "https://clusterpapel.com/wp-content/uploads/2026/09/Boton-Web-330.png",
     "icono": "https://clusterpapel.com/wp-content/uploads/2021/05/cluster-fav-300x300.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:38.958Z"
+    "comprobado": "2026-12-13T19:57:53.797Z"
    },
    {
     "id": "siderex",
@@ -10379,13 +10435,12 @@
     "claves": [],
     "descripcion": "Empresas de toda la cadena de valor del acero: productores y transformadores, ingenierías y fabricantes de bienes de equipo y componentes.",
     "rvcti": "Agentes de intermediación oferta-demanda",
-    "online": true,
-    "titulo": "Siderex - Siderex",
-    "descripcionWeb": "El sector siderúrgico español representa a uno de los países productores de acero más sostenibles y uno de los más competitivos en términos globales. ¡Descubre más!",
-    "imagen": "https://www.siderex.es/uploads/2024/11/siderex-og.jpg",
-    "icono": "https://www.siderex.es/themes/siderex/favicon.ico",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:39.452Z"
+    "comprobado": "2026-12-13T19:58:15.483Z"
    },
    {
     "id": "fundicionforja",
@@ -10398,13 +10453,16 @@
     "claves": [],
     "descripcion": "Clúster formado por la Asociación de Fundidores del País Vasco y Navarra (AFV), la Agrupación Española de Exportadores de Fundición (FUNDIGEX) y la Asociación de Industrias de Forja (SIFE).",
     "rvcti": "Agentes de intermediación oferta-demanda",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
     "online": true,
     "titulo": "FEAF – Federación Española de Asociaciones de Fundidores",
     "descripcionWeb": null,
     "imagen": null,
     "icono": "https://feaf.es/wp-content/uploads/2025/11/cropped-FEAF_favicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:40.074Z"
+    "comprobado": "2026-12-13T19:57:55.146Z"
    },
    {
     "id": "mafex",
@@ -10417,13 +10475,12 @@
     "claves": [],
     "descripcion": "Asociación Española de Fabricantes y Exportadores de Material, Equipos y Servicios Ferroviarios: trenes, componentes, infraestructura, señalización e ingeniería ferroviaria.",
     "rvcti": "Agentes de intermediación oferta-demanda",
-    "online": true,
-    "titulo": "Mafex",
-    "descripcionWeb": null,
-    "imagen": null,
-    "icono": "https://mafex.es/wp-content/uploads/fbrfg/apple-touch-icon.png",
+    "tiposExtra": [
+     "Agente de intermediación (RVCTI)"
+    ],
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:41.228Z"
+    "comprobado": "2026-12-13T19:58:17.480Z"
    },
    {
     "id": "uniport",
@@ -10441,7 +10498,7 @@
     "imagen": null,
     "icono": "https://www.uniportbilbao.es/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:40.067Z"
+    "comprobado": "2026-12-13T19:58:01.716Z"
    },
    {
     "id": "cybasque",
@@ -10459,7 +10516,7 @@
     "imagen": "https://www.cybasque.eus/web/image/website/5/logo?unique=20366e6",
     "icono": "https://www.cybasque.eus/web/image/website/5/favicon?unique=20366e6",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:40.448Z"
+    "comprobado": "2026-12-13T19:58:02.645Z"
    },
    {
     "id": "langune",
@@ -10477,7 +10534,7 @@
     "imagen": "https://www.langune.eus/@@site-logo/logo.png",
     "icono": "https://www.langune.eus/++theme++langune-theme/img/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:41.316Z"
+    "comprobado": "2026-12-13T19:58:03.904Z"
    },
    {
     "id": "eskuin",
@@ -10495,7 +10552,7 @@
     "imagen": null,
     "icono": "https://www.eskuin.com/img/afm.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:40.917Z"
+    "comprobado": "2026-12-13T19:58:04.877Z"
    },
    {
     "id": "mondragon",
@@ -10513,7 +10570,7 @@
     "imagen": "https://www.mondragon-corporation.com/wp-content/uploads/2020/05/cropped-logo_out_es_.png",
     "icono": "https://www.mondragon-corporation.com/wp-content/uploads/2019/05/cropped-cropped-logo-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:41.236Z"
+    "comprobado": "2026-12-13T19:58:05.540Z"
    },
    {
     "id": "confebask",
@@ -10531,7 +10588,7 @@
     "imagen": null,
     "icono": "https://www.confebask.eus/sites/default/files/7008Confebask_favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:41.599Z"
+    "comprobado": "2026-12-13T19:58:05.932Z"
    },
    {
     "id": "adegi",
@@ -10545,7 +10602,7 @@
     "descripcion": "Asociación empresarial de Gipuzkoa.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:03.823Z"
+    "comprobado": "2026-12-13T19:58:27.966Z"
    },
    {
     "id": "cebek",
@@ -10559,7 +10616,7 @@
     "descripcion": "Confederación empresarial de Bizkaia.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:43.785Z"
+    "comprobado": "2026-12-13T19:58:08.213Z"
    },
    {
     "id": "sea",
@@ -10573,7 +10630,7 @@
     "descripcion": "Asociación empresarial de Álava.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:03.823Z"
+    "comprobado": "2026-12-13T19:58:30.463Z"
    },
    {
     "id": "bind40",
@@ -10589,7 +10646,7 @@
     "descripcion": "Programa de aceleración del Gobierno Vasco que conecta startups internacionales con grandes empresas industriales vascas.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:43.360Z"
+    "comprobado": "2026-12-13T19:58:10.817Z"
    },
    {
     "id": "kutxa",
@@ -10607,7 +10664,7 @@
     "imagen": null,
     "icono": "https://kutxafundazioa.eus/themes/custom/kutxa/react/build/kutxa-fundazioa-logo.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:43.079Z"
+    "comprobado": "2026-12-13T19:58:11.717Z"
    },
    {
     "id": "bbk",
@@ -10625,7 +10682,7 @@
     "imagen": "https://www.bbk.eus/wp-content/uploads/2022/09/CursoMUBBK.jpg",
     "icono": "https://www.bbk.eus/wp-content/uploads/2018/10/BBK_IGUAL.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:43.795Z"
+    "comprobado": "2026-12-13T19:58:12.194Z"
    },
    {
     "id": "vital",
@@ -10643,7 +10700,7 @@
     "imagen": "https://www.fundacionvital.eus/themes/fundacionvital/images/fundacion-vital-logo.gif",
     "icono": "https://www.fundacionvital.eus/themes/fundacionvital/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:44.533Z"
+    "comprobado": "2026-12-13T19:58:12.480Z"
    },
    {
     "id": "matia",
@@ -10656,13 +10713,16 @@
     "claves": [],
     "descripcion": "Atención a personas mayores y con dependencia e investigación en envejecimiento (Matia Instituto); socio habitual de Adinberri.",
     "rvcti": "Organizaciones de I+D sanitaria",
+    "tiposExtra": [
+     "Organización de I+D sanitaria"
+    ],
     "online": true,
     "titulo": "Fundación Matia",
     "descripcionWeb": "Matia Fundazioa es una Fundación Privada sin ánimo de lucro, con más de 130 años de experiencia en la prestación de servicios sociosanitarios en Gipuzkoa.",
     "imagen": null,
     "icono": "https://www.matiafundazioa.eus/sites/default/files/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:44.635Z"
+    "comprobado": "2026-12-13T19:58:13.329Z"
    },
    {
     "id": "konfekoop",
@@ -10680,7 +10740,7 @@
     "imagen": null,
     "icono": "https://konfekoop.coop/wp-content/uploads/2019/09/cropped-ico_logo-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:48.176Z"
+    "comprobado": "2026-12-13T19:58:14.231Z"
    },
    {
     "id": "ede",
@@ -10698,7 +10758,7 @@
     "imagen": "https://edefundazioa.org/wp-content/uploads/2020/05/froga-730x510.jpg",
     "icono": "https://edefundazioa.org/wp-content/uploads/2019/12/152x152.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:45.185Z"
+    "comprobado": "2026-12-13T19:58:14.124Z"
    },
    {
     "id": "sareensarea",
@@ -10712,7 +10772,7 @@
     "descripcion": "Red que agrupa a las organizaciones del tercer sector social vasco.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:46.775Z"
+    "comprobado": "2026-12-13T19:58:16.436Z"
    },
    {
     "id": "imh",
@@ -10731,7 +10791,7 @@
     "imagen": "https://www.imh.eus/@@site-logo/logo.svg",
     "icono": "https://www.imh.eus/++theme++imh-theme/favicon/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:46.314Z"
+    "comprobado": "2026-12-13T19:58:15.302Z"
    },
    {
     "id": "isea",
@@ -10750,7 +10810,7 @@
     "imagen": null,
     "icono": "https://www.isea.eus/wp-content/uploads/2019/07/isea-ico-60x60.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:48.085Z"
+    "comprobado": "2026-12-13T19:58:15.867Z"
    },
    {
     "id": "euskoiker",
@@ -10765,7 +10825,7 @@
     "rvcti": "Agentes de intermediación oferta-demanda",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:48.821Z"
+    "comprobado": "2026-12-13T19:58:17.191Z"
    },
    {
     "id": "invema",
@@ -10780,7 +10840,7 @@
     "rvcti": "Agentes de intermediación oferta-demanda",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:10.317Z"
+    "comprobado": "2026-12-13T19:58:38.450Z"
    },
    {
     "id": "uzei",
@@ -10799,7 +10859,7 @@
     "imagen": "https://uzei.eus/wp-content/uploads/2022/06/Grupo-6.svg",
     "icono": "https://uzei.eus/wp-content/uploads/2022/06/fabikonoa.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:50.752Z"
+    "comprobado": "2026-12-13T19:58:18.447Z"
    },
    {
     "id": "soziolinguistika",
@@ -10813,7 +10873,7 @@
     "descripcion": "Clúster de sociolingüística: investigación aplicada sobre el uso del euskera.",
     "rvcti": "Agentes de intermediación oferta-demanda",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:48.971Z"
+    "comprobado": "2026-12-13T19:58:17.341Z"
    },
    {
     "id": "saiolan",
@@ -10828,7 +10888,7 @@
     "rvcti": "Agentes de intermediación oferta-demanda",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:52.257Z"
+    "comprobado": "2026-12-13T19:58:21.711Z"
    },
    {
     "id": "aic",
@@ -10847,7 +10907,7 @@
     "imagen": null,
     "icono": "https://www.aicenter.eu/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:55.473Z"
+    "comprobado": "2026-12-13T19:58:23.494Z"
    },
    {
     "id": "ineustar",
@@ -10866,7 +10926,7 @@
     "imagen": null,
     "icono": "https://media.timtul.com/media/web_ineustar/web_ineustar/apple-touch-icon-152x152_20221014092018.jpeg",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:53.348Z"
+    "comprobado": "2026-12-13T19:58:19.415Z"
    },
    {
     "id": "zubigune",
@@ -10885,7 +10945,7 @@
     "imagen": null,
     "icono": "https://zubigune.org/wp-content/uploads/2019/12/favicon-1.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:55.550Z"
+    "comprobado": "2026-12-13T19:58:22.199Z"
    },
    {
     "id": "eitmanufacturing",
@@ -10900,7 +10960,7 @@
     "rvcti": "Agentes de intermediación oferta-demanda",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:57.399Z"
+    "comprobado": "2026-12-13T19:58:23.555Z"
    },
    {
     "id": "goierrieskola",
@@ -10919,7 +10979,7 @@
     "imagen": null,
     "icono": "https://www.goierrieskola.eus/wp-content/uploads/2014/11/logo57.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:56.807Z"
+    "comprobado": "2026-12-13T19:58:23.624Z"
    },
    {
     "id": "baic",
@@ -10938,7 +10998,7 @@
     "imagen": "https://baic.eus/wp-content/uploads/2026/01/Logo-BAIC-vertical.png",
     "icono": "https://baic.eus/wp-content/uploads/2024/11/favicon-300x300.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:59.075Z"
+    "comprobado": "2026-12-13T19:58:25.669Z"
    },
    {
     "id": "baidata",
@@ -10957,7 +11017,7 @@
     "imagen": null,
     "icono": "https://baidata.eu/wp-content/themes/baidata/assets/icon/favicon_baidata.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:58.779Z"
+    "comprobado": "2026-12-13T19:58:24.885Z"
    },
    {
     "id": "museomedicina",
@@ -10976,7 +11036,7 @@
     "imagen": null,
     "icono": "https://www.ehu.eus/o/upv-theme-favicon/favicon.9d3ee45a513720fc21ff9243d43a004e3625af5d.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:33:59.510Z"
+    "comprobado": "2026-12-13T19:58:25.326Z"
    },
    {
     "id": "arkeolan",
@@ -10995,7 +11055,7 @@
     "imagen": null,
     "icono": "https://arkeolan.net/wp-content/uploads/2025/01/arkeolan-favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:01.009Z"
+    "comprobado": "2026-12-13T19:58:26.401Z"
    },
    {
     "id": "elhuyar",
@@ -11014,7 +11074,7 @@
     "imagen": null,
     "icono": "https://www.elhuyar.eus/themes/custom/elhuyar_theme/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:00.491Z"
+    "comprobado": "2026-12-13T19:58:26.677Z"
    },
    {
     "id": "aquarium",
@@ -11033,7 +11093,7 @@
     "imagen": "https://aquariumss.com/wp-content/uploads/2020/10/home.jpg",
     "icono": "https://aquariumss.com/wp-content/uploads/2026/10/cropped-aquarium-favicon-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:02.162Z"
+    "comprobado": "2026-12-13T19:58:27.923Z"
    },
    {
     "id": "euskoikaskuntza",
@@ -11052,7 +11112,7 @@
     "imagen": null,
     "icono": "https://www.eusko-ikaskuntza.eus/img/ico/apple-touch-icon-precomposed.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:01.461Z"
+    "comprobado": "2026-12-13T19:58:27.418Z"
    },
    {
     "id": "aranzadi",
@@ -11071,7 +11131,7 @@
     "imagen": null,
     "icono": "https://www.aranzadi.eus/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:01.913Z"
+    "comprobado": "2026-12-13T19:58:27.546Z"
    },
    {
     "id": "euskomedia",
@@ -11090,7 +11150,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:02.024Z"
+    "comprobado": "2026-12-13T19:58:28.051Z"
    },
    {
     "id": "ramPV",
@@ -11103,13 +11163,9 @@
     "claves": [],
     "descripcion": "Academia que promueve y difunde el conocimiento médico.",
     "rvcti": "Agentes de difusión de la ciencia, la tecnología y la innovación",
-    "online": true,
-    "titulo": "RAMPV EHMEA – Real Academia de medicina del País Vasco",
-    "descripcionWeb": null,
-    "imagen": "http://www.ehmea-rampv.org/wp-content/uploads/2026/10/Biblioteca-medica-universitaria-al-atardecer.png",
-    "icono": "https://www.ehmea-rampv.org/wp-content/uploads/2026/09/cropped-Logo_MEDIKUNTZAREN-AKADEMIA-180x180.jpg",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:04.208Z"
+    "comprobado": "2026-12-13T19:58:49.932Z"
    },
    {
     "id": "ueu",
@@ -11128,7 +11184,7 @@
     "imagen": null,
     "icono": "https://www.ueu.eus/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:03.303Z"
+    "comprobado": "2026-12-13T19:58:29.422Z"
    },
    {
     "id": "aotek",
@@ -11147,7 +11203,7 @@
     "imagen": null,
     "icono": "https://www.aotek.es/wp-content/uploads/2025/11/ico-fagorautomation-1.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:02.970Z"
+    "comprobado": "2026-12-13T19:58:28.901Z"
    },
    {
     "id": "cafid",
@@ -11166,7 +11222,7 @@
     "imagen": null,
     "icono": "https://www.cafmobility.com/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:04.620Z"
+    "comprobado": "2026-12-13T19:58:29.218Z"
    },
    {
     "id": "inatec",
@@ -11185,7 +11241,7 @@
     "imagen": null,
     "icono": "https://www.otua.net/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:05.857Z"
+    "comprobado": "2026-12-13T19:58:30.724Z"
    },
    {
     "id": "sidenorid",
@@ -11204,7 +11260,7 @@
     "imagen": "https://www.sidenor.com/wp-content/uploads/2024/05/sidenor-portada-somos-steeler-acero-europe.png",
     "icono": "https://www.sidenor.com/wp-content/uploads/2025/03/cropped-Logo-Sidenor-Icon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:04.587Z"
+    "comprobado": "2026-12-13T19:58:30.086Z"
    },
    {
     "id": "edertek",
@@ -11223,7 +11279,7 @@
     "imagen": null,
     "icono": "https://www.fagorederlan.com/o/ederlan-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:05.325Z"
+    "comprobado": "2026-12-13T19:58:31.258Z"
    },
    {
     "id": "cikatek",
@@ -11242,7 +11298,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:05.386Z"
+    "comprobado": "2026-12-13T19:58:31.061Z"
    },
    {
     "id": "tubacexinnovacion",
@@ -11261,7 +11317,7 @@
     "imagen": null,
     "icono": "https://www.tubacex.com/wp-content/uploads/2019/07/cropped-logo_Tubacex-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:06.433Z"
+    "comprobado": "2026-12-13T19:58:32.285Z"
    },
    {
     "id": "eipc",
@@ -11280,7 +11336,7 @@
     "imagen": null,
     "icono": "https://www.eibarprecisioncasting.com/wp-content/uploads/2022/10/favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:08.947Z"
+    "comprobado": "2026-12-13T19:58:35.116Z"
    },
    {
     "id": "ametzagaina",
@@ -11299,7 +11355,7 @@
     "imagen": "https://ametzagaina.eus/wp-content/uploads/2025/02/adur-logo.png",
     "icono": "https://ametzagaina.eus/wp-content/uploads/2025/02/favicon-2-300x300.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:06.895Z"
+    "comprobado": "2026-12-13T19:58:32.432Z"
    },
    {
     "id": "maier",
@@ -11318,7 +11374,7 @@
     "imagen": null,
     "icono": "https://www.maier.es/wp-content/uploads/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:07.826Z"
+    "comprobado": "2026-12-13T19:58:33.526Z"
    },
    {
     "id": "ormazabal",
@@ -11337,7 +11393,7 @@
     "imagen": "https://www.ormazabal.com/wp-content/themes/ormazabal/assets/images/ormazabal_logo.svg",
     "icono": "https://www.ormazabal.com/wp-content/uploads/2023/06/cropped-recurso_grafico_rgb-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:07.203Z"
+    "comprobado": "2026-12-13T19:58:33.650Z"
    },
    {
     "id": "abccompressors",
@@ -11356,7 +11412,7 @@
     "imagen": "https://www.abc-compressors.com/wp-content/uploads/abccompressors-hitos-Actualmente-5e71e5cd6e3b5-ficha.jpg",
     "icono": "https://www.abc-compressors.com/wp-content/uploads/cropped-favicon-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:07.752Z"
+    "comprobado": "2026-12-13T19:58:34.075Z"
    },
    {
     "id": "vicinay",
@@ -11371,7 +11427,7 @@
     "rvcti": "Unidades de I+D empresariales",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:09.479Z"
+    "comprobado": "2026-12-13T19:58:36.027Z"
    },
    {
     "id": "arcelormittal",
@@ -11386,7 +11442,7 @@
     "rvcti": "Unidades de I+D empresariales",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:09.049Z"
+    "comprobado": "2026-12-13T19:58:35.377Z"
    },
    {
     "id": "bti",
@@ -11405,7 +11461,7 @@
     "imagen": null,
     "icono": "https://bti-biotechnologyinstitute.com/documents/840351/0/favicon-bti.svg/3c0a9038-20c0-7e6d-fd58-0fa5dffd9279",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:08.278Z"
+    "comprobado": "2026-12-13T19:58:34.643Z"
    },
    {
     "id": "cetest",
@@ -11424,7 +11480,7 @@
     "imagen": null,
     "icono": "https://cetestgroup.com/wp-content/uploads/2017/07/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:10.443Z"
+    "comprobado": "2026-12-13T19:58:36.893Z"
    },
    {
     "id": "hispavista",
@@ -11443,7 +11499,7 @@
     "imagen": null,
     "icono": "https://hispavistalabs.com/wp-content/uploads/2026/05/favicon-hispavista-labs.svg",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:08.740Z"
+    "comprobado": "2026-12-13T19:58:35.414Z"
    },
    {
     "id": "glual",
@@ -11456,13 +11512,9 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Glual, en Azpeitia. Ámbitos de aplicación: bienes de equipo, metal, materiales y procesos, servicios avanzados (ingeniería y TIC), electrónica de potencia.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": true,
-    "titulo": "Glual | Your partner in hydraulic technologies",
-    "descripcionWeb": "Más de 50 años de trayectoria en el sector hidráulico. Somos una empresa de referencia, especializada en ofrecer soluciones innovadoras.",
-    "imagen": "https://www.glual.com/wp-content/uploads/Glual-excelencia-soluciones-fiables.jpg",
-    "icono": "https://www.glual.com/wp-content/uploads/cropped-glual-favicon-180x180.png",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:10.247Z"
+    "comprobado": "2026-12-13T19:58:57.926Z"
    },
    {
     "id": "ikergune",
@@ -11481,7 +11533,7 @@
     "imagen": "https://www.ikergune.com/images/social/x.jpg",
     "icono": "https://www.ikergune.com/images/favicon/favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:10.113Z"
+    "comprobado": "2026-12-13T19:58:36.742Z"
    },
    {
     "id": "stirling",
@@ -11500,7 +11552,7 @@
     "imagen": "https://mc3.es/wp-content/uploads/2024/12/que-es_1_mc3.jpg",
     "icono": "https://mc3.es/wp-content/uploads/2024/12/cropped-favicon-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:10.037Z"
+    "comprobado": "2026-12-13T19:58:37.200Z"
    },
    {
     "id": "homecarelab",
@@ -11514,7 +11566,7 @@
     "descripcion": "Unidad de I+D empresarial de Home Care Lab, en Bilbao. Ámbitos de aplicación: servicios avanzados (ingeniería y TIC), salud, alimentación, ocio y cultura.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:09.629Z"
+    "comprobado": "2026-12-13T19:58:36.892Z"
    },
    {
     "id": "wec",
@@ -11533,7 +11585,7 @@
     "imagen": null,
     "icono": "https://grupowec.es/wp-content/uploads/2023/10/cropped-favicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:11.285Z"
+    "comprobado": "2026-12-13T19:58:38.827Z"
    },
    {
     "id": "laintec",
@@ -11552,7 +11604,7 @@
     "imagen": "https://www.daisalux.com/fileadmin/_processed_/e/7/csm_planificacion_dx_home_a4bad19d77.jpg",
     "icono": "https://www.daisalux.com/_assets/fe89fa2538cab73d97769d3eb5729958/Favicon/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:11.260Z"
+    "comprobado": "2026-12-13T19:58:38.176Z"
    },
    {
     "id": "oronaeic",
@@ -11571,7 +11623,7 @@
     "imagen": null,
     "icono": "https://www.orona-group.com/themes/custom/orona/icons/apple-touch-icon.png?v=2",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:11.257Z"
+    "comprobado": "2026-12-13T19:58:38.455Z"
    },
    {
     "id": "biokeralty",
@@ -11586,7 +11638,7 @@
     "rvcti": "Unidades de I+D empresariales",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:15.348Z"
+    "comprobado": "2026-12-13T19:59:00.422Z"
    },
    {
     "id": "koniker",
@@ -11605,7 +11657,7 @@
     "imagen": null,
     "icono": "https://www.koniker.coop/wp-content/themes/koniker/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:12.686Z"
+    "comprobado": "2026-12-13T19:58:40.543Z"
    },
    {
     "id": "ziv",
@@ -11619,7 +11671,7 @@
     "descripcion": "Unidad de I+D empresarial de ZIV, en Zamudio. Ámbitos de aplicación: redes eléctricas, electrónica de potencia.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:10.593Z"
+    "comprobado": "2026-12-13T19:58:38.605Z"
    },
    {
     "id": "autotech",
@@ -11638,7 +11690,7 @@
     "imagen": null,
     "icono": "https://www.gestamp.com/en/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:12.061Z"
+    "comprobado": "2026-12-13T19:58:40.178Z"
    },
    {
     "id": "i3b",
@@ -11652,7 +11704,7 @@
     "descripcion": "Unidad de I+D empresarial de Ibermática, en Donostia. Ámbitos de aplicación: máquina-herramienta, automoción, servicios avanzados (ingeniería y TIC), redes eléctricas, salud.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:11.408Z"
+    "comprobado": "2026-12-13T19:58:38.978Z"
    },
    {
     "id": "dominion",
@@ -11671,7 +11723,7 @@
     "imagen": "https://www.dominion-global.com/files//2022/10/11/dominion-global.jpg",
     "icono": "https://www.dominion-global.com/images/cropped-dominion-fav-icon-32x32.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:13.241Z"
+    "comprobado": "2026-12-13T19:58:40.159Z"
    },
    {
     "id": "edai",
@@ -11690,7 +11742,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:12.859Z"
+    "comprobado": "2026-12-13T19:58:41.714Z"
    },
    {
     "id": "arteche",
@@ -11709,7 +11761,7 @@
     "imagen": null,
     "icono": "https://www.arteche.com/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:12.114Z"
+    "comprobado": "2026-12-13T19:58:41.107Z"
    },
    {
     "id": "sapa",
@@ -11722,9 +11774,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de SAPA, en Andoain. Ámbitos de aplicación: máquina-herramienta, bienes de equipo, automoción, electrónica de potencia.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": null,
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "data:;",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:14.417Z"
+    "comprobado": "2026-12-13T19:58:40.883Z"
    },
    {
     "id": "cieidi",
@@ -11743,7 +11799,7 @@
     "imagen": null,
     "icono": "https://www.cieautomotive.com/documents/10182/1623948/favicon/ab1ba72b-2c92-c026-6f0a-087375480f0b",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:13.077Z"
+    "comprobado": "2026-12-13T19:58:41.756Z"
    },
    {
     "id": "ikor",
@@ -11762,7 +11818,7 @@
     "imagen": "https://www.connectgroup.com/wp-content/uploads/2026/11/loc-kampen-4.jpg",
     "icono": "https://www.connectgroup.com/wp-content/uploads/2026/09/ico-connect.svg",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.211Z"
+    "comprobado": "2026-12-13T19:58:43.038Z"
    },
    {
     "id": "draxton",
@@ -11781,7 +11837,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:13.872Z"
+    "comprobado": "2026-12-13T19:58:42.301Z"
    },
    {
     "id": "innovalia",
@@ -11800,7 +11856,7 @@
     "imagen": null,
     "icono": "https://innovalia.org/wp-content/uploads/2016/04/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.404Z"
+    "comprobado": "2026-12-13T19:58:44.157Z"
    },
    {
     "id": "guascor",
@@ -11819,7 +11875,7 @@
     "imagen": null,
     "icono": "https://guascor-energy.com/wp-content/uploads/2022/11/Guascor-favico.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:14.156Z"
+    "comprobado": "2026-12-13T19:58:43.512Z"
    },
    {
     "id": "egile",
@@ -11832,13 +11888,9 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Egile, en Mendaro. Ámbitos de aplicación: máquina-herramienta, aeronáutica, servicios avanzados (ingeniería y TIC), salud.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": true,
-    "titulo": "Alta precisión en mecánica | Egile",
-    "descripcionWeb": "Egile, empresa industrial especializada en mecánica de alta precisión",
-    "imagen": null,
-    "icono": "https://www.egile.es/images/favicon/apple-icon-57x57.png",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:15.275Z"
+    "comprobado": "2026-12-13T19:59:05.417Z"
    },
    {
     "id": "zigor",
@@ -11857,7 +11909,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:14.785Z"
+    "comprobado": "2026-12-13T19:58:44.100Z"
    },
    {
     "id": "petronor",
@@ -11876,7 +11928,7 @@
     "imagen": null,
     "icono": "https://petronor.eus/wp-content/uploads/2024/07/favicon-16x16-1.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.523Z"
+    "comprobado": "2026-12-13T19:58:45.389Z"
    },
    {
     "id": "ingeteam",
@@ -11890,12 +11942,12 @@
     "descripcion": "Unidad de I+D empresarial de Ingeteam, en Zamudio. Ámbitos de aplicación: bienes de equipo, aeronáutica, ferrocarril, naval, generación de energía.",
     "rvcti": "Unidades de I+D empresariales",
     "online": true,
-    "titulo": "Ingeteam | Energy conversion and automation",
-    "descripcionWeb": "Discover Ingeteam's energy conversion and control solutions for renewable, industrial, and power grid applications.",
+    "titulo": "Home | Ingeteam",
+    "descripcionWeb": null,
     "imagen": null,
     "icono": "https://www.ingeteam.com/themes/custom/ingeteam/react/build/ingeteam.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.218Z"
+    "comprobado": "2026-12-13T19:58:45.092Z"
    },
    {
     "id": "rpk",
@@ -11914,7 +11966,7 @@
     "imagen": "https://rpk-global.com/thumbs/admin_image/6970ebc6389d8_RPK-Group.jpg-Recuperado.png",
     "icono": "https://rpk-global.com/images/apple-icon.png?s=10413",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:17.379Z"
+    "comprobado": "2026-12-13T19:58:46.683Z"
    },
    {
     "id": "createch",
@@ -11927,13 +11979,9 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Createch Medical, en Mendaro. Ámbitos de aplicación: metal, servicios avanzados (ingeniería y TIC), salud.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": true,
-    "titulo": "Home",
-    "descripcionWeb": "Description Description Description Description Description.",
-    "imagen": null,
-    "icono": "https://www.createchmedical.com/img/favicon.ico",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.586Z"
+    "comprobado": "2026-12-13T19:59:07.914Z"
    },
    {
     "id": "iparlat",
@@ -11952,7 +12000,7 @@
     "imagen": null,
     "icono": "https://www.iparlat.com/wp-content/uploads/2022/01/cropped-icono-iparlat-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.705Z"
+    "comprobado": "2026-12-13T19:58:47.314Z"
    },
    {
     "id": "rheinmetall",
@@ -11971,7 +12019,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:17.127Z"
+    "comprobado": "2026-12-13T19:58:48.249Z"
    },
    {
     "id": "avsnext",
@@ -11985,7 +12033,7 @@
     "descripcion": "Unidad de I+D empresarial de AVS, en Vitoria-Gasteiz. Ámbitos de aplicación: bienes de equipo, generación de energía.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.553Z"
+    "comprobado": "2026-12-13T19:58:48.399Z"
    },
    {
     "id": "bearinn",
@@ -12004,7 +12052,7 @@
     "imagen": "https://www.laulagun.com/wp-content/uploads/2026/11/laulagun-og-share.jpg",
     "icono": "https://www.laulagun.com/wp-content/uploads/2026/10/cropped-favicon-512-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:17.547Z"
+    "comprobado": "2026-12-13T19:58:49.721Z"
    },
    {
     "id": "etra",
@@ -12018,7 +12066,7 @@
     "descripcion": "Unidad de I+D empresarial de Grupo ETRA, en Donostia. Ámbitos de aplicación: utillaje, materiales y procesos, servicios avanzados (ingeniería y TIC).",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.703Z"
+    "comprobado": "2026-12-13T19:58:49.871Z"
    },
    {
     "id": "multiverse",
@@ -12037,7 +12085,7 @@
     "imagen": "https://cdn.sanity.io/images/ls8k7ser/production/6bf1fb7605936de1b8d8ef35d16d9346a1ccd36f-3225x2150.jpg?w=1200&h=630&fit=crop",
     "icono": "https://multiversecomputing.com/apple-icon.png?apple-icon.3y2zhthwz5ibd.png",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.992Z"
+    "comprobado": "2026-12-13T19:58:50.223Z"
    },
    {
     "id": "fonlabs",
@@ -12051,7 +12099,7 @@
     "descripcion": "Unidad de I+D empresarial de Fon, en Bilbao. Ámbitos de aplicación: servicios avanzados (ingeniería y TIC), ocio y cultura.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:16.854Z"
+    "comprobado": "2026-12-13T19:58:50.082Z"
    },
    {
     "id": "sarenet",
@@ -12070,7 +12118,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:17.265Z"
+    "comprobado": "2026-12-13T19:58:50.782Z"
    },
    {
     "id": "novattia",
@@ -12083,13 +12131,9 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Novattia, en Sondika. Ámbitos de aplicación: materiales y procesos, servicios avanzados (ingeniería y TIC).",
     "rvcti": "Unidades de I+D empresariales",
-    "online": true,
-    "titulo": "Inicio - Novattia",
-    "descripcionWeb": null,
-    "imagen": null,
-    "icono": "https://www.novattia.com/wp-content/uploads/2021/10/cropped-novattia_icono-180x180.jpg",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:20.348Z"
+    "comprobado": "2026-12-13T19:59:12.411Z"
    },
    {
     "id": "bcv",
@@ -12103,7 +12147,7 @@
     "descripcion": "Unidad de I+D empresarial de BCV, en Donostia. Ámbitos de aplicación: salud.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:17.141Z"
+    "comprobado": "2026-12-13T19:58:50.932Z"
    },
    {
     "id": "couth",
@@ -12122,7 +12166,7 @@
     "imagen": "https://www.couth.com/wp-content/uploads/2026/07/c.png",
     "icono": "https://www.couth.com/wp-content/uploads/2023/12/favicon.webp",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:17.469Z"
+    "comprobado": "2026-12-13T19:58:51.144Z"
    },
    {
     "id": "talgo",
@@ -12136,7 +12180,7 @@
     "descripcion": "Unidad de I+D empresarial de Talgo, en Bilbao. Ámbitos de aplicación: ferrocarril.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:17.292Z"
+    "comprobado": "2026-12-13T19:58:51.294Z"
    },
    {
     "id": "bam",
@@ -12149,15 +12193,11 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial en Vitoria-Gasteiz. Ámbitos de aplicación: automoción.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": true,
-    "titulo": "Inicio - BaM Center",
-    "descripcionWeb": "En el BaM investigamos con tecnología de vanguardia, formamos y colaboramos con empresas y profesionales para transformar la industria.",
-    "imagen": "https://bamcenter.es/wp-content/uploads/2026/02/androide-bam-scaled.png",
-    "icono": "https://bamcenter.es/wp-content/uploads/2025/12/cropped-android-chrome-512x512-1-180x180.png",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-13T19:34:24.169Z"
+    "comprobado": "2026-12-13T19:59:13.909Z"
    }
   ],
-  "actualizado": "2026-12-13T19:34:24.319Z"
+  "actualizado": "2026-12-13T19:59:14.059Z"
  }
 }
