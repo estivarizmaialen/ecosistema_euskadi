@@ -454,7 +454,8 @@ async function scrapeEcosistema(gobierno) {
       .filter((c) => (a.claves || []).some((k) => c.cargo.toLowerCase().includes(k.toLowerCase())))
       .map((c) => c.id);
     let meta = { online: false };
-    try {
+    if (!a.web) meta = {};
+    else try {
       const { text: h, url } = await fetchText(a.web, { retries: 1, timeout: 15000 });
       const m = (re) => decode(re.exec(h)?.[1] || '').trim() || null;
       const ogImage = m(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)/i) || m(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i);

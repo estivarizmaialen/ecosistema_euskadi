@@ -89,7 +89,7 @@
         { "institucion": "araba", "departamento": "Desarrollo Económico y Sostenibilidad", "participacion": "participa", "papel": "Programas forales de desarrollo económico e innovación.", "cargos": ["@titular", "Desarrollo Económico e Innovación"] }
       ],
       "ecosistema": [
-        { "nombre": "Políticas, red tecnológica y aceleración", "participacion": "participa", "ids": ["spri", "brta", "pte", "bind40"] },
+        { "nombre": "Políticas, red tecnológica y aceleración", "participacion": "participa", "ids": ["spri", "brta", "bind40"] },
         { "nombre": "Centros tecnológicos", "participacion": "participa", "ids": ["tecnalia", "ikerlan", "vicomtech", "ceit", "tekniker", "azterlan", "gaiker", "ideko", "lortek"] },
         { "nombre": "Clústeres y grupos industriales", "participacion": "participa", "ids": ["afm", "gaia", "acicae", "hegan", "mondragon", "siderex", "fundicionforja", "cybasque"] },
         { "nombre": "Sectores y apoyo a la empresa", "participacion": "podria", "ids": ["bcsc", "innobasque", "basquetrade", "clusterenergia", "foromaritimo", "mlc", "cidetec", "confebask", "adegi", "cebek", "sea", "lanbide", "beaz", "bicgipuzkoa", "bicaraba", "habic", "cluspap", "buildinn", "eskuin"] },

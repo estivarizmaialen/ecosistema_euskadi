@@ -323,7 +323,8 @@ function modalForal({ c, t }) {
 const FAMILIAS_TIPO = [
   { id: 'universidades', nombre: 'Universidades', tipos: ['Universidad pública', 'Universidad cooperativa', 'Universidad privada', 'Facultad y centro de investigación'] },
   { id: 'fundaciones', nombre: 'Fundaciones', tipos: ['Fundación pública', 'Fundación foral', 'Fundación universitaria', 'Fundación', 'Fundación (cuidados y envejecimiento)'] },
-  { id: 'institutos', nombre: 'Institutos y centros de investigación', tipos: ['BERC – Centro de excelencia', 'CIC – Centro de Investigación Cooperativa', 'Instituto de Investigación Sanitaria (IIS)', 'Instituto de investigación', 'Instituto de investigación en servicios de salud', 'Centro de investigación (CSIC-UPV/EHU)'] },
+  { id: 'institutos', nombre: 'Institutos y centros de investigación', tipos: ['BERC – Centro de excelencia', 'CIC – Centro de Investigación Cooperativa', 'Instituto de Investigación Sanitaria (IIS)', 'Instituto de investigación', 'Instituto de investigación en servicios de salud', 'Centro de investigación (CSIC-UPV/EHU)', 'Organización de I+D sanitaria'] },
+  { id: 'centrostec', nombre: 'Centros tecnológicos', tipos: ['Centro tecnológico (BRTA)', 'Centro tecnológico sectorial'] },
   { id: 'agencias', nombre: 'Agencias', tipos: ['Agencia pública', 'Agencia de innovación (público-privada)', 'Alianza de investigación', 'Agencia foral (BIC Bizkaia)', 'Agencia de desarrollo comarcal'] },
 ];
 const familiaTipo = (valor) => FAMILIAS_TIPO.find((f) => `familia:${f.id}` === valor);
@@ -391,7 +392,7 @@ function modalEco(a) {
     ${a.descripcionWeb ? `<div class="m-sec"><h3>Cómo se presenta en su web</h3><p>${esc(a.descripcionWeb)}</p></div>` : ''}
     <div class="m-sec"><h3>Papel en la cuádruple hélice</h3><p class="explica">${esc(H.descripcion)}</p></div>
     ${resp.length ? `<div class="m-sec"><h3>Responsables públicos (Gobierno Vasco)</h3><ul class="roles">${resp.map((c) => `<li><a href="#" data-open="gob:${c.id}">${esc(c.nombre)}</a><small>${esc(c.cargo)}</small></li>`).join('')}</ul></div>` : ''}
-    <div class="links"><a class="btn primary" href="${esc(a.web)}" target="_blank" rel="noopener">Visitar web ↗</a></div>
+    ${a.web ? `<div class="links"><a class="btn primary" href="${esc(a.web)}" target="_blank" rel="noopener">Visitar web ↗</a></div>` : ''}
     ${a.online === false ? `<p class="card-role" style="margin-top:10px">⚠️ La web no respondió en la última comprobación (${fecha(a.comprobado)}).</p>` : ''}`;
 }
 
@@ -483,6 +484,8 @@ function renderGlosario() {
       ['BIC', 'Business Innovation Centre: incubadoras que ayudan a crear y hacer crecer empresas innovadoras (BIC Araba, BIC Gipuzkoa, Beaz en Bizkaia).'],
       ['Agencia de desarrollo comarcal', 'Entidad pública promovida por los ayuntamientos de una comarca, a menudo mediante una mancomunidad o una sociedad pública, para impulsar el empleo, el emprendimiento y el tejido empresarial de su territorio. La mayoría se agrupa en Garapen, la Asociación Vasca de Agencias de Desarrollo.'],
       ['Clúster', 'Asociación de empresas de un mismo sector y sus agentes de apoyo para cooperar en innovación, internacionalización y formación.'],
+      ['RVCTI', 'Red Vasca de Ciencia, Tecnología e Innovación: registro oficial del Gobierno Vasco con los agentes acreditados para hacer o impulsar investigación e innovación (universidades, centros tecnológicos, BERC, CIC, unidades de I+D de empresas, agentes de intermediación y de difusión de la ciencia).'],
+      ['Unidad de I+D empresarial', 'Departamento o filial de investigación de una empresa, acreditado en la RVCTI. Puede recibir ayudas públicas a la I+D como agente de la red.'],
       ['IIS', 'Instituto de Investigación Sanitaria acreditado por el ISCIII: une hospitales, atención primaria y universidad para investigar en salud (Biogipuzkoa, Biobizkaia, Bioaraba).'],
     ].map(([t, d]) => `<div class="gl"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
 }
