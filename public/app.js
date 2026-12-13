@@ -328,6 +328,8 @@ const FAMILIAS_TIPO = [
   { id: 'gipuzkoa', nombre: 'Iniciativas de la Diputación de Gipuzkoa', tipos: ['Iniciativa de la Diputación de Gipuzkoa (fundación foral)', 'Iniciativa de la Diputación de Gipuzkoa (laboratorio)', 'Iniciativa de la Diputación de Gipuzkoa (programa foral)'] },
   { id: 'agencias', nombre: 'Agencias', tipos: ['Agencia pública', 'Agencia de innovación (público-privada)', 'Alianza de investigación', 'Agencia foral (BIC Bizkaia)', 'Agencia de desarrollo comarcal'] },
 ];
+// Tipo principal y tipos adicionales: una entidad puede estar en varias agrupaciones (campo 'tiposExtra')
+const tiposDe = (a) => [a.tipo, ...(a.tiposExtra || [])];
 const familiaTipo = (valor) => FAMILIAS_TIPO.find((f) => `familia:${f.id}` === valor);
 // Redes a las que pertenece una entidad (campos 'rvcti' y 'brta' del catálogo)
 const REDES = [
@@ -353,7 +355,7 @@ function renderEcosistema() {
     .join('');
   const base = E.agentes.filter((a) => !S.eHelice || a.helice === S.eHelice);
   const terrs = [...new Set(base.map((a) => a.territorio))].sort();
-  const tipos = [...new Set(base.map((a) => a.tipo))].sort((a, b) => a.localeCompare(b, 'es'));
+  const tipos = [...new Set(base.flatMap(tiposDe))].sort((a, b) => a.localeCompare(b, 'es'));
   $('#f-ecosistema').innerHTML =
     `<select class="chip" id="eterr"><option value="">Todos los territorios</option>${terrs.map((t) => `<option ${S.eTerr === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>` +
     `<select class="chip" id="etipo"><option value="">Todos los tipos</option>${opcionesTipo(tipos)}</select>` +
@@ -361,11 +363,11 @@ function renderEcosistema() {
 
   const familia = familiaTipo(S.eTipo);
   const red = redTipo(S.eTipo);
-  const okTipo = (a) => !S.eTipo || (red ? red.es(a) : familia ? familia.tipos.includes(a.tipo) : a.tipo === S.eTipo);
+  const okTipo = (a) => !S.eTipo || (red ? red.es(a) : familia ? tiposDe(a).some((t) => familia.tipos.includes(t)) : tiposDe(a).includes(S.eTipo));
   const lista = base.filter((a) => (!S.eTerr || a.territorio === S.eTerr) && okTipo(a) && match(a.nombre, a.siglas, a.tipo, a.descripcion, a.territorio));
   // Al elegir un grupo, las entidades se muestran por subgrupos
   const grupos = red ? [...new Set(lista.map(red.grupo))].sort((x, y) => x.localeCompare(y, 'es')) : familia?.tipos;
-  const enGrupo = (a, t) => (red ? red.grupo(a) : a.tipo) === t;
+  const enGrupo = (a, t) => (red ? red.grupo(a) === t : tiposDe(a).includes(t));
   const html = grupos
     ? grupos
         .map((t) => {
@@ -397,6 +399,7 @@ function modalEco(a) {
   const H = S.data.ecosistema.helices[a.helice];
   const resp = a.responsables.map((id) => S.data.gobierno?.cargos.find((c) => c.id === id)).filter(Boolean);
   return `<div class="m-head" style="--hc:var(--h-${a.helice})">${logo(a)}<div><h2>${esc(a.nombre)}</h2><div class="card-role">${esc(a.tipo)} · ${esc(a.territorio)}</div>
+    ${a.tiposExtra?.length ? `<div class="card-role">También: ${a.tiposExtra.map(esc).join(' · ')}</div>` : ''}
     <span class="badge" style="background:color-mix(in srgb, var(--h-${a.helice}) 16%, transparent)">Hélice: ${esc(H.nombre)}</span></div></div>
     ${a.imagen ? `<img src="${esc(a.imagen)}" alt="" referrerpolicy="no-referrer" style="width:100%;max-height:200px;object-fit:contain;background:#fff;border:1px solid var(--border);border-radius:10px" onerror="this.remove()">` : ''}
     <div class="m-sec"><h3>Qué es</h3><p>${esc(a.descripcion)}</p></div>
