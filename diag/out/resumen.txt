@@ -1,0 +1,53 @@
+== https://www.legebiltzarra.eus/portal/es/parlamentarios-y-organos/parlamentarios
+curl: (28) Connection timed out after 40000 milliseconds
+code=000 final=https://www.legebiltzarra.eus/portal/es/parlamentarios-y-organos/parlamentarios ip= size=0
+== https://www.legebiltzarra.eus/
+curl: (28) Connection timed out after 40000 milliseconds
+code=000 final=https://www.legebiltzarra.eus/ ip= size=0
+== http://www.legebiltzarra.eus/
+curl: (28) Connection timed out after 40001 milliseconds
+code=000 final=http://www.legebiltzarra.eus/ ip= size=0
+== https://legebiltzarra.eus/
+curl: (28) Connection timed out after 40000 milliseconds
+code=000 final=https://legebiltzarra.eus/ ip= size=0
+== https://www.parlamentovasco.euskolegebiltzarra.org/
+curl: (6) Could not resolve host: www.parlamentovasco.euskolegebiltzarra.org
+code=000 final=https://www.parlamentovasco.euskolegebiltzarra.org/ ip= size=0
+== https://www.euskadi.eus/parlamento-vasco/r61-vedorok/es/
+code=200 final=https://www.euskadi.eus/parlamento-vasco/r61-vedorok/es/ ip=185.161.116.22 size=48815
+== https://www.bizkaia.eus/es/conoce-la-diputacion
+code=200 final=https://www.bizkaia.eus/es/conoce-la-diputacion ip=80.245.2.220 size=44710
+== https://irekia.araba.eus/departamentos1
+code=200 final=https://irekia.araba.eus/eu/sailak1 ip=94.127.160.223 size=136002
+== https://irekia.araba.eus/
+code=200 final=https://irekia.araba.eus/eu/ ip=94.127.160.223 size=161145
+== https://web.araba.eus/es/diputacion-foral
+code=200 final=https://web.araba.eus/es/diputacion-foral ip=94.127.160.223 size=143322
+== https://www.euskadi.eus/diputacion-foral-de-bizkaia/r61-vedorok/es/
+code=200 final=https://www.euskadi.eus/diputacion-foral-de-bizkaia/r61-vedorok/es/ ip=185.161.116.22 size=98304
+== https://www.euskadi.eus/diputacion-foral-de-alava/r61-vedorok/es/
+code=200 final=https://www.euskadi.eus/diputacion-foral-de-alava/r61-vedorok/es/ ip=185.161.116.22 size=90435
+
+== DNS
+212.142.143.31  www.legebiltzarra.eus
+212.142.143.31  legebiltzarra.eus
+
+== curl -v legebiltzarra
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0* Host www.legebiltzarra.eus:443 was resolved.
+* IPv6: (none)
+* IPv4: 212.142.143.31
+*   Trying 212.142.143.31:443...
+  0      0   0      0   0      0      0      0           00:01              0  0      0   0      0   0      0      0      0           00:02              0  0      0   0      0   0      0      0      0           00:03              0  0      0   0      0   0      0      0      0           00:04              0  0      0   0      0   0      0      0      0           00:05              0  0      0   0      0   0      0      0      0           00:06              0  0      0   0      0   0      0      0      0           00:07              0  0      0   0      0   0      0      0      0           00:08              0  0      0   0      0   0      0      0      0           00:09              0  0      0   0      0   0      0      0      0           00:10              0  0      0   0      0   0      0      0      0           00:11              0  0      0   0      0   0      0      0      0           00:12              0  0      0   0      0   0      0      0      0           00:13              0  0      0   0      0   0      0      0      0           00:14              0  0      0   0      0   0      0      0      0           00:15              0  0      0   0      0   0      0      0      0           00:16              0  0      0   0      0   0      0      0      0           00:17              0  0      0   0      0   0      0      0      0           00:18              0  0      0   0      0   0      0      0      0           00:19              0  0      0   0      0   0      0      0      0           00:20              0  0      0   0      0   0      0      0      0           00:21              0  0      0   0      0   0      0      0      0           00:22              0  0      0   0      0   0      0      0      0           00:23              0  0      0   0      0   0      0      0      0           00:24              0  0      0   0      0   0      0      0      0           00:25              0  0      0   0      0   0      0      0      0           00:26              0  0      0   0      0   0      0      0      0           00:27              0  0      0   0      0   0      0      0      0           00:28              0  0      0   0      0   0      0      0      0           00:29              0* Connection timed out after 30000 milliseconds
+
+* closing connection #0
+curl: (28) Connection timed out after 30000 milliseconds
+
+== node fetch
+err fetch failed ConnectTimeoutError: Connect Timeout Error (attempted address: www.legebiltzarra.eus:443, timeout: 10000ms)
+    at onConnectTimeout (node:internal/deps/undici/undici:2006:23)
+    at Immediate._onImmediate (node:internal/deps/undici/undici:1987:11)
+    at process.processImmediate (node:internal/timers:574:21) {
+  code: 'UND_ERR_CONNECT_TIMEOUT'
+}
