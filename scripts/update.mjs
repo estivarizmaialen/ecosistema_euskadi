@@ -4,7 +4,7 @@
 //  - Gobierno Vasco: Lehendakari, consejeros, viceconsejeros, directores (irekia.euskadi.eus)
 //  - Agentes del ecosistema (data/ecosistema.json + metadatos de sus webs)
 // Registra en public/cambios.json las altas, bajas y cambios de cargo detectados.
-// Uso: node scripts/update.mjs [--sin-ecosistema]
+// Uso: node scripts/update.mjs [--sin-ecosistema] [--solo-parlamento]
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -50,7 +50,7 @@ async function fetchText(url, { retries = 2, timeout = 25000 } = {}) {
       const text = new TextDecoder(normCharset(charset)).decode(buf);
       return { text, url: res.url };
     } catch (err) {
-      if (i >= retries) throw new Error(`${url}: ${err.message}`);
+      if (i >= retries) throw new Error(`${url}: ${err.message}${err.cause?.code ? ` (${err.cause.code})` : ''}`);
       await sleep(1500 * (i + 1));
     }
   }
@@ -306,9 +306,14 @@ async function scrapeGipuzkoa() {
   return { departamentos, cargos };
 }
 
+// Desde diciembre de 2026 la web de Álava abre en euskera por defecto y cambió el diseño de sus fichas:
+// se pide expresamente la versión en castellano.
 async function scrapeAraba() {
-  const { text } = await fetchText(`${ARABA_IREKIA}/departamentos1`);
-  const lista = [...text.matchAll(/<img src="([^"]+)"><\/div>\s*<h3><a href="([^"]+)"[^>]*>([^<]+)<\/a><\/h3>\s*<h4>([^<]+)<\/h4>/g)].map((m) => ({ foto: m[1], path: m[2], dep: decode(m[3]).trim(), nombre: decode(m[4]).trim() }));
+  const { text } = await fetchText(`${ARABA_IREKIA}/es/departamentos1`);
+  const lista = [];
+  for (const m of text.matchAll(/data-analytics-asset-title="([^"]+)"[^>]*>\s*<a href="(\/es\/-\/[^"]+)"[\s\S]*?<img[^>]+src="([^"]+)"[\s\S]*?<h2[^>]*>([\s\S]*?)<\/h2>/g)) {
+    lista.push({ dep: decode(m[1]).replace(/\s*\d{4}\s*-\s*\d{4}\s*$/, '').trim(), path: m[2], foto: m[3], nombre: strip(m[4]) });
+  }
   const departamentos = [];
   const cargos = [];
   await pool(lista, 3, async (d) => {
@@ -319,13 +324,17 @@ async function scrapeAraba() {
     } catch (err) {
       console.warn(`  ! Araba ${d.dep}: ${err.message}`);
     }
-    const funciones = [...(/<ul class="list links">([\s\S]*?)<\/ul>/.exec(h)?.[1] || '').matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => strip(m[1]).replace(/[,.;]$/, '')).filter((f) => !/^las demás/.test(f));
+    const sec = /<section class="departamento">([\s\S]*?)<\/section>/.exec(h)?.[1] || h;
+    const funcionesUl = /<h3>El departamento<\/h3>[\s\S]*?<ul[^>]*>([\s\S]*?)<\/ul>/.exec(sec)?.[1] || '';
+    const funciones = [...funcionesUl.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)].map((m) => strip(m[1]).replace(/[,.;]$/, '')).filter((f) => f && !/^las demás/i.test(f));
     const esGeneral = /diputado-general/.test(d.path);
     departamentos.push({ nombre: esGeneral ? 'Diputado General' : d.dep, descripcion: funciones.length ? `Funciones: ${funciones.join('; ')}.` : null, url });
-    const cargo = strip(/<h5>([\s\S]*?)<\/h5>/.exec(h)?.[1] || '') || (esGeneral ? 'Diputado General' : `Diputado/a Foral de ${d.dep}`);
-    const nota = /<p class="note">([\s\S]*?)<\/p>/.exec(h)?.[1];
-    const partido = strip(/Adscripci[oó]n pol[ií]tica:<\/strong>([\s\S]*?)<\/p>/.exec(h)?.[1] || '') || null;
-    const fotoGrande = /<h3>El equipo<\/h3>\s*<div>\s*<img src="([^"]+)"/.exec(h)?.[1];
+    const equipo = /<h3>El equipo<\/h3>([\s\S]*?)(?:<h4>Direcciones de [áa]rea|$)/.exec(sec)?.[1] || '';
+    const cargo = strip(/<h5[^>]*>([\s\S]*?)<\/h5>/.exec(equipo)?.[1] || '') || (esGeneral ? 'Diputado General' : `Diputado/a Foral de ${d.dep}`);
+    const nota = /<p class="note[^"]*">([\s\S]*?)<\/p>/.exec(equipo)?.[1];
+    const partido = strip(/Adscripci[oó]n pol[ií]tica:([\s\S]*?)<\/p>/.exec(equipo)?.[1] || '') || null;
+    const fotoGrande = /<img[^>]+src="([^"]+)"/.exec(equipo)?.[1];
+    const cv = /<a[^>]+href="([^"]+)"[^>]*>(?:\s|<[^>]+>)*CV COMPLETO/i.exec(equipo)?.[1];
     cargos.push({
       id: `ara-${slug(d.nombre)}`,
       nombre: d.nombre,
@@ -335,14 +344,17 @@ async function scrapeAraba() {
       foto: abs(fotoGrande || d.foto, ARABA_IREKIA),
       bio: nota ? nota.split(/<br\s*\/?>/).map(strip).filter(Boolean).join(' · ') : null,
       partido,
+      ...(cv ? { cv: abs(cv, url) } : {}),
       url,
     });
-    for (const [, li] of (/<h3>Direcciones de [áa]rea<\/h3>\s*<ul class="list">([\s\S]*?)<\/ul>/.exec(h)?.[1] || '').matchAll(/<li>([\s\S]*?)<\/li>/g)) {
-      const head = strip(/<strong>([\s\S]*?)<\/strong>/.exec(li)?.[1] || '');
+    const direcciones = /<h4>Direcciones de [áa]rea<\/h4>[\s\S]*?<ul[^>]*>([\s\S]*?)<\/ul>/.exec(sec)?.[1] || '';
+    for (const [, li] of direcciones.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)) {
+      const headRe = /<(strong|span)[^>]*>([\s\S]*?)<\/\1>/;
+      const head = strip(headRe.exec(li)?.[2] || '');
       // La fecha de nombramiento aparece unas veces junto al cargo y otras junto al nombre
       const fecha = /nombramiento:?\s*([\d/]+)/.exec(strip(li))?.[1];
       const limpiar = (t) => t.replace(/\s*\(nombramiento:?[^)]*\)/, '').replace(/[\s:-]+$/, '').trim();
-      const nombre = limpiar(strip(li.replace(/<strong>[\s\S]*?<\/strong>/, '').replace(/<a[\s\S]*$/, '')));
+      const nombre = limpiar(strip(li.replace(headRe, '').replace(/<a[\s\S]*$/, '')));
       if (!nombre) continue;
       cargos.push({
         id: `ara-${slug(nombre)}`,
@@ -352,7 +364,7 @@ async function scrapeAraba() {
         departamento: esGeneral ? 'Diputado General' : d.dep,
         foto: null,
         desde: isoDate(fecha),
-        cv: abs(/<a href="([^"]+)"[^>]*>\s*Descargar CV/.exec(li)?.[1], url),
+        cv: abs(/<a[^>]+href="([^"]+)"[^>]*>\s*Descargar\s+CV/.exec(li)?.[1], url),
         url,
       });
     }
@@ -360,8 +372,19 @@ async function scrapeAraba() {
   return { departamentos, cargos };
 }
 
-async function scrapeBizkaia() {
-  const { text } = await fetchText(`${BIZKAIA}/es/conoce-la-diputacion`);
+// Desde noviembre de 2026 bizkaia.eus responde a GitHub con un captcha anti-robots (F5 "TSPD").
+// Si pasa eso, se usa la Guía de Comunicación de euskadi.eus como fuente para todo el equipo.
+async function scrapeBizkaia(anterior) {
+  let text = '';
+  try {
+    ({ text } = await fetchText(`${BIZKAIA}/es/conoce-la-diputacion`, { retries: 1 }));
+  } catch (err) {
+    console.warn(`  ! Bizkaia web: ${err.message}`);
+  }
+  if (!/bipoinner/.test(text)) {
+    console.warn(`  ! Bizkaia: ${/TSPD|captcha/i.test(text) ? 'la web pide un captcha' : 'la web no muestra el equipo'}; se usa la Guía de euskadi.eus`);
+    return bizkaiaDesdeGuia(anterior);
+  }
   // Algunas tarjetas no enlazan al perfil de transparencia
   const lista = [...text.matchAll(/<div class="bipoinner">\s*(?:<a href='([^']+)'[^>]*>)?\s*<img src="([^"]+)"[^>]*>\s*<div class="bipo_cargo_equipo[^"]*"[^>]*>\s*<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)];
   const vistos = new Set();
@@ -398,6 +421,33 @@ async function scrapeBizkaia() {
   return { departamentos, cargos };
 }
 
+async function bizkaiaDesdeGuia(anterior) {
+  const guia = await guiaEuskadi('diputacion-foral-de-bizkaia');
+  const previos = anterior?.cargos || [];
+  // Mismo nombre aunque la guía lo escriba algo distinto ("Mª Teresa Laespada" / "Teresa Laespada")
+  const mismo = (a, b) => { a = slug(a); b = slug(b); return a === b || a.endsWith(`-${b}`) || b.endsWith(`-${a}`); };
+  const cargos = guia.map((g) => {
+    const p = previos.find((x) => mismo(x.nombre, g.nombre));
+    // Se conserva la redacción anterior del cargo si sólo cambia el final ("Diputada General" / "Diputada General de Bizkaia")
+    const cargo = p && (slug(p.cargo).startsWith(slug(g.cargo)) || slug(g.cargo).startsWith(slug(p.cargo))) ? p.cargo : g.cargo;
+    const esDiputado = g.nivel === 'general' || g.nivel === 'diputado';
+    const departamento = !esDiputado ? null : g.nivel === 'general' ? 'Diputada General' : cargo.replace(/^Diputad[oa] Foral (del |de )?/i, '');
+    return {
+      ...g,
+      id: p?.id || `biz-${slug(g.nombre)}`,
+      nombre: p?.nombre || g.nombre,
+      cargo,
+      departamento,
+      foto: p?.foto || g.foto,
+      bio: p?.bio || null,
+      url: p?.url || g.url,
+      ...(esDiputado ? {} : { fuenteSecundaria: true }),
+    };
+  });
+  const departamentos = cargos.filter((c) => c.nivel === 'general' || c.nivel === 'diputado').map((c) => ({ nombre: c.departamento, descripcion: null, url: c.url }));
+  return { departamentos, cargos, fuente: `${EUSKADI_GUIA}/diputacion-foral-de-bizkaia/r61-vedorok/es/` };
+}
+
 // Guía de Comunicación del Gobierno Vasco: directorio de cargos por entidad. Se descartan los cargos con fecha de fin.
 async function guiaEuskadi(entidad) {
   const { text } = await fetchText(`${EUSKADI_GUIA}/${entidad}/r61-vedorok/es/`);
@@ -423,7 +473,7 @@ async function guiaEuskadi(entidad) {
 const TERRITORIOS = [
   { id: 'gipuzkoa', nombre: 'Diputación Foral de Gipuzkoa', corto: 'Gipuzkoa', web: `${GIPUZKOA}/es/diputacion`, scrape: scrapeGipuzkoa, min: 8 },
   { id: 'bizkaia', nombre: 'Diputación Foral de Bizkaia', corto: 'Bizkaia', web: `${BIZKAIA}/es/conoce-la-diputacion`, scrape: scrapeBizkaia, min: 8 },
-  { id: 'araba', nombre: 'Diputación Foral de Álava', corto: 'Araba', web: `${ARABA_IREKIA}/departamentos1`, scrape: scrapeAraba, min: 8 },
+  { id: 'araba', nombre: 'Diputación Foral de Álava', corto: 'Araba', web: `${ARABA_IREKIA}/es/departamentos1`, scrape: scrapeAraba, min: 8 },
 ];
 
 async function scrapeForales(prev) {
@@ -432,7 +482,7 @@ async function scrapeForales(prev) {
   for (const t of TERRITORIOS) {
     const anterior = prev?.territorios?.find((x) => x.id === t.id);
     try {
-      const r = await t.scrape();
+      const r = await t.scrape(anterior);
       const diputados = r.cargos.filter((c) => c.nivel === 'general' || c.nivel === 'diputado').length;
       if (diputados < t.min) throw new Error(`sólo ${diputados} diputados`);
       console.log(`${t.nombre}: ${diputados} diputados, ${r.cargos.length} cargos`);
@@ -508,6 +558,8 @@ async function readJSON(file, fallback) {
 async function main() {
   const sinEco = process.argv.includes('--sin-ecosistema');
   const soloForales = process.argv.includes('--solo-forales'); // para pruebas rápidas
+  // El Parlamento no acepta conexiones desde GitHub: se actualiza a mano desde un ordenador en Euskadi
+  const soloParlamento = process.argv.includes('--solo-parlamento');
   const prev = await readJSON(OUT, {});
   const errores = [];
 
@@ -517,11 +569,13 @@ async function main() {
     if (p.parlamentarios.length < MIN_PARLAMENTARIOS) throw new Error(`sólo ${p.parlamentarios.length} parlamentarios`);
     parlamento = { ...p, actualizado: new Date().toISOString() };
   } catch (err) {
-    errores.push(`Parlamento: ${err.message}`);
+    // La web del Parlamento no acepta conexiones desde los servidores de GitHub (comprobado en diciembre de 2026)
+    const bloqueo = /CONNECT_TIMEOUT|ETIMEDOUT|ECONNREFUSED|ECONNRESET/.test(err.message);
+    errores.push(`Parlamento: ${bloqueo ? 'la web del Parlamento no acepta conexiones desde los servidores de GitHub, que es donde se hace la actualización automática. ' : ''}${err.message}`);
   }
 
   let gobierno = prev.gobierno;
-  if (!soloForales) try {
+  if (!soloForales && !soloParlamento) try {
     const g = await scrapeGobierno();
     if (g.cargos.length < MIN_CARGOS_GOBIERNO) throw new Error(`sólo ${g.cargos.length} cargos`);
     gobierno = { ...g, actualizado: new Date().toISOString() };
@@ -531,7 +585,7 @@ async function main() {
 
   let ecosistema = prev.ecosistema;
   let forales = prev.forales;
-  try {
+  if (!soloParlamento) try {
     const f = await scrapeForales(prev.forales);
     if (f.territorios.length) forales = { territorios: f.territorios };
     errores.push(...f.errores);
@@ -539,7 +593,7 @@ async function main() {
     errores.push(`Diputaciones: ${err.message}`);
   }
 
-  if (!sinEco && !soloForales) {
+  if (!sinEco && !soloForales && !soloParlamento) {
     try {
       ecosistema = { ...(await scrapeEcosistema(gobierno)), actualizado: new Date().toISOString() };
     } catch (err) {
