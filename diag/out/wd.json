@@ -1,0 +1,8 @@
+{
+  "head" : {
+    "vars" : [ "p", "pLabel", "term", "termLabel", "start", "end", "groupLabel", "partyLabel" ]
+  },
+  "results" : {
+    "bindings" : [ ]
+  }
+}
