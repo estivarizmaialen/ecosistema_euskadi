@@ -21,10 +21,7 @@ jobs:
             i=$((i+1))
             { echo "== $u"; curl -sS -L --cacert /tmp/ca.pem -A "$UA" -m 40 -o diag/out/p$i.html -w 'code=%{http_code} final=%{url_effective} ip=%{remote_ip} size=%{size_download}\n' "$u" 2>&1; } >> diag/out/resumen.txt || true
           done <<'URLS'
-          https://irekia.araba.eus/es/departamentos1
-          https://irekia.araba.eus/es/-/movilidad-sostenible-infraestructuras-viarias
-          https://irekia.araba.eus/es/-/diputado-general
-          https://irekia.araba.eus/eu/-/movilidad-sostenible-infraestructuras-viarias
+          https://irekia.araba.eus/es/-/hacienda-finanzas-presupuestos
           URLS
           curl -sS -m 60 -G -H 'Accept: application/sparql-results+json' -A 'EcosistemaEuskadiBot/1.0 (https://github.com/)' --data-urlencode query@diag/wd.rq https://query.wikidata.org/sparql -o diag/out/wd.json || true
           { echo; echo "== DNS"; getent hosts www.legebiltzarra.eus legebiltzarra.eus; dig +short www.legebiltzarra.eus AAAA; } >> diag/out/resumen.txt 2>&1 || true
