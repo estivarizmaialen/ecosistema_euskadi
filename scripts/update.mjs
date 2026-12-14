@@ -4,7 +4,7 @@
 //  - Gobierno Vasco: Lehendakari, consejeros, viceconsejeros, directores (irekia.euskadi.eus)
 //  - Agentes del ecosistema (data/ecosistema.json + metadatos de sus webs)
 // Registra en public/cambios.json las altas, bajas y cambios de cargo detectados.
-// Uso: node scripts/update.mjs [--sin-ecosistema]
+// Uso: node scripts/update.mjs [--sin-ecosistema] [--solo-parlamento]
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -558,6 +558,8 @@ async function readJSON(file, fallback) {
 async function main() {
   const sinEco = process.argv.includes('--sin-ecosistema');
   const soloForales = process.argv.includes('--solo-forales'); // para pruebas rápidas
+  // El Parlamento no acepta conexiones desde GitHub: se actualiza a mano desde un ordenador en Euskadi
+  const soloParlamento = process.argv.includes('--solo-parlamento');
   const prev = await readJSON(OUT, {});
   const errores = [];
 
@@ -573,7 +575,7 @@ async function main() {
   }
 
   let gobierno = prev.gobierno;
-  if (!soloForales) try {
+  if (!soloForales && !soloParlamento) try {
     const g = await scrapeGobierno();
     if (g.cargos.length < MIN_CARGOS_GOBIERNO) throw new Error(`sólo ${g.cargos.length} cargos`);
     gobierno = { ...g, actualizado: new Date().toISOString() };
@@ -583,7 +585,7 @@ async function main() {
 
   let ecosistema = prev.ecosistema;
   let forales = prev.forales;
-  try {
+  if (!soloParlamento) try {
     const f = await scrapeForales(prev.forales);
     if (f.territorios.length) forales = { territorios: f.territorios };
     errores.push(...f.errores);
@@ -591,7 +593,7 @@ async function main() {
     errores.push(`Diputaciones: ${err.message}`);
   }
 
-  if (!sinEco && !soloForales) {
+  if (!sinEco && !soloForales && !soloParlamento) {
     try {
       ecosistema = { ...(await scrapeEcosistema(gobierno)), actualizado: new Date().toISOString() };
     } catch (err) {
