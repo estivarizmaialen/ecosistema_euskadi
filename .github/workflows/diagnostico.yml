@@ -21,19 +21,12 @@ jobs:
             i=$((i+1))
             { echo "== $u"; curl -sS -L --cacert /tmp/ca.pem -A "$UA" -m 40 -o diag/out/p$i.html -w 'code=%{http_code} final=%{url_effective} ip=%{remote_ip} size=%{size_download}\n' "$u" 2>&1; } >> diag/out/resumen.txt || true
           done <<'URLS'
-          https://www.legebiltzarra.eus/portal/es/parlamentarios-y-organos/parlamentarios
-          https://www.legebiltzarra.eus/
-          http://www.legebiltzarra.eus/
-          https://legebiltzarra.eus/
-          https://www.parlamentovasco.euskolegebiltzarra.org/
-          https://www.euskadi.eus/parlamento-vasco/r61-vedorok/es/
-          https://www.bizkaia.eus/es/conoce-la-diputacion
-          https://irekia.araba.eus/departamentos1
-          https://irekia.araba.eus/
-          https://web.araba.eus/es/diputacion-foral
-          https://www.euskadi.eus/diputacion-foral-de-bizkaia/r61-vedorok/es/
-          https://www.euskadi.eus/diputacion-foral-de-alava/r61-vedorok/es/
+          https://irekia.araba.eus/es/departamentos1
+          https://irekia.araba.eus/es/-/movilidad-sostenible-infraestructuras-viarias
+          https://irekia.araba.eus/es/-/diputado-general
+          https://irekia.araba.eus/eu/-/movilidad-sostenible-infraestructuras-viarias
           URLS
+          curl -sS -m 60 -G -H 'Accept: application/sparql-results+json' -A 'EcosistemaEuskadiBot/1.0 (https://github.com/)' --data-urlencode query@diag/wd.rq https://query.wikidata.org/sparql -o diag/out/wd.json || true
           { echo; echo "== DNS"; getent hosts www.legebiltzarra.eus legebiltzarra.eus; dig +short www.legebiltzarra.eus AAAA; } >> diag/out/resumen.txt 2>&1 || true
           { echo; echo "== curl -v legebiltzarra"; curl -v --cacert /tmp/ca.pem -m 30 -o /dev/null https://www.legebiltzarra.eus/ 2>&1 | grep -v '^[<>{}] *$' | head -40; } >> diag/out/resumen.txt || true
           { echo; echo "== node fetch"; node -e "fetch('https://www.legebiltzarra.eus/').then(r=>console.log('ok',r.status)).catch(e=>console.log('err',e.message,e.cause))"; } >> diag/out/resumen.txt 2>&1 || true

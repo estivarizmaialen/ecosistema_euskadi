@@ -1,0 +1,11 @@
+SELECT ?p ?pLabel ?term ?termLabel ?start ?end ?groupLabel ?partyLabel WHERE {
+  ?pos rdfs:label "member of the Basque Parliament"@en .
+  ?p p:P39 ?st . ?st ps:P39 ?pos .
+  OPTIONAL { ?st pq:P2937 ?term }
+  OPTIONAL { ?st pq:P580 ?start }
+  OPTIONAL { ?st pq:P582 ?end }
+  OPTIONAL { ?st pq:P4100 ?group }
+  OPTIONAL { ?st pq:P1268 ?party }
+  FILTER(!BOUND(?start) || ?start > "2024-01-01"^^xsd:dateTime)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,eu,en". }
+}
