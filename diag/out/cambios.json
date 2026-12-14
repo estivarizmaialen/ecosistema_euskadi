@@ -1,0 +1,100 @@
+[
+ {
+  "fecha": "2026-12-02",
+  "cambios": [
+   {
+    "tipo": "gipuzkoa",
+    "accion": "cambio",
+    "id": "gip-mikel-uribetxebarria",
+    "nombre": "Mikel Uribetxebarria",
+    "detalle": "Director de Planificación y Explotación → Director de Infraestructuras Viarias"
+   },
+   {
+    "tipo": "gipuzkoa",
+    "accion": "baja",
+    "id": "gip-silvia-perez",
+    "nombre": "Silvia Perez",
+    "detalle": "Directora de Infraestructuras Viarias"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-01",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "alta",
+    "id": "gv-857",
+    "nombre": "Cristina Oyón Echeverria",
+    "detalle": "Directora General de SPRI - Agencia Vasca de Desarrollo Empresarial"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-11-28",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "baja",
+    "id": "gv-787",
+    "nombre": "Jon Ansoleaga Ugarte",
+    "detalle": "Director General de SPRI - Agencia Vasca de Desarrollo Empresarial"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-11-26",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "alta",
+    "id": "gv-856",
+    "nombre": "Jesús Arana Gómez",
+    "detalle": "Director General de Euskalmet – Agencia Vasca de Meteorología, S.A"
+   },
+   {
+    "tipo": "gobierno",
+    "accion": "baja",
+    "id": "gv-678",
+    "nombre": "José Antonio Aranda Eguia",
+    "detalle": "Director General de Euskalmet – Agencia Vasca de Meteorología, S.A"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-11-23",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "alta",
+    "id": "gv-855",
+    "nombre": "Norberto Albóniga Buruaga",
+    "detalle": "Director de Economía Social"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-11-21",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "baja",
+    "id": "gv-173",
+    "nombre": "Jokin Diaz Arsuaga",
+    "detalle": "Director de Economía Social"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-11-14",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "baja",
+    "id": "gv-120",
+    "nombre": "Sara Pagola Aizpiri",
+    "detalle": "Delegada de Euskadi en Argentina y Uruguay"
+   }
+  ]
+ }
+]

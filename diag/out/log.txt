@@ -1,0 +1,8 @@
+Diputación Foral de Gipuzkoa: 10 diputados, 45 cargos
+  ! Bizkaia: la web pide un captcha; se usa la Guía de euskadi.eus
+Diputación Foral de Bizkaia: 10 diputados, 23 cargos
+Diputación Foral de Álava: 10 diputados, 31 cargos
+
+Parlamentarios: 75 · Cargos GV: 254 · Cargos forales: 99 · Agentes: 198
+Cambios detectados: 0
+fetch failed UND_ERR_CONNECT_TIMEOUT
