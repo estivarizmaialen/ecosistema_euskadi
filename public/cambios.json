@@ -1,5 +1,24 @@
 [
  {
+  "fecha": "2026-12-15",
+  "cambios": [
+   {
+    "tipo": "gipuzkoa",
+    "accion": "cambio",
+    "id": "gip-sostenibilidad",
+    "nombre": "Mónica Pedreira",
+    "detalle": "Diputado de Sostenibilidad → Diputada de Sostenibilidad"
+   },
+   {
+    "tipo": "gipuzkoa",
+    "accion": "baja",
+    "id": "gip-monica-pedreira",
+    "nombre": "Mónica Pedreira",
+    "detalle": "Directora de Transición Ecológica"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-02",
   "cambios": [
    {
