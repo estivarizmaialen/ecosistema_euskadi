@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-18",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "baja",
+    "id": "gv-648",
+    "nombre": "Asier Aranbarri Urzelai",
+    "detalle": "Director de Innovación Social y Agenda 2030"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-15",
   "cambios": [
    {
