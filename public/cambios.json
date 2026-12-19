@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-19",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "baja",
+    "id": "gv-749",
+    "nombre": "Iñigo Arana Medina",
+    "detalle": "Director de Gabinete"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-18",
   "cambios": [
    {
