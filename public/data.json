@@ -1,7 +1,8 @@
 {
- "generado": "2026-12-19T09:14:20.328Z",
+ "generado": "2026-12-20T09:21:18.738Z",
  "errores": [
-  "Parlamento: la web del Parlamento no acepta conexiones desde los servidores de GitHub, que es donde se hace la actualización automática. https://www.legebiltzarra.eus/portal/es/parlamentarios-y-organos/parlamentarios: fetch failed (UND_ERR_CONNECT_TIMEOUT)"
+  "Parlamento: la web del Parlamento no acepta conexiones desde los servidores de GitHub, que es donde se hace la actualización automática. https://www.legebiltzarra.eus/portal/es/parlamentarios-y-organos/parlamentarios: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
+  "Diputación Foral de Gipuzkoa: sólo 0 diputados"
  ],
  "parlamento": {
   "fuente": "https://www.legebiltzarra.eus/portal/es/parlamentarios-y-organos/parlamentarios",
@@ -7151,7 +7152,7 @@
     "email": null
    }
   ],
-  "actualizado": "2026-12-19T09:09:51.952Z"
+  "actualizado": "2026-12-20T09:19:07.136Z"
  },
  "forales": {
   "territorios": [
@@ -8025,7 +8026,7 @@
       "fuenteSecundaria": true
      }
     ],
-    "actualizado": "2026-12-19T09:10:29.003Z"
+    "actualizado": "2026-12-20T09:19:11.079Z"
    },
    {
     "id": "araba",
@@ -8074,14 +8075,14 @@
       "url": "https://irekia.araba.eus/es/-/equilibrio-territorial-ordenacion-territorio"
      },
      {
-      "nombre": "Cultura y Deporte",
-      "descripcion": "Funciones: archivos y bibliotecas; museos; restauraciones; Casa de Cultura; promoción educativa y difusión cultural; publicaciones; patrimonio histórico artístico y arquitectónico; deporte; juventud.",
-      "url": "https://irekia.araba.eus/es/-/cultura-deporte"
-     },
-     {
       "nombre": "Agricultura",
       "descripcion": "Funciones: agricultura; ganadería; desarrollo agrario y experimentación; desarrollo rural y ayudas europeas; viticultura y enología; montes, aprovechamientos y servicios forestales; gestión de recursos piscícolas y cinegéticos; infraestructuras hidráulicas agrarias; prevención de incendios forestales y apoyo a su extinción.",
       "url": "https://irekia.araba.eus/es/-/agricultura"
+     },
+     {
+      "nombre": "Cultura y Deporte",
+      "descripcion": "Funciones: archivos y bibliotecas; museos; restauraciones; Casa de Cultura; promoción educativa y difusión cultural; publicaciones; patrimonio histórico artístico y arquitectónico; deporte; juventud.",
+      "url": "https://irekia.araba.eus/es/-/cultura-deporte"
      }
     ],
     "cargos": [
@@ -8380,6 +8381,29 @@
       "url": "https://irekia.araba.eus/es/-/equilibrio-territorial-ordenacion-territorio"
      },
      {
+      "id": "ara-noemi-aguirre-quintana",
+      "nombre": "Noemí Aguirre Quintana",
+      "cargo": "Diputada foral de Agricultura",
+      "nivel": "diputado",
+      "departamento": "Agricultura",
+      "foto": "https://irekia.araba.eus/documents/2027504/5670905/Noemi+Aguirre.jpg/38470440-43ee-bf39-3c5f-9f7297f58e70?t=1719830145366",
+      "bio": "Alegría-Dulantzi, 1976",
+      "partido": "EAJ-PNV",
+      "cv": "https://irekia.araba.eus/documents/2027504/5670909/CV+Noem%C3%AD+Aguirre+Quintana+2024.docx/03fb277e-287e-0fde-db89-e37db61222b9?t=1719812857710",
+      "url": "https://irekia.araba.eus/es/-/agricultura"
+     },
+     {
+      "id": "ara-david-fernandez-sarabia",
+      "nombre": "David Fernández Sarabia",
+      "cargo": "Director de Agricultura",
+      "nivel": "director",
+      "departamento": "Agricultura",
+      "foto": null,
+      "desde": "2023-08-02",
+      "cv": "https://irekia.araba.eus/documents/2027504/5670911/CV+David+Fern%C3%A1ndez+2023.docx/a7406f24-4046-de73-e080-11ef7bd51c0a?t=1698310691473",
+      "url": "https://irekia.araba.eus/es/-/agricultura"
+     },
+     {
       "id": "ara-ana-del-val-sancho",
       "nombre": "Ana del Val Sancho",
       "cargo": "Diputada Foral de Cultura y Deporte",
@@ -8412,32 +8436,9 @@
       "desde": "2023-09-13",
       "cv": "https://irekia.araba.eus/documents/2027504/5670911/CV_+Juan+Jos%C3%A9+Rojo+Baz%C3%A1n_2023+.docx/c37e4b29-17cd-6cf3-732d-1ec639ffc48a?t=1699019323250",
       "url": "https://irekia.araba.eus/es/-/cultura-deporte"
-     },
-     {
-      "id": "ara-noemi-aguirre-quintana",
-      "nombre": "Noemí Aguirre Quintana",
-      "cargo": "Diputada foral de Agricultura",
-      "nivel": "diputado",
-      "departamento": "Agricultura",
-      "foto": "https://irekia.araba.eus/documents/2027504/5670905/Noemi+Aguirre.jpg/38470440-43ee-bf39-3c5f-9f7297f58e70?t=1719830145366",
-      "bio": "Alegría-Dulantzi, 1976",
-      "partido": "EAJ-PNV",
-      "cv": "https://irekia.araba.eus/documents/2027504/5670909/CV+Noem%C3%AD+Aguirre+Quintana+2024.docx/03fb277e-287e-0fde-db89-e37db61222b9?t=1719812857710",
-      "url": "https://irekia.araba.eus/es/-/agricultura"
-     },
-     {
-      "id": "ara-david-fernandez-sarabia",
-      "nombre": "David Fernández Sarabia",
-      "cargo": "Director de Agricultura",
-      "nivel": "director",
-      "departamento": "Agricultura",
-      "foto": null,
-      "desde": "2023-08-02",
-      "cv": "https://irekia.araba.eus/documents/2027504/5670911/CV+David+Fern%C3%A1ndez+2023.docx/a7406f24-4046-de73-e080-11ef7bd51c0a?t=1698310691473",
-      "url": "https://irekia.araba.eus/es/-/agricultura"
      }
     ],
-    "actualizado": "2026-12-19T09:10:32.366Z"
+    "actualizado": "2026-12-20T09:19:14.681Z"
    }
   ]
  },
@@ -8474,15 +8475,15 @@
     ],
     "descripcion": "Agencia del Departamento de Industria del Gobierno Vasco. Gestiona ayudas a la innovación, internacionalización, digitalización y emprendimiento de las empresas vascas, y coordina la red de BICs y parques tecnológicos.",
     "online": true,
-    "titulo": "Request Rejected",
-    "descripcionWeb": null,
-    "imagen": null,
-    "icono": null,
+    "titulo": "SPRI Taldea – Enpresen Garapenerako Euskal Agentzia",
+    "descripcionWeb": "Baduzu enpresa bat, ETE bat edo startup bat? Laguntzak, baliabideak eta aktualitatea eskaintzen dizkizugu: digitalizazioa, nazioartekotzea, zibersegurtasuna, ekintzailetza…",
+    "imagen": "https://www.spri.eus/archivos/2017/06/jpg/gud4nnez_400x400-300x300.jpg",
+    "icono": "https://www.spri.eus/archivos/2025/02/jpg/cropped-cropped-icono-spri-300x300.jpg",
     "responsables": [
      "gv-777",
      "gv-857"
     ],
-    "comprobado": "2026-12-19T09:10:33.123Z"
+    "comprobado": "2026-12-20T09:19:15.726Z"
    },
    {
     "id": "innobasque",
@@ -8503,7 +8504,7 @@
     "imagen": null,
     "icono": "https://www.innobasque.eus/wp-content/uploads/2025/12/cropped-favicon-innobasque.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:34.117Z"
+    "comprobado": "2026-12-20T09:19:16.233Z"
    },
    {
     "id": "brta",
@@ -8527,7 +8528,7 @@
     "responsables": [
      "gv-567"
     ],
-    "comprobado": "2026-12-19T09:10:34.151Z"
+    "comprobado": "2026-12-20T09:19:15.913Z"
    },
    {
     "id": "ikerbasque",
@@ -8548,7 +8549,7 @@
     "imagen": null,
     "icono": "https://www.ikerbasque.net/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:33.299Z"
+    "comprobado": "2026-12-20T09:19:15.307Z"
    },
    {
     "id": "euskalit",
@@ -8563,7 +8564,7 @@
     "rvcti": "Agentes singulares",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:35.991Z"
+    "comprobado": "2026-12-20T09:19:18.102Z"
    },
    {
     "id": "eve",
@@ -8578,11 +8579,15 @@
      "Ente Vasco de la Energía"
     ],
     "descripcion": "Agencia energética del Gobierno Vasco: impulsa la transición energética, las renovables y la eficiencia energética.",
-    "online": false,
+    "online": true,
+    "titulo": "EVE – Energiaren Euskal Erakundea – Ente Vasco de la Energía",
+    "descripcionWeb": "@media screen and (min-width:0px){ #slider-1797758356-fabecd { height : 100vh ;} }#slider-29456 *:not(.cb-slider__link-btn) { color : rgba(255,255,255,1);} #slider-29456 .cb-slider__bg > [id^=",
+    "imagen": "https://www.eve.eus/assets/themes/core-base-child/assets/images/opengraph_image.jpg",
+    "icono": "https://www.eve.eus/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [
      "gv-564"
     ],
-    "comprobado": "2026-12-19T09:10:54.400Z"
+    "comprobado": "2026-12-20T09:19:17.623Z"
    },
    {
     "id": "ihobe",
@@ -8604,7 +8609,7 @@
     "responsables": [
      "gv-502"
     ],
-    "comprobado": "2026-12-19T09:10:35.232Z"
+    "comprobado": "2026-12-20T09:19:17.308Z"
    },
    {
     "id": "basquetrade",
@@ -8619,12 +8624,12 @@
     ],
     "descripcion": "Agencia vasca de internacionalización: ayuda a las empresas a salir al exterior y atrae inversión extranjera a Euskadi.",
     "online": true,
-    "titulo": "Request Rejected",
-    "descripcionWeb": null,
-    "imagen": null,
-    "icono": null,
+    "titulo": "Inicio - Basque Trade & Investment",
+    "descripcionWeb": "Nuestros servicios Te acompañamos en tu proceso de internacionalización, proporcionándote servicios individualizados, programas de ayuda financiera o potenciando tus capacidades, para expandir tu negocio en el extranjero. Mercados Análisis y perspectivas Conoce los últimos informes, notas técnicas y observatorios publicados por Basque Trade & Investment. Agenda Sobre nosotros Basque Trade es la ventanilla única para ... Leer más",
+    "imagen": "https://basquetrade.spri.eus//wp-content/uploads/2025/01/banner-home-servicios-min.jpg",
+    "icono": "https://basquetrade.spri.eus//wp-content/uploads/2024/05/cropped-favicon-270x270-1.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:34.164Z"
+    "comprobado": "2026-12-20T09:19:17.539Z"
    },
    {
     "id": "bcsc",
@@ -8646,7 +8651,7 @@
     "responsables": [
      "gv-671"
     ],
-    "comprobado": "2026-12-19T09:10:36.336Z"
+    "comprobado": "2026-12-20T09:19:17.484Z"
    },
    {
     "id": "lanbide",
@@ -8673,7 +8678,7 @@
      "gv-620",
      "gv-785"
     ],
-    "comprobado": "2026-12-19T09:10:35.977Z"
+    "comprobado": "2026-12-20T09:19:17.546Z"
    },
    {
     "id": "bioef",
@@ -8688,9 +8693,13 @@
     ],
     "descripcion": "Fundación del Departamento de Salud que impulsa y coordina la investigación e innovación sanitaria en el sistema vasco de salud.",
     "rvcti": "Agentes singulares",
-    "online": false,
+    "online": true,
+    "titulo": "Bioef - Fundación Vasca de Innovación e Investigación Sanitarias",
+    "descripcionWeb": "BIOEF es el instrumento creado por el Departamento de Salud para promover la innovación y la investigación en el sistema sanitario de Euskadi",
+    "imagen": "https://www.bioef.eus/wp-content/uploads/2023/09/BIOEF_180x180.png",
+    "icono": "https://www.bioef.eus/wp-content/themes/etg-bioef/img/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:56.396Z"
+    "comprobado": "2026-12-20T09:19:20.924Z"
    },
    {
     "id": "adinberri",
@@ -8722,7 +8731,7 @@
     "imagen": "https://www.adinberri.eus/documents/98427/2138366/og_image.png/caef211e-214b-a65a-0107-7b8c4fafb486",
     "icono": "https://www.adinberri.eus/o/dleentitateak-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:38.307Z"
+    "comprobado": "2026-12-20T09:19:19.826Z"
    },
    {
     "id": "naturklima",
@@ -8755,7 +8764,7 @@
     "imagen": null,
     "icono": "https://www.naturklima.eus/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:39.147Z"
+    "comprobado": "2026-12-20T09:19:20.837Z"
    },
    {
     "id": "mubil",
@@ -8783,7 +8792,7 @@
     "imagen": null,
     "icono": "https://www.mubil.eus/o/dle-mubilhub-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:38.157Z"
+    "comprobado": "2026-12-20T09:19:19.672Z"
    },
    {
     "id": "ziur",
@@ -8811,7 +8820,7 @@
     "imagen": "https://www.ziur.eus/documents/98427/2138366/og_image.png/caef211e-214b-a65a-0107-7b8c4fafb486",
     "icono": "https://www.ziur.eus/o/dleentitateak-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:38.472Z"
+    "comprobado": "2026-12-20T09:19:19.538Z"
    },
    {
     "id": "arantzazulab",
@@ -8835,9 +8844,13 @@
       "url": "https://arantzazulab.eus/wp-content/uploads/2025/04/ArantzazuLab_2024-memoria_EN.pdf"
      }
     ],
-    "online": false,
+    "online": true,
+    "titulo": "Inicio - Arantzazulab",
+    "descripcionWeb": "Nos dedicamos a la innovación de la democracia y a la transformación de la gobernanza. Con este objetivo conectamos actores locales e internacionales.",
+    "imagen": "https://arantzazulab.eus/wp-content/uploads/2021/01/arantzazulab-logo-v3.gif",
+    "icono": "https://arantzazulab.eus/wp-content/uploads/2020/12/cropped-favicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:00.392Z"
+    "comprobado": "2026-12-20T09:19:19.259Z"
    },
    {
     "id": "gantt",
@@ -8862,7 +8875,7 @@
     "imagen": "https://www.gantt.eus/documents/98427/2138366/og_image.png/caef211e-214b-a65a-0107-7b8c4fafb486",
     "icono": "https://www.gantt.eus/o/dleentitateak-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:40.283Z"
+    "comprobado": "2026-12-20T09:19:20.879Z"
    },
    {
     "id": "gipuzkoaquantum",
@@ -8887,7 +8900,7 @@
     "imagen": "https://www.gipuzkoa.eus/documents/20933/2104259/og_image.png/4479ed33-ed27-4b2d-9401-1ac302eced42",
     "icono": "https://www.gipuzkoa.eus/o/DGNFrameworkOrain-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:40.557Z"
+    "comprobado": "2026-12-20T09:19:20.950Z"
    },
    {
     "id": "elkarekin",
@@ -8912,7 +8925,7 @@
     "imagen": null,
     "icono": "https://www.gipuzkoa.eus/o/DGNEtorkizunaEraikiz-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:42.347Z"
+    "comprobado": "2026-12-20T09:19:20.993Z"
    },
    {
     "id": "beaz",
@@ -8932,7 +8945,7 @@
     "imagen": null,
     "icono": "https://beaz.bizkaia.eus/wp-content/uploads/2023/10/cropped-android-chrome-512x512-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:41.332Z"
+    "comprobado": "2026-12-20T09:19:20.688Z"
    },
    {
     "id": "bizkaiatalent",
@@ -8948,7 +8961,7 @@
     "descripcion": "Atrae, retiene y conecta personas altamente cualificadas con empresas y centros de Euskadi.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:42.400Z"
+    "comprobado": "2026-12-20T09:19:22.468Z"
    },
    {
     "id": "dfg",
@@ -8966,7 +8979,7 @@
     "imagen": "https://www.gipuzkoa.eus/documents/20933/2104259/og_image.png/4479ed33-ed27-4b2d-9401-1ac302eced42",
     "icono": "https://www.gipuzkoa.eus/o/DGN-gipuzkoa2021-theme/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:46.102Z"
+    "comprobado": "2026-12-20T09:19:22.992Z"
    },
    {
     "id": "dfb",
@@ -8978,9 +8991,13 @@
     "web": "https://www.bizkaia.eus",
     "claves": [],
     "descripcion": "Gobierno del territorio histórico de Bizkaia: fiscalidad foral, acción social, infraestructuras y promoción económica.",
-    "online": false,
+    "online": true,
+    "titulo": null,
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "data:;base64,iVBORw0KGgo=",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:04.887Z"
+    "comprobado": "2026-12-20T09:19:21.815Z"
    },
    {
     "id": "dfa",
@@ -8998,7 +9015,7 @@
     "imagen": null,
     "icono": "https://web.araba.eus/documents/1247685/1249564/favicon.ico/b73fc156-f981-e28d-3e5a-f0ad7ff81cfd",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:44.452Z"
+    "comprobado": "2026-12-20T09:19:22.974Z"
    },
    {
     "id": "durangaldea",
@@ -9012,7 +9029,7 @@
     "descripcion": "Agencia de desarrollo de la Mancomunidad de Durangaldea. Atiende a personas desempleadas, promueve nuevas empresas e impulsa el tejido empresarial de Abadiño, Atxondo, Berriz, Durango, Elorrio, Garai, Iurreta, Izurtza, Mañaria y Zaldibar.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:06.885Z"
+    "comprobado": "2026-12-20T09:19:43.151Z"
    },
    {
     "id": "egaz",
@@ -9024,9 +9041,13 @@
     "web": "https://egaz.eus",
     "claves": [],
     "descripcion": "Iniciativa de los ayuntamientos de Derio, Larrabetzu, Lezama, Loiu, Sondika y Zamudio para impulsar el empleo, el tejido empresarial y las infraestructuras económicas de Txorierri.",
-    "online": false,
+    "online": true,
+    "titulo": "Egaz Txorierri - Agencia de desarrollo económico de Txorierri",
+    "descripcionWeb": "EGAZ es la agencia de desarrollo económico promovida por los ayuntamientos de Txorierri para impulsar el empleo, el tejido empresarial y las infraestructuras económicas.",
+    "imagen": null,
+    "icono": "https://egaz.eus/wp-content/uploads/2021/12/cropped-logo-egaz-color-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:08.385Z"
+    "comprobado": "2026-12-20T09:19:22.584Z"
    },
    {
     "id": "enkarterri",
@@ -9044,7 +9065,7 @@
     "imagen": "http://www.behargintza-enkarterri.net/wp-content/uploads/2018/02/logo-behargintza-enkartur.jpg",
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:55.622Z"
+    "comprobado": "2026-12-20T09:19:22.794Z"
    },
    {
     "id": "meatzaldea",
@@ -9057,12 +9078,12 @@
     "claves": [],
     "descripcion": "Centro comarcal de apoyo al empleo de la Zona Minera (Abanto-Zierbena, Muskiz, Ortuella, Valle de Trápaga-Trapagaran y Zierbena): formación, orientación laboral, creación de empresas y apoyo al pequeño comercio.",
     "online": true,
-    "titulo": "Un momento…",
-    "descripcionWeb": null,
+    "titulo": "Meatzaldeko Behargintza",
+    "descripcionWeb": "Meatzaldeko Behargintza es un Centro Comarcal de Apoyo al Empleo, que tiene como objetivos el fomento del empleo y la creación de empresas, con el fin de promocionar un desarrollo integral en toda la comarca de la Zona Minera.",
     "imagen": null,
-    "icono": "data:,",
+    "icono": "https://behargintza-zm.com/wp-content/uploads/2022/04/cropped-mbfavicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:10:56.480Z"
+    "comprobado": "2026-12-20T09:19:23.352Z"
    },
    {
     "id": "mungialde",
@@ -9074,9 +9095,13 @@
     "web": "https://www.mungialdeko-behargintza.com",
     "claves": [],
     "descripcion": "Servicio de empleo y promoción económica de la comarca de Mungialdea, con sede en Mungia.",
-    "online": false,
+    "online": true,
+    "titulo": "Hasiera - Mungialdeko Behargintza - mungia.eus",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.mungialdeko-behargintza.com/documents/224217/61db4930-b7ee-e10a-e271-6c6b13d25a7e",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:18.871Z"
+    "comprobado": "2026-12-20T09:19:24.146Z"
    },
    {
     "id": "leartibai",
@@ -9092,9 +9117,13 @@
     "tiposExtra": [
      "Agente de intermediación (RVCTI)"
     ],
-    "online": false,
+    "online": true,
+    "titulo": "Leartibai Fundazioa",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://leartibaifundazioa.eus/wp-content/uploads/2022/02/cropped-leartibai_favicon-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:18.871Z"
+    "comprobado": "2026-12-20T09:19:24.273Z"
    },
    {
     "id": "urkobe",
@@ -9108,7 +9137,7 @@
     "descripcion": "Promueve el empleo, el emprendimiento y la economía local en Barrika, Berango, Gorliz, Lemoiz, Plentzia, Sopela y Urduliz. Gestiona una incubadora de empresas en Urduliz.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:03.353Z"
+    "comprobado": "2026-12-20T09:19:25.538Z"
    },
    {
     "id": "behargintzabasauri",
@@ -9120,9 +9149,13 @@
     "web": "https://behargintza.eus",
     "claves": [],
     "descripcion": "Sociedad municipal de los ayuntamientos de Basauri y Etxebarri para el empleo, el emprendimiento, el comercio y la formación.",
-    "online": false,
+    "online": true,
+    "titulo": "behargintza - Behargintza",
+    "descripcionWeb": null,
+    "imagen": "https://behargintza.eus/wp-content/uploads/2020/07/boton-castellano.jpg",
+    "icono": "https://behargintza.eus/wp-content/themes/behargintza/assets/images/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:25.865Z"
+    "comprobado": "2026-12-20T09:19:27.203Z"
    },
    {
     "id": "beterri",
@@ -9134,9 +9167,13 @@
     "web": "https://beterriburuntza.eus",
     "claves": [],
     "descripcion": "Mancomunidad de Andoain, Astigarraga, Hernani, Lasarte-Oria, Urnieta y Usurbil. Trabaja en empleo y formación, emprendimiento, promoción empresarial y turismo.",
-    "online": false,
+    "online": true,
+    "titulo": "Beterri Buruntza – Mankomunitatea",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:27.363Z"
+    "comprobado": "2026-12-20T09:19:24.911Z"
    },
    {
     "id": "bidasoa",
@@ -9154,7 +9191,7 @@
     "imagen": null,
     "icono": "https://www.bidasoa-activa.com/wp-content/themes/bidasoa-activa/assets/img/favicon.svg?ver=1795145859",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:09.002Z"
+    "comprobado": "2026-12-20T09:19:29.222Z"
    },
    {
     "id": "debagoiena",
@@ -9172,7 +9209,7 @@
     "imagen": null,
     "icono": "https://www.debagoiena.eus/sites/default/files/favicon32_0.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:09.374Z"
+    "comprobado": "2026-12-20T09:19:24.989Z"
    },
    {
     "id": "debegesa",
@@ -9190,7 +9227,7 @@
     "imagen": null,
     "icono": "https://www.debegesa.eus/wp-content/uploads/2023/04/cropped-Diseno-sin-titulo-5-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:10.543Z"
+    "comprobado": "2026-12-20T09:19:26.346Z"
    },
    {
     "id": "goieki",
@@ -9202,9 +9239,13 @@
     "web": "https://www.goierri.eus/es/",
     "claves": [],
     "descripcion": "Agencia de desarrollo socioeconómico creada en 1994, de capital público y sin ánimo de lucro. Sirve a 18 municipios del Goierri: Altzaga, Arama, Ataun, Beasain, Gabiria, Gaintza, Idiazabal, Itsasondo, Lazkao, Legorreta, Mutiloa, Olaberria, Ordizia, Ormaiztegi, Segura, Zaldibia, Zegama y Zerain.",
-    "online": false,
+    "online": true,
+    "titulo": "Inicio - GOIEKI · Goierriko Garapen Agentzia ·",
+    "descripcionWeb": "Goieki es la agencia de desarrollo comarcal de Goierri y está compuesta por los departamentos zerbitzualdea, Incubadora, Área social, Agenda 21 y Turismo.",
+    "imagen": "https://www.goierri.eus/images/logo-new.png",
+    "icono": "https://www.goierri.eus/images/webgunea/favicon.png#2",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:31.860Z"
+    "comprobado": "2026-12-20T09:19:26.419Z"
    },
    {
     "id": "iraurgi",
@@ -9222,7 +9263,7 @@
     "imagen": null,
     "icono": "https://iraurgiberritzen.eus/wp-content/uploads/2024/01/cropped-IRAURGI-BERRITZEN-ikonoa-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:12.158Z"
+    "comprobado": "2026-12-20T09:19:27.013Z"
    },
    {
     "id": "oarsoaldea",
@@ -9240,7 +9281,7 @@
     "imagen": null,
     "icono": "https://www.oarsoaldea.eus/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:13.465Z"
+    "comprobado": "2026-12-20T09:19:27.405Z"
    },
    {
     "id": "tolosaldea",
@@ -9252,9 +9293,13 @@
     "web": "https://www.tolosaldeagaratzen.eus",
     "claves": [],
     "descripcion": "Agencia de desarrollo de Tolosaldea, con sede en Tolosa. Trabaja en empresa, empleo, emprendimiento, turismo, energía, consumo y servicios a los ayuntamientos.",
-    "online": false,
+    "online": true,
+    "titulo": "Tolosaldea Garatzen - Tolosaldeko garapen agentzia",
+    "descripcionWeb": "Tolosaldeko garapen agentzia",
+    "imagen": null,
+    "icono": "https://www.tolosaldeagaratzen.eus/wp-content/themes/tolosaldeagaratzen/images/fav/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:35.855Z"
+    "comprobado": "2026-12-20T09:19:31.297Z"
    },
    {
     "id": "uggasa",
@@ -9272,7 +9317,7 @@
     "imagen": null,
     "icono": "https://uggasa.eus/wp-content/uploads/2019/10/favicon_uggasa-1.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:24.574Z"
+    "comprobado": "2026-12-20T09:19:31.575Z"
    },
    {
     "id": "urolakosta",
@@ -9286,7 +9331,7 @@
     "descripcion": "Agencia de la Mancomunidad de Urola Kosta, que agrupa a municipios de la costa guipuzcoana como Zarautz, Zumaia, Orio, Getaria y Aia. Impulsa el empleo, la empresa y el turismo de la comarca.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:21.738Z"
+    "comprobado": "2026-12-20T09:19:30.374Z"
    },
    {
     "id": "anana",
@@ -9298,9 +9343,13 @@
     "web": "https://www.cuadrilladeanana.eus",
     "claves": [],
     "descripcion": "Entidad comarcal del suroeste de Álava, miembro de la asociación Garapen. Agrupa a Añana, Armiñón, Berantevilla, Iruña Oka, Kuartango, Lantarón, Ribera Alta, Ribera Baja, Valdegovía y Zambrana, e impulsa el empleo juvenil y el turismo.",
-    "online": false,
+    "online": true,
+    "titulo": "Cuadrilla Añana – Añanako Kuadrilla",
+    "descripcionWeb": "Cuadrilla de Añana Añanako Kuadrilla Servicios Contacta Municipios Escuela Micaela Portilla Perfil Contratante Añana Turismo Actualidad La Cuadrilla de Añana ofrece 14 puestos de empleo para jóvenes Sin categoría26 de octubre de 2026 La Cuadrilla de Añana impulsa 14 oportunidades de empleo para jóvenes de la comarca   Las ofertas están dirigidas a… Más información…",
+    "imagen": null,
+    "icono": "https://www.cuadrilladeanana.eus/wp-content/uploads/2020/12/Logoflotante.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:44.347Z"
+    "comprobado": "2026-12-20T09:19:31.465Z"
    },
    {
     "id": "ehu",
@@ -9313,9 +9362,13 @@
     "claves": [],
     "descripcion": "Universidad pública vasca, con campus en los tres territorios. Principal generador de investigación científica de Euskadi.",
     "rvcti": "Estructuras de investigación de las universidades",
-    "online": false,
+    "online": true,
+    "titulo": "Inicio - EHU",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.ehu.eus/o/upv-theme-favicon/favicon.9d3ee45a513720fc21ff9243d43a004e3625af5d.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:26.846Z"
+    "comprobado": "2026-12-20T09:19:31.431Z"
    },
    {
     "id": "mu",
@@ -9334,7 +9387,7 @@
     "imagen": null,
     "icono": "https://www.mondragon.edu/documents/20182/20814/favicon-180.ico/",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:27.752Z"
+    "comprobado": "2026-12-20T09:19:33.953Z"
    },
    {
     "id": "deusto",
@@ -9349,7 +9402,7 @@
     "rvcti": "Estructuras de investigación de las universidades",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:28.660Z"
+    "comprobado": "2026-12-20T09:19:33.235Z"
    },
    {
     "id": "tecnun",
@@ -9368,7 +9421,7 @@
     "imagen": null,
     "icono": "https://tecnun.unav.edu/o/masteres-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:28.131Z"
+    "comprobado": "2026-12-20T09:19:32.201Z"
    },
    {
     "id": "orkestra",
@@ -9382,9 +9435,13 @@
      "Instituto Vasco de Competitividad"
     ],
     "descripcion": "Centro de la Universidad de Deusto que investiga la competitividad territorial y publica el Informe de Competitividad del País Vasco.",
-    "online": false,
+    "online": true,
+    "titulo": "Orkestra Instituto Vasco de Competitividad - Orkestra Instituto Vasco de Competitividad",
+    "descripcionWeb": "Centro de Investigación en Competitividad Territorial y Políticas impulsado por la Universidad de Deusto. Realizamos una investigación transformadora que nos convierte en agente de cambio para mejorar la competitividad del País Vasco.",
+    "imagen": "https://www.orkestra.deusto.es/images/orkestra-instituto-vasco-competitividad.png",
+    "icono": "https://www.orkestra.deusto.es/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:50.340Z"
+    "comprobado": "2026-12-20T09:19:33.060Z"
    },
    {
     "id": "bculinary",
@@ -9406,7 +9463,7 @@
     "imagen": "https://www.bculinary.com/public_images/bculinary_fb.png",
     "icono": "https://www.bculinary.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:29.722Z"
+    "comprobado": "2026-12-20T09:19:33.674Z"
    },
    {
     "id": "euskampus",
@@ -9428,7 +9485,7 @@
     "imagen": null,
     "icono": "https://www.euskampus.eus/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:30.344Z"
+    "comprobado": "2026-12-20T09:19:33.718Z"
    },
    {
     "id": "cicbiogune",
@@ -9444,7 +9501,7 @@
     "brta": true,
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:32.159Z"
+    "comprobado": "2026-12-20T09:19:35.423Z"
    },
    {
     "id": "cicbiomagune",
@@ -9464,7 +9521,7 @@
     "imagen": null,
     "icono": "https://www.cicbiomagune.es/sites/default/files/logo_biomagune.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:31.371Z"
+    "comprobado": "2026-12-20T09:19:34.165Z"
    },
    {
     "id": "nanogune",
@@ -9484,7 +9541,7 @@
     "imagen": null,
     "icono": "https://www.nanogune.eu/sites/default/files/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:33.016Z"
+    "comprobado": "2026-12-20T09:19:35.610Z"
    },
    {
     "id": "energigune",
@@ -9504,7 +9561,7 @@
     "imagen": "https://cicenergigune.com/media/images/rrss-fallback-image.png",
     "icono": "https://cicenergigune.com/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:34.670Z"
+    "comprobado": "2026-12-20T09:19:36.337Z"
    },
    {
     "id": "bcam",
@@ -9523,7 +9580,7 @@
     "imagen": null,
     "icono": "https://www.bcamath.org/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:33.766Z"
+    "comprobado": "2026-12-20T09:19:35.167Z"
    },
    {
     "id": "bcbl",
@@ -9536,9 +9593,13 @@
     "claves": [],
     "descripcion": "Neurociencia cognitiva del lenguaje, el aprendizaje y el bilingüismo.",
     "rvcti": "Centros de investigación básica y de excelencia (BERC)",
-    "online": false,
+    "online": true,
+    "titulo": "Inicio | BCBL",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.bcbl.eu/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:55.334Z"
+    "comprobado": "2026-12-20T09:19:35.588Z"
    },
    {
     "id": "bc3",
@@ -9557,7 +9618,7 @@
     "imagen": null,
     "icono": "https://www.bc3research.org/wp-content/uploads/2025/04/bc3_icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:35.105Z"
+    "comprobado": "2026-12-20T09:19:36.453Z"
    },
    {
     "id": "dipc",
@@ -9570,9 +9631,13 @@
     "claves": [],
     "descripcion": "Física de la materia condensada, ciencia de materiales y tecnologías cuánticas; punto de encuentro de investigadores internacionales.",
     "rvcti": "Centros de investigación básica y de excelencia (BERC)",
-    "online": false,
+    "online": true,
+    "titulo": "DIPC",
+    "descripcionWeb": "El Donostia International Physics Center (DIPC) es un centro de investigación que desarrolla investigación de vanguardia en física y disciplinas afines.",
+    "imagen": "https://dipc.ehu.eus/@@site-logo/dipc-logo.png",
+    "icono": "https://dipc.ehu.eus/++theme++dipc-theme/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:56.832Z"
+    "comprobado": "2026-12-20T09:19:38.507Z"
    },
    {
     "id": "achucarro",
@@ -9591,7 +9656,7 @@
     "imagen": "https://www.achucarro.org/wp-content/uploads/2022/06/publications_icon.png",
     "icono": "https://www.achucarro.org/wp-content/uploads/2022/01/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:37.736Z"
+    "comprobado": "2026-12-20T09:19:37.896Z"
    },
    {
     "id": "biofisika",
@@ -9613,7 +9678,7 @@
     "imagen": null,
     "icono": "https://www.biofisika.org/sites/default/files/favicon_1.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:37.374Z"
+    "comprobado": "2026-12-20T09:19:37.006Z"
    },
    {
     "id": "polymat",
@@ -9632,7 +9697,7 @@
     "imagen": null,
     "icono": "https://polymat.adibide.eus/site/files/2026/01/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:39.353Z"
+    "comprobado": "2026-12-20T09:19:37.917Z"
    },
    {
     "id": "bcmaterials",
@@ -9651,7 +9716,7 @@
     "imagen": null,
     "icono": "https://www.bcmaterials.net/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:39.563Z"
+    "comprobado": "2026-12-20T09:19:38.168Z"
    },
    {
     "id": "mpc",
@@ -9664,13 +9729,9 @@
     "claves": [],
     "descripcion": "Centro de física de materiales (CSIC-UPV/EHU), reconocido como centro de excelencia BERC.",
     "rvcti": "Centros de investigación básica y de excelencia (BERC)",
-    "online": true,
-    "titulo": "Materials Physics Center – BERC MPC",
-    "descripcionWeb": null,
-    "imagen": null,
-    "icono": "https://bercmpc.org/wp-content/uploads/2024/03/cropped-MPC-3-300x300.png",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:53.976Z"
+    "comprobado": "2026-12-20T09:20:08.658Z"
    },
    {
     "id": "biogipuzkoa",
@@ -9691,7 +9752,7 @@
     "imagen": "https://bio-gipuzkoa.eus/wp-content/uploads/2025/02/BIOGIPUZKOA_logo-web_horizontal1.png",
     "icono": "https://bio-gipuzkoa.eus/wp-content/uploads/2025/03/cropped-bio-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:40.921Z"
+    "comprobado": "2026-12-20T09:19:38.778Z"
    },
    {
     "id": "biobizkaia",
@@ -9712,7 +9773,7 @@
     "imagen": "https://bio-bizkaia.eus/documents/20121/87668/vlcsnap-2020-12-17-12h20m23s690.png/5224bc9b-4b82-adf2-9f66-ef7365d8431b?version=1.0&t=1615544163236&imagePreview=1",
     "icono": "https://bio-bizkaia.eus/o/classic-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:44.015Z"
+    "comprobado": "2026-12-20T09:19:40.429Z"
    },
    {
     "id": "bioaraba",
@@ -9729,7 +9790,7 @@
     "rvcti": "Institutos de investigación sanitaria",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:46.672Z"
+    "comprobado": "2026-12-20T09:19:40.615Z"
    },
    {
     "id": "biosistemak",
@@ -9753,7 +9814,7 @@
     "imagen": "https://www.bio-sistemak.eus/wp-content/uploads/2025/12/biosistemak-logoyoast.png",
     "icono": "https://www.bio-sistemak.eus/wp-content/uploads/2023/09/BIO_FAVICON_16x16.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:46.491Z"
+    "comprobado": "2026-12-20T09:19:42.180Z"
    },
    {
     "id": "citaalzheimer",
@@ -9772,7 +9833,7 @@
     "imagen": null,
     "icono": "https://www.cita-alzheimer.org/sites/default/files/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:48.868Z"
+    "comprobado": "2026-12-20T09:19:41.325Z"
    },
    {
     "id": "tecnalia",
@@ -9786,9 +9847,13 @@
     "descripcion": "Mayor centro de investigación aplicada de España: industria digital, energía, movilidad, salud, construcción y transformación digital.",
     "rvcti": "Centros tecnológicos multifocalizados",
     "brta": true,
-    "online": false,
+    "online": true,
+    "titulo": "Centro de investigación | Desarrollo tecnológico | Tecnalia",
+    "descripcionWeb": "TECNALIA es un Centro de Investigación y Desarrollo Tecnológico referente en Europa, cuya misión es transformar la tecnología en PIB.",
+    "imagen": "https://www.tecnalia.com/fixtures/opengraph.jpg",
+    "icono": "https://www.tecnalia.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:08.817Z"
+    "comprobado": "2026-12-20T09:19:41.168Z"
    },
    {
     "id": "ikerlan",
@@ -9802,9 +9867,13 @@
     "descripcion": "Centro tecnológico de MONDRAGON especializado en electrónica, sistemas embebidos, IA industrial, ciberseguridad y almacenamiento de energía.",
     "rvcti": "Centros tecnológicos multifocalizados",
     "brta": true,
-    "online": false,
+    "online": true,
+    "titulo": "Transferencia tecnológica a empresas | IKERLAN",
+    "descripcionWeb": "Centro tecnológico especializado en tecnologías digitales e inteligencia artificial, sistemas electrónicos embebidos, ciberseguridad, energía y mecatrónica.",
+    "imagen": "https://www.ikerlan.es/sites/default/files/styles/breakpoint_769/public/2023-12/Ikerlan-home-unete-al-equipo.jpg",
+    "icono": "https://www.ikerlan.es/themes/custom/ikerlan/react/dist/favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:11.313Z"
+    "comprobado": "2026-12-20T09:19:41.285Z"
    },
    {
     "id": "vicomtech",
@@ -9824,7 +9893,7 @@
     "imagen": "https://www.vicomtech.org/dist/img/meta-tag-images/og_image.png",
     "icono": "https://www.vicomtech.org/dist/img/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:51.328Z"
+    "comprobado": "2026-12-20T09:19:42.414Z"
    },
    {
     "id": "ceit",
@@ -9844,7 +9913,7 @@
     "imagen": null,
     "icono": "https://www.ceit.es/documents/24233193/37513955/faviconCeit.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:52.053Z"
+    "comprobado": "2026-12-20T09:19:41.850Z"
    },
    {
     "id": "tekniker",
@@ -9864,7 +9933,7 @@
     "imagen": null,
     "icono": "https://www.tekniker.es/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:11:53.631Z"
+    "comprobado": "2026-12-20T09:19:42.936Z"
    },
    {
     "id": "azterlan",
@@ -9884,7 +9953,7 @@
     "imagen": "https://www.azterlan.es/wp-content/uploads/2021/12/AluQ_calida-mealurgica.png",
     "icono": "https://www.azterlan.es/wp-content/uploads/2022/05/cropped-A-icono-azterlan-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:00.986Z"
+    "comprobado": "2026-12-20T09:19:48.202Z"
    },
    {
     "id": "gaiker",
@@ -9904,7 +9973,7 @@
     "imagen": "https://www.gaiker.es/wp-content/uploads/2022/10/miguel_romano.jpg",
     "icono": "https://www.gaiker.es/wp-content/uploads/2022/05/cropped-GaikerFavicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:01.043Z"
+    "comprobado": "2026-12-20T09:19:56.927Z"
    },
    {
     "id": "ideko",
@@ -9924,7 +9993,7 @@
     "imagen": null,
     "icono": "https://www.ideko.es/img/IDEKO.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:02.152Z"
+    "comprobado": "2026-12-20T09:19:49.044Z"
    },
    {
     "id": "lortek",
@@ -9938,9 +10007,13 @@
     "descripcion": "Tecnologías de unión (soldadura) y fabricación aditiva.",
     "rvcti": "Centros tecnológicos multifocalizados",
     "brta": true,
-    "online": false,
+    "online": true,
+    "titulo": "LORTEK | Member of Basque Research & Technology Alliance",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.lortek.es/assets/images/favicon/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:19.304Z"
+    "comprobado": "2026-12-20T09:19:44.224Z"
    },
    {
     "id": "cidetec",
@@ -9955,12 +10028,12 @@
     "rvcti": "Centros tecnológicos multifocalizados",
     "brta": true,
     "online": true,
-    "titulo": "Un momento…",
-    "descripcionWeb": null,
+    "titulo": "CIDETEC",
+    "descripcionWeb": "Centro Tecnológico CIDETEC — investigación aplicada en Energy Storage y Surface Engineering.",
     "imagen": null,
-    "icono": "data:,",
+    "icono": "https://cidetec.es/assets/logos-cidetec/logo-cidetec-corporativo-CONTRACT-android-chrome-favicon-512x512.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:01.893Z"
+    "comprobado": "2026-12-20T09:19:43.749Z"
    },
    {
     "id": "azti",
@@ -9979,13 +10052,9 @@
     "tiposExtra": [
      "Centro tecnológico sectorial"
     ],
-    "online": true,
-    "titulo": "AZTI: Centro de investigación marina y alimentaria",
-    "descripcionWeb": "AZTI: Centro tecnológico especializado en investigación marina y alimentaria. Soluciones innovadoras para empresas y el sector público.",
-    "imagen": null,
-    "icono": "https://www.azti.es/wp-content/themes/azti/images/cropped-AZTI_A-180x180.png",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:02.948Z"
+    "comprobado": "2026-12-20T09:20:15.400Z"
    },
    {
     "id": "neiker",
@@ -10004,11 +10073,15 @@
     "tiposExtra": [
      "Centro tecnológico sectorial"
     ],
-    "online": false,
+    "online": true,
+    "titulo": "NEIKER | Instituto Vasco de Investigación y Desarrollo Agrario",
+    "descripcionWeb": "Investigación, innovación y desarrollo agrario. Mejoramos la competitividad y la sostenibilidad del sector primario a través de la investigación agraria.",
+    "imagen": null,
+    "icono": "https://neiker.eus/wp-content/uploads/2020/05/cropped-N-youtube-800x800px-180x180.png",
     "responsables": [
      "gv-811"
     ],
-    "comprobado": "2026-12-19T09:12:24.298Z"
+    "comprobado": "2026-12-20T09:19:46.039Z"
    },
    {
     "id": "leartiker",
@@ -10028,7 +10101,7 @@
     "imagen": "https://www.leartiker.com/images/logo_beltza.png",
     "icono": "https://www.leartiker.com/images/leartiker.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:03.504Z"
+    "comprobado": "2026-12-20T09:19:47.254Z"
    },
    {
     "id": "cta",
@@ -10041,9 +10114,13 @@
     "claves": [],
     "descripcion": "Centro tecnológico de ensayos y desarrollo para la aeronáutica, la automoción y el ferrocarril, en el Parque Tecnológico de Álava.",
     "rvcti": "Centros tecnológicos sectoriales",
-    "online": false,
+    "online": true,
+    "titulo": "Home - CTA",
+    "descripcionWeb": "CTA es un centro tecnológico aeroespacial especializado en tecnología de validación para el desarrollo de materiales, estructuras y sistemas aeroespaciales",
+    "imagen": null,
+    "icono": "https://cta.aero/wp-content/uploads/2022/06/cropped-cta-icon_Mesa-de-trabajo-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:25.296Z"
+    "comprobado": "2026-12-20T09:19:50.239Z"
    },
    {
     "id": "mik",
@@ -10062,7 +10139,7 @@
     "imagen": null,
     "icono": "https://mik.mondragon.edu/documents/100267/106615/favicon.ico/f2907374-502c-4a13-b972-d42f791a6b78",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:05.346Z"
+    "comprobado": "2026-12-20T09:19:51.531Z"
    },
    {
     "id": "bicaraba",
@@ -10082,7 +10159,7 @@
     "imagen": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_4wpz7pqjpb9ehvdmpsxgawv4df/05f23d8ed2d5712822f6c9c9b07f433b_1797589736362.png",
     "icono": "https://bicaraba.eus/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:06.953Z"
+    "comprobado": "2026-12-20T09:19:50.805Z"
    },
    {
     "id": "bicgipuzkoa",
@@ -10102,7 +10179,7 @@
     "imagen": "https://www.bicgipuzkoa.eus/wp-content/uploads/2023/02/fondo-home-1.jpg",
     "icono": "https://www.bicgipuzkoa.eus/wp-content/uploads/2022/11/bic-gipuzkoa-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:08.931Z"
+    "comprobado": "2026-12-20T09:19:51.950Z"
    },
    {
     "id": "bhc",
@@ -10118,9 +10195,13 @@
     "tiposExtra": [
      "Agente de intermediación (RVCTI)"
     ],
-    "online": false,
+    "online": true,
+    "titulo": "Basque Health Cluster – BHC",
+    "descripcionWeb": "Actualidad<br />      Blog<br />      Aktualitatea.Gate2Health aterriza en Euskadi: GSK y Basque Health Cluster unen fuerzas para impulsar la innovación sanitaria.3 Dic 2026<br />Noticias.La compañía farmacéutica GSK, Business Partner de Basque...",
+    "imagen": "https://www.basquehealthcluster.org/assets/themes/core-base-child/assets/images/opengraph_image.jpg",
+    "icono": "https://www.basquehealthcluster.org/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:31.292Z"
+    "comprobado": "2026-12-20T09:19:54.025Z"
    },
    {
     "id": "gaia",
@@ -10142,7 +10223,7 @@
     "imagen": "https://gaia.es/web/image/website/4/logo?unique=8b65cfa",
     "icono": "https://gaia.es/web/image/website/4/favicon?unique=8b65cfa",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:10.152Z"
+    "comprobado": "2026-12-20T09:19:52.524Z"
    },
    {
     "id": "acicae",
@@ -10154,9 +10235,13 @@
     "web": "https://www.acicae.es",
     "claves": [],
     "descripcion": "Clúster de la industria de automoción y sus proveedores.",
-    "online": false,
+    "online": true,
+    "titulo": "Inicio - Acicae",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.acicae.es/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:32.290Z"
+    "comprobado": "2026-12-20T09:19:55.006Z"
    },
    {
     "id": "hegan",
@@ -10178,7 +10263,7 @@
     "imagen": null,
     "icono": "https://www.hegan.com/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:13.847Z"
+    "comprobado": "2026-12-20T09:19:54.519Z"
    },
    {
     "id": "clusterenergia",
@@ -10196,7 +10281,7 @@
     ],
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:36.286Z"
+    "comprobado": "2026-12-20T09:19:56.564Z"
    },
    {
     "id": "afm",
@@ -10214,7 +10299,7 @@
     "imagen": null,
     "icono": "https://www.afm.es/img/afm.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:20.622Z"
+    "comprobado": "2026-12-20T09:19:56.087Z"
    },
    {
     "id": "basquefood",
@@ -10232,7 +10317,7 @@
     ],
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:23.272Z"
+    "comprobado": "2026-12-20T09:19:57.441Z"
    },
    {
     "id": "mlc",
@@ -10254,7 +10339,7 @@
     "imagen": "https://mlcluster.com/wp-content/uploads/2026/03/55168296877_41b29b11f1_b.jpg",
     "icono": "https://mlcluster.com/wp-content/uploads/2021/03/favicon-cluster.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:28.332Z"
+    "comprobado": "2026-12-20T09:19:59.019Z"
    },
    {
     "id": "foromaritimo",
@@ -10276,7 +10361,7 @@
     "imagen": null,
     "icono": "https://foromaritimovasco.com/images/favicons/apple-touch-icon-144x144-precomposed.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:25.078Z"
+    "comprobado": "2026-12-20T09:19:57.515Z"
    },
    {
     "id": "aclima",
@@ -10298,7 +10383,7 @@
     "imagen": null,
     "icono": "https://aclima.eus/wp-content/uploads/cropped-favicon_aclima_512x512-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:26.387Z"
+    "comprobado": "2026-12-20T09:20:00.340Z"
    },
    {
     "id": "buildinn",
@@ -10316,7 +10401,7 @@
     ],
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:45.859Z"
+    "comprobado": "2026-12-20T09:20:02.865Z"
    },
    {
     "id": "habic",
@@ -10338,7 +10423,7 @@
     "imagen": null,
     "icono": "https://habic.eus/wp-content/uploads/2024/03/habic-favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:28.437Z"
+    "comprobado": "2026-12-20T09:19:59.423Z"
    },
    {
     "id": "cluspap",
@@ -10356,7 +10441,7 @@
     "imagen": "https://clusterpapel.com/wp-content/uploads/2026/09/Boton-Web-330.png",
     "icono": "https://clusterpapel.com/wp-content/uploads/2021/05/cluster-fav-300x300.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:29.796Z"
+    "comprobado": "2026-12-20T09:20:00.501Z"
    },
    {
     "id": "siderex",
@@ -10372,9 +10457,13 @@
     "tiposExtra": [
      "Agente de intermediación (RVCTI)"
     ],
-    "online": false,
+    "online": true,
+    "titulo": "Siderex - Siderex",
+    "descripcionWeb": "El sector siderúrgico español representa a uno de los países productores de acero más sostenibles y uno de los más competitivos en términos globales. ¡Descubre más!",
+    "imagen": "https://www.siderex.es/uploads/2024/11/siderex-og.jpg",
+    "icono": "https://www.siderex.es/themes/siderex/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:50.779Z"
+    "comprobado": "2026-12-20T09:20:06.786Z"
    },
    {
     "id": "fundicionforja",
@@ -10396,7 +10485,7 @@
     "imagen": null,
     "icono": "https://feaf.es/wp-content/uploads/2025/11/cropped-FEAF_favicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:31.860Z"
+    "comprobado": "2026-12-20T09:20:02.476Z"
    },
    {
     "id": "mafex",
@@ -10412,9 +10501,13 @@
     "tiposExtra": [
      "Agente de intermediación (RVCTI)"
     ],
-    "online": false,
+    "online": true,
+    "titulo": "Mafex",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://mafex.es/wp-content/uploads/fbrfg/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:53.775Z"
+    "comprobado": "2026-12-20T09:20:07.880Z"
    },
    {
     "id": "uniport",
@@ -10432,7 +10525,7 @@
     "imagen": null,
     "icono": "https://www.uniportbilbao.es/sites/all/themes/acc_foundation/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:33.659Z"
+    "comprobado": "2026-12-20T09:20:03.766Z"
    },
    {
     "id": "cybasque",
@@ -10450,7 +10543,7 @@
     "imagen": "https://www.cybasque.eus/web/image/website/5/logo?unique=20366e6",
     "icono": "https://www.cybasque.eus/web/image/website/5/favicon?unique=20366e6",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:33.603Z"
+    "comprobado": "2026-12-20T09:20:04.175Z"
    },
    {
     "id": "langune",
@@ -10468,7 +10561,7 @@
     "imagen": "https://www.langune.eus/@@site-logo/logo.png",
     "icono": "https://www.langune.eus/++theme++langune-theme/img/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:35.179Z"
+    "comprobado": "2026-12-20T09:20:05.374Z"
    },
    {
     "id": "eskuin",
@@ -10486,7 +10579,7 @@
     "imagen": null,
     "icono": "https://www.eskuin.com/img/afm.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:35.068Z"
+    "comprobado": "2026-12-20T09:20:05.357Z"
    },
    {
     "id": "mondragon",
@@ -10504,7 +10597,7 @@
     "imagen": "https://www.mondragon-corporation.com/wp-content/uploads/2020/05/cropped-logo_out_es_.png",
     "icono": "https://www.mondragon-corporation.com/wp-content/uploads/2019/05/cropped-cropped-logo-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:36.469Z"
+    "comprobado": "2026-12-20T09:20:06.469Z"
    },
    {
     "id": "confebask",
@@ -10522,7 +10615,7 @@
     "imagen": null,
     "icono": "https://www.confebask.eus/sites/default/files/7008Confebask_favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:36.749Z"
+    "comprobado": "2026-12-20T09:20:06.308Z"
    },
    {
     "id": "adegi",
@@ -10536,7 +10629,7 @@
     "descripcion": "Asociación empresarial de Gipuzkoa.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:58.771Z"
+    "comprobado": "2026-12-20T09:20:28.609Z"
    },
    {
     "id": "cebek",
@@ -10550,7 +10643,7 @@
     "descripcion": "Confederación empresarial de Bizkaia.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:39.237Z"
+    "comprobado": "2026-12-20T09:20:09.182Z"
    },
    {
     "id": "sea",
@@ -10564,7 +10657,7 @@
     "descripcion": "Asociación empresarial de Álava.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:59.269Z"
+    "comprobado": "2026-12-20T09:20:29.109Z"
    },
    {
     "id": "bind40",
@@ -10580,7 +10673,7 @@
     "descripcion": "Programa de aceleración del Gobierno Vasco que conecta startups internacionales con grandes empresas industriales vascas.",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:40.997Z"
+    "comprobado": "2026-12-20T09:20:09.627Z"
    },
    {
     "id": "kutxa",
@@ -10593,12 +10686,12 @@
     "claves": [],
     "descripcion": "Fundación bancaria de Gipuzkoa: acción social, cultura, medio ambiente y conocimiento.",
     "online": true,
-    "titulo": "Un momento…",
+    "titulo": "Hasiera | Kutxa Fundazioa",
     "descripcionWeb": null,
     "imagen": null,
-    "icono": "data:,",
+    "icono": "https://kutxafundazioa.eus/themes/custom/kutxa/react/build/kutxa-fundazioa-logo.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:41.733Z"
+    "comprobado": "2026-12-20T09:20:10.480Z"
    },
    {
     "id": "bbk",
@@ -10616,7 +10709,7 @@
     "imagen": "https://www.bbk.eus/wp-content/uploads/2022/09/CursoMUBBK.jpg",
     "icono": "https://www.bbk.eus/wp-content/uploads/2018/10/BBK_IGUAL.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:42.785Z"
+    "comprobado": "2026-12-20T09:20:10.082Z"
    },
    {
     "id": "vital",
@@ -10634,7 +10727,7 @@
     "imagen": "https://www.fundacionvital.eus/themes/fundacionvital/images/fundacion-vital-logo.gif",
     "icono": "https://www.fundacionvital.eus/themes/fundacionvital/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:44.035Z"
+    "comprobado": "2026-12-20T09:20:10.863Z"
    },
    {
     "id": "matia",
@@ -10656,7 +10749,7 @@
     "imagen": null,
     "icono": "https://www.matiafundazioa.eus/sites/default/files/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:45.541Z"
+    "comprobado": "2026-12-20T09:20:11.289Z"
    },
    {
     "id": "konfekoop",
@@ -10674,7 +10767,7 @@
     "imagen": null,
     "icono": "https://konfekoop.coop/wp-content/uploads/2019/09/cropped-ico_logo-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:47.902Z"
+    "comprobado": "2026-12-20T09:20:12.367Z"
    },
    {
     "id": "ede",
@@ -10692,7 +10785,7 @@
     "imagen": "https://edefundazioa.org/wp-content/uploads/2020/05/froga-730x510.jpg",
     "icono": "https://edefundazioa.org/wp-content/uploads/2019/12/152x152.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:46.800Z"
+    "comprobado": "2026-12-20T09:20:11.628Z"
    },
    {
     "id": "sareensarea",
@@ -10710,7 +10803,7 @@
     "imagen": "https://sareensarea.eus/wp-content/uploads/2020/11/logo.png",
     "icono": "https://sareensarea.eus/wp-content/uploads/2020/11/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:48.458Z"
+    "comprobado": "2026-12-20T09:20:12.625Z"
    },
    {
     "id": "imh",
@@ -10729,7 +10822,7 @@
     "imagen": "https://www.imh.eus/@@site-logo/logo.svg",
     "icono": "https://www.imh.eus/++theme++imh-theme/favicon/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:50.289Z"
+    "comprobado": "2026-12-20T09:20:13.108Z"
    },
    {
     "id": "isea",
@@ -10748,7 +10841,7 @@
     "imagen": null,
     "icono": "https://www.isea.eus/wp-content/uploads/2019/07/isea-ico-60x60.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:51.149Z"
+    "comprobado": "2026-12-20T09:20:13.340Z"
    },
    {
     "id": "euskoiker",
@@ -10763,7 +10856,7 @@
     "rvcti": "Agentes de intermediación oferta-demanda",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:52.511Z"
+    "comprobado": "2026-12-20T09:20:14.768Z"
    },
    {
     "id": "invema",
@@ -10778,7 +10871,7 @@
     "rvcti": "Agentes de intermediación oferta-demanda",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:13.256Z"
+    "comprobado": "2026-12-20T09:20:35.606Z"
    },
    {
     "id": "uzei",
@@ -10797,7 +10890,7 @@
     "imagen": "https://uzei.eus/wp-content/uploads/2022/06/Grupo-6.svg",
     "icono": "https://uzei.eus/wp-content/uploads/2022/06/fabikonoa.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:53.773Z"
+    "comprobado": "2026-12-20T09:20:15.504Z"
    },
    {
     "id": "soziolinguistika",
@@ -10811,7 +10904,7 @@
     "descripcion": "Clúster de sociolingüística: investigación aplicada sobre el uso del euskera.",
     "rvcti": "Agentes de intermediación oferta-demanda",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:52.661Z"
+    "comprobado": "2026-12-20T09:20:14.919Z"
    },
    {
     "id": "saiolan",
@@ -10830,7 +10923,7 @@
     "imagen": "https://www.saiolan.com/wp-content/uploads/2018/05/logo.png",
     "icono": "https://www.saiolan.com/wp-content/uploads/2018/05/cropped-logo-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:55.402Z"
+    "comprobado": "2026-12-20T09:20:18.846Z"
    },
    {
     "id": "aic",
@@ -10843,9 +10936,13 @@
     "claves": [],
     "descripcion": "Centro de innovación y colaboración para la industria de automoción, en Amorebieta.",
     "rvcti": "Agentes de intermediación oferta-demanda",
-    "online": false,
+    "online": true,
+    "titulo": "Home - AIC - Automotive Intelligence Center",
+    "descripcionWeb": "Education",
+    "imagen": null,
+    "icono": "https://www.aicenter.eu/assets/themes/core-base-child/assets/images/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:25.425Z"
+    "comprobado": "2026-12-20T09:20:19.404Z"
    },
    {
     "id": "ineustar",
@@ -10864,7 +10961,7 @@
     "imagen": null,
     "icono": "https://media.timtul.com/media/web_ineustar/web_ineustar/apple-touch-icon-152x152_20221014092018.jpeg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:01.679Z"
+    "comprobado": "2026-12-20T09:20:16.897Z"
    },
    {
     "id": "zubigune",
@@ -10883,7 +10980,7 @@
     "imagen": null,
     "icono": "https://zubigune.org/wp-content/uploads/2019/12/favicon-1.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:12:58.974Z"
+    "comprobado": "2026-12-20T09:20:19.997Z"
    },
    {
     "id": "eitmanufacturing",
@@ -10898,7 +10995,7 @@
     "rvcti": "Agentes de intermediación oferta-demanda",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:00.496Z"
+    "comprobado": "2026-12-20T09:20:20.767Z"
    },
    {
     "id": "goierrieskola",
@@ -10917,7 +11014,7 @@
     "imagen": null,
     "icono": "https://www.goierrieskola.eus/wp-content/uploads/2014/11/logo57.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:00.883Z"
+    "comprobado": "2026-12-20T09:20:20.993Z"
    },
    {
     "id": "baic",
@@ -10936,7 +11033,7 @@
     "imagen": "https://baic.eus/wp-content/uploads/2026/01/Logo-BAIC-vertical.png",
     "icono": "https://baic.eus/wp-content/uploads/2024/11/favicon-300x300.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:02.573Z"
+    "comprobado": "2026-12-20T09:20:22.994Z"
    },
    {
     "id": "baidata",
@@ -10955,7 +11052,7 @@
     "imagen": null,
     "icono": "https://baidata.eu/wp-content/themes/baidata/assets/icon/favicon_baidata.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:02.239Z"
+    "comprobado": "2026-12-20T09:20:22.145Z"
    },
    {
     "id": "museomedicina",
@@ -10968,9 +11065,13 @@
     "claves": [],
     "descripcion": "Museo de la UPV/EHU dedicado a la historia de la medicina y de la ciencia.",
     "rvcti": "Agentes de difusión de la ciencia, la tecnología y la innovación",
-    "online": false,
+    "online": true,
+    "titulo": "Inicio - EHU",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.ehu.eus/o/upv-theme-favicon/favicon.9d3ee45a513720fc21ff9243d43a004e3625af5d.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:03.038Z"
+    "comprobado": "2026-12-20T09:20:23.196Z"
    },
    {
     "id": "arkeolan",
@@ -10983,9 +11084,13 @@
     "claves": [],
     "descripcion": "Investigación y divulgación arqueológica en Irun.",
     "rvcti": "Agentes de difusión de la ciencia, la tecnología y la innovación",
-    "online": false,
+    "online": true,
+    "titulo": "Fundación Arkeolan - Arqueología profesional",
+    "descripcionWeb": "La Fundación Arkeolan sucede al Centro de Estudios e Investigaciones Histórico Arqueológicas, recogiendo su trayectoria y experiencia",
+    "imagen": null,
+    "icono": "https://arkeolan.net/wp-content/uploads/2025/01/arkeolan-favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:24.244Z"
+    "comprobado": "2026-12-20T09:20:25.456Z"
    },
    {
     "id": "elhuyar",
@@ -11004,7 +11109,7 @@
     "imagen": null,
     "icono": "https://www.elhuyar.eus/themes/custom/elhuyar_theme/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:04.179Z"
+    "comprobado": "2026-12-20T09:20:24.663Z"
    },
    {
     "id": "aquarium",
@@ -11017,9 +11122,13 @@
     "claves": [],
     "descripcion": "Gestiona el Aquarium de Donostia y divulga la ciencia del mar.",
     "rvcti": "Agentes de difusión de la ciencia, la tecnología y la innovación",
-    "online": false,
+    "online": true,
+    "titulo": "Aquarium de San Sebastián Donostia",
+    "descripcionWeb": "Visita el aquarium de San Sebastián y conoce la historia, museo, los acuarios. Consulta horarios, tarifas, cómo llegar y la agenda de exposiciones y eventos.",
+    "imagen": "https://aquariumss.com/wp-content/uploads/2020/10/home.jpg",
+    "icono": "https://aquariumss.com/wp-content/uploads/2026/10/cropped-aquarium-favicon-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:24.744Z"
+    "comprobado": "2026-12-20T09:20:25.795Z"
    },
    {
     "id": "euskoikaskuntza",
@@ -11038,7 +11147,7 @@
     "imagen": null,
     "icono": "https://www.eusko-ikaskuntza.eus/img/ico/apple-touch-icon-precomposed.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:04.586Z"
+    "comprobado": "2026-12-20T09:20:25.702Z"
    },
    {
     "id": "aranzadi",
@@ -11057,7 +11166,7 @@
     "imagen": null,
     "icono": "https://www.aranzadi.eus/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:05.386Z"
+    "comprobado": "2026-12-20T09:20:26.715Z"
    },
    {
     "id": "euskomedia",
@@ -11076,7 +11185,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:05.556Z"
+    "comprobado": "2026-12-20T09:20:26.451Z"
    },
    {
     "id": "ramPV",
@@ -11089,9 +11198,13 @@
     "claves": [],
     "descripcion": "Academia que promueve y difunde el conocimiento médico.",
     "rvcti": "Agentes de difusión de la ciencia, la tecnología y la innovación",
-    "online": false,
+    "online": true,
+    "titulo": "RAMPV EHMEA – Real Academia de medicina del País Vasco",
+    "descripcionWeb": null,
+    "imagen": "http://www.ehmea-rampv.org/wp-content/uploads/2026/10/Biblioteca-medica-universitaria-al-atardecer.png",
+    "icono": "https://www.ehmea-rampv.org/wp-content/uploads/2026/09/cropped-Logo_MEDIKUNTZAREN-AKADEMIA-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:27.739Z"
+    "comprobado": "2026-12-20T09:20:28.781Z"
    },
    {
     "id": "ueu",
@@ -11110,7 +11223,7 @@
     "imagen": null,
     "icono": "https://www.ueu.eus/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:07.792Z"
+    "comprobado": "2026-12-20T09:20:30.933Z"
    },
    {
     "id": "aotek",
@@ -11129,7 +11242,7 @@
     "imagen": null,
     "icono": "https://www.aotek.es/wp-content/uploads/2025/11/ico-fagorautomation-1.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:09.359Z"
+    "comprobado": "2026-12-20T09:20:27.684Z"
    },
    {
     "id": "cafid",
@@ -11148,7 +11261,7 @@
     "imagen": null,
     "icono": "https://www.cafmobility.com/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:11.333Z"
+    "comprobado": "2026-12-20T09:20:29.520Z"
    },
    {
     "id": "inatec",
@@ -11161,9 +11274,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Grupo Otua, en Legutiano. Ámbitos de aplicación: automoción, metal, materiales y procesos.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": "OTUA",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.otua.net/themes/custom/acc_corporative/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:33.728Z"
+    "comprobado": "2026-12-20T09:20:31.153Z"
    },
    {
     "id": "sidenorid",
@@ -11182,7 +11299,7 @@
     "imagen": "https://www.sidenor.com/wp-content/uploads/2024/05/sidenor-portada-somos-steeler-acero-europe.png",
     "icono": "https://www.sidenor.com/wp-content/uploads/2025/03/cropped-Logo-Sidenor-Icon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:15.386Z"
+    "comprobado": "2026-12-20T09:20:30.870Z"
    },
    {
     "id": "edertek",
@@ -11201,7 +11318,7 @@
     "imagen": null,
     "icono": "https://www.fagorederlan.com/o/ederlan-theme/images/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:17.880Z"
+    "comprobado": "2026-12-20T09:20:31.119Z"
    },
    {
     "id": "cikatek",
@@ -11220,7 +11337,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:19.291Z"
+    "comprobado": "2026-12-20T09:20:31.073Z"
    },
    {
     "id": "tubacexinnovacion",
@@ -11239,7 +11356,7 @@
     "imagen": null,
     "icono": "https://www.tubacex.com/wp-content/uploads/2019/07/cropped-logo_Tubacex-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:21.920Z"
+    "comprobado": "2026-12-20T09:20:32.817Z"
    },
    {
     "id": "eipc",
@@ -11253,12 +11370,12 @@
     "descripcion": "Unidad de I+D empresarial de Eibar Precision Casting, en Eibar. Ámbitos de aplicación: automoción, aeronáutica, metal, materiales y procesos.",
     "rvcti": "Unidades de I+D empresariales",
     "online": true,
-    "titulo": "Un momento…",
-    "descripcionWeb": null,
+    "titulo": "Fabricación de piezas por fundición a la cera perdida - EIPC",
+    "descripcionWeb": "En EIPC Group ofrecemos soluciones en fabricación de piezas de Acero, Aluminio y Superaleaciones para Aeronáutica, Automoción e Industria.",
     "imagen": null,
-    "icono": "data:,",
+    "icono": "https://www.eibarprecisioncasting.com/wp-content/uploads/2022/10/favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:22.763Z"
+    "comprobado": "2026-12-20T09:20:35.361Z"
    },
    {
     "id": "ametzagaina",
@@ -11277,7 +11394,7 @@
     "imagen": "https://ametzagaina.eus/wp-content/uploads/2025/02/adur-logo.png",
     "icono": "https://ametzagaina.eus/wp-content/uploads/2025/02/favicon-2-300x300.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:24.869Z"
+    "comprobado": "2026-12-20T09:20:33.108Z"
    },
    {
     "id": "maier",
@@ -11290,9 +11407,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Maier, en Ajangiz. Ámbitos de aplicación: automoción.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": "Maier | European leaders in the decoration of plastic parts and manufacturer of complex injection moldings for the automotive industry.",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.maier.es/wp-content/uploads/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:46.712Z"
+    "comprobado": "2026-12-20T09:20:34.969Z"
    },
    {
     "id": "ormazabal",
@@ -11311,7 +11432,7 @@
     "imagen": "https://www.ormazabal.com/wp-content/themes/ormazabal/assets/images/ormazabal_logo.svg",
     "icono": "https://www.ormazabal.com/wp-content/uploads/2023/06/cropped-recurso_grafico_rgb-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:27.019Z"
+    "comprobado": "2026-12-20T09:20:34.859Z"
    },
    {
     "id": "abccompressors",
@@ -11330,7 +11451,7 @@
     "imagen": "https://www.abc-compressors.com/wp-content/uploads/abccompressors-hitos-Actualmente-5e71e5cd6e3b5-ficha.jpg",
     "icono": "https://www.abc-compressors.com/wp-content/uploads/cropped-favicon-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:27.342Z"
+    "comprobado": "2026-12-20T09:20:34.326Z"
    },
    {
     "id": "vicinay",
@@ -11343,13 +11464,9 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Vicinay, en Leioa. Ámbitos de aplicación: bienes de equipo, naval, metal, materiales y procesos, servicios avanzados (ingeniería y TIC).",
     "rvcti": "Unidades de I+D empresariales",
-    "online": true,
-    "titulo": "Un momento…",
-    "descripcionWeb": null,
-    "imagen": null,
-    "icono": "data:,",
+    "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:26.150Z"
+    "comprobado": "2026-12-20T09:20:35.807Z"
    },
    {
     "id": "arcelormittal",
@@ -11364,7 +11481,7 @@
     "rvcti": "Unidades de I+D empresariales",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:27.989Z"
+    "comprobado": "2026-12-20T09:20:36.233Z"
    },
    {
     "id": "bti",
@@ -11383,7 +11500,7 @@
     "imagen": null,
     "icono": "https://bti-biotechnologyinstitute.com/documents/840351/0/favicon-bti.svg/3c0a9038-20c0-7e6d-fd58-0fa5dffd9279",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:27.631Z"
+    "comprobado": "2026-12-20T09:20:35.655Z"
    },
    {
     "id": "cetest",
@@ -11402,7 +11519,7 @@
     "imagen": null,
     "icono": "https://cetestgroup.com/wp-content/uploads/2017/07/favicon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:31.052Z"
+    "comprobado": "2026-12-20T09:20:37.469Z"
    },
    {
     "id": "hispavista",
@@ -11421,7 +11538,7 @@
     "imagen": null,
     "icono": "https://hispavistalabs.com/wp-content/uploads/2026/05/favicon-hispavista-labs.svg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:28.212Z"
+    "comprobado": "2026-12-20T09:20:35.914Z"
    },
    {
     "id": "glual",
@@ -11434,9 +11551,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Glual, en Azpeitia. Ámbitos de aplicación: bienes de equipo, metal, materiales y procesos, servicios avanzados (ingeniería y TIC), electrónica de potencia.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": "Glual | Your partner in hydraulic technologies",
+    "descripcionWeb": "Más de 50 años de trayectoria en el sector hidráulico. Somos una empresa de referencia, especializada en ofrecer soluciones innovadoras.",
+    "imagen": "https://www.glual.com/wp-content/uploads/Glual-excelencia-soluciones-fiables.jpg",
+    "icono": "https://www.glual.com/wp-content/uploads/cropped-glual-favicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:50.210Z"
+    "comprobado": "2026-12-20T09:20:37.355Z"
    },
    {
     "id": "ikergune",
@@ -11455,7 +11576,7 @@
     "imagen": "https://www.ikergune.com/images/social/x.jpg",
     "icono": "https://www.ikergune.com/images/favicon/favicon.svg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:30.085Z"
+    "comprobado": "2026-12-20T09:20:37.337Z"
    },
    {
     "id": "stirling",
@@ -11474,7 +11595,7 @@
     "imagen": "https://mc3.es/wp-content/uploads/2024/12/que-es_1_mc3.jpg",
     "icono": "https://mc3.es/wp-content/uploads/2024/12/cropped-favicon-1-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:30.155Z"
+    "comprobado": "2026-12-20T09:20:37.034Z"
    },
    {
     "id": "homecarelab",
@@ -11488,7 +11609,7 @@
     "descripcion": "Unidad de I+D empresarial de Home Care Lab, en Bilbao. Ámbitos de aplicación: servicios avanzados (ingeniería y TIC), salud, alimentación, ocio y cultura.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:30.236Z"
+    "comprobado": "2026-12-20T09:20:36.065Z"
    },
    {
     "id": "wec",
@@ -11507,7 +11628,7 @@
     "imagen": null,
     "icono": "https://grupowec.es/wp-content/uploads/2023/10/cropped-favicon-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:32.550Z"
+    "comprobado": "2026-12-20T09:20:37.970Z"
    },
    {
     "id": "laintec",
@@ -11526,7 +11647,7 @@
     "imagen": "https://www.daisalux.com/fileadmin/_processed_/e/7/csm_planificacion_dx_home_a4bad19d77.jpg",
     "icono": "https://www.daisalux.com/_assets/fe89fa2538cab73d97769d3eb5729958/Favicon/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:32.371Z"
+    "comprobado": "2026-12-20T09:20:37.846Z"
    },
    {
     "id": "oronaeic",
@@ -11545,7 +11666,7 @@
     "imagen": null,
     "icono": "https://www.orona-group.com/themes/custom/orona/icons/apple-touch-icon.png?v=2",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:32.225Z"
+    "comprobado": "2026-12-20T09:20:38.355Z"
    },
    {
     "id": "biokeralty",
@@ -11560,7 +11681,7 @@
     "rvcti": "Unidades de I+D empresariales",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:54.704Z"
+    "comprobado": "2026-12-20T09:20:44.307Z"
    },
    {
     "id": "koniker",
@@ -11579,7 +11700,7 @@
     "imagen": null,
     "icono": "https://www.koniker.coop/wp-content/themes/koniker/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:36.463Z"
+    "comprobado": "2026-12-20T09:20:41.531Z"
    },
    {
     "id": "ziv",
@@ -11593,7 +11714,7 @@
     "descripcion": "Unidad de I+D empresarial de ZIV, en Zamudio. Ámbitos de aplicación: redes eléctricas, electrónica de potencia.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:32.700Z"
+    "comprobado": "2026-12-20T09:20:37.618Z"
    },
    {
     "id": "autotech",
@@ -11612,7 +11733,7 @@
     "imagen": null,
     "icono": "https://www.gestamp.com/en/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:35.180Z"
+    "comprobado": "2026-12-20T09:20:41.402Z"
    },
    {
     "id": "i3b",
@@ -11626,7 +11747,7 @@
     "descripcion": "Unidad de I+D empresarial de Ibermática, en Donostia. Ámbitos de aplicación: máquina-herramienta, automoción, servicios avanzados (ingeniería y TIC), redes eléctricas, salud.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:33.878Z"
+    "comprobado": "2026-12-20T09:20:37.996Z"
    },
    {
     "id": "dominion",
@@ -11639,9 +11760,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Dominion, en Bilbao. Ámbitos de aplicación: servicios avanzados (ingeniería y TIC), generación de energía, medio ambiente.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": "DOMINION | Eficiencia y sostenibilidad para un mundo en transformación - Dominion",
+    "descripcionWeb": "Somos una compañía global de servicios y proyectos integrales. Descubre por qué DOMINION.",
+    "imagen": "https://www.dominion-global.com/files//2022/10/11/dominion-global.jpg",
+    "icono": "https://www.dominion-global.com/images/cropped-dominion-fav-icon-32x32.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:56.203Z"
+    "comprobado": "2026-12-20T09:20:41.078Z"
    },
    {
     "id": "edai",
@@ -11654,9 +11779,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de EDAI, en Amorebieta-Etxano. Ámbitos de aplicación: máquina-herramienta, bienes de equipo, utillaje, automoción, aeronáutica.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": "EDAI – Engineering developments for automotive industry",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:57.700Z"
+    "comprobado": "2026-12-20T09:20:41.115Z"
    },
    {
     "id": "arteche",
@@ -11675,7 +11804,7 @@
     "imagen": null,
     "icono": "https://www.arteche.com/apple-touch-icon.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:37.125Z"
+    "comprobado": "2026-12-20T09:20:41.014Z"
    },
    {
     "id": "sapa",
@@ -11690,7 +11819,7 @@
     "rvcti": "Unidades de I+D empresariales",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:39.344Z"
+    "comprobado": "2026-12-20T09:20:43.260Z"
    },
    {
     "id": "cieidi",
@@ -11709,7 +11838,7 @@
     "imagen": null,
     "icono": "https://www.cieautomotive.com/documents/10182/1623948/favicon/ab1ba72b-2c92-c026-6f0a-087375480f0b",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:40.911Z"
+    "comprobado": "2026-12-20T09:20:42.488Z"
    },
    {
     "id": "ikor",
@@ -11728,7 +11857,7 @@
     "imagen": "https://www.connectgroup.com/wp-content/uploads/2026/11/loc-kampen-4.jpg",
     "icono": "https://www.connectgroup.com/wp-content/uploads/2026/09/ico-connect.svg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:43.775Z"
+    "comprobado": "2026-12-20T09:20:45.288Z"
    },
    {
     "id": "draxton",
@@ -11747,7 +11876,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:44.505Z"
+    "comprobado": "2026-12-20T09:20:42.049Z"
    },
    {
     "id": "innovalia",
@@ -11766,7 +11895,7 @@
     "imagen": null,
     "icono": "https://innovalia.org/wp-content/uploads/2016/04/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:49.262Z"
+    "comprobado": "2026-12-20T09:20:44.507Z"
    },
    {
     "id": "guascor",
@@ -11785,7 +11914,7 @@
     "imagen": null,
     "icono": "https://guascor-energy.com/wp-content/uploads/2022/11/Guascor-favico.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:48.193Z"
+    "comprobado": "2026-12-20T09:20:43.113Z"
    },
    {
     "id": "egile",
@@ -11798,9 +11927,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Egile, en Mendaro. Ámbitos de aplicación: máquina-herramienta, aeronáutica, servicios avanzados (ingeniería y TIC), salud.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": "Alta precisión en mecánica | Egile",
+    "descripcionWeb": "Egile, empresa industrial especializada en mecánica de alta precisión",
+    "imagen": null,
+    "icono": "https://www.egile.es/images/favicon/apple-icon-57x57.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:14:10.687Z"
+    "comprobado": "2026-12-20T09:20:46.958Z"
    },
    {
     "id": "zigor",
@@ -11819,7 +11952,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:50.059Z"
+    "comprobado": "2026-12-20T09:20:44.588Z"
    },
    {
     "id": "petronor",
@@ -11838,7 +11971,7 @@
     "imagen": null,
     "icono": "https://petronor.eus/wp-content/uploads/2024/07/favicon-16x16-1.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:51.883Z"
+    "comprobado": "2026-12-20T09:20:45.946Z"
    },
    {
     "id": "ingeteam",
@@ -11857,7 +11990,7 @@
     "imagen": null,
     "icono": "https://www.ingeteam.com/themes/custom/ingeteam/react/build/ingeteam.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:51.449Z"
+    "comprobado": "2026-12-20T09:20:45.515Z"
    },
    {
     "id": "rpk",
@@ -11876,7 +12009,7 @@
     "imagen": "https://rpk-global.com/thumbs/admin_image/6970ebc6389d8_RPK-Group.jpg-Recuperado.png",
     "icono": "https://rpk-global.com/images/apple-icon.png?s=10413",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:53.825Z"
+    "comprobado": "2026-12-20T09:20:46.751Z"
    },
    {
     "id": "createch",
@@ -11889,9 +12022,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Createch Medical, en Mendaro. Ámbitos de aplicación: metal, servicios avanzados (ingeniería y TIC), salud.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": "Home",
+    "descripcionWeb": "Description Description Description Description Description.",
+    "imagen": null,
+    "icono": "https://www.createchmedical.com/img/favicon.ico",
     "responsables": [],
-    "comprobado": "2026-12-19T09:14:14.182Z"
+    "comprobado": "2026-12-20T09:20:46.025Z"
    },
    {
     "id": "iparlat",
@@ -11910,7 +12047,7 @@
     "imagen": null,
     "icono": "https://www.iparlat.com/wp-content/uploads/2022/01/cropped-icono-iparlat-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:54.786Z"
+    "comprobado": "2026-12-20T09:20:45.945Z"
    },
    {
     "id": "rheinmetall",
@@ -11929,7 +12066,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:56.221Z"
+    "comprobado": "2026-12-20T09:20:46.578Z"
    },
    {
     "id": "avsnext",
@@ -11943,7 +12080,7 @@
     "descripcion": "Unidad de I+D empresarial de AVS, en Vitoria-Gasteiz. Ámbitos de aplicación: bienes de equipo, generación de energía.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:54.935Z"
+    "comprobado": "2026-12-20T09:20:46.096Z"
    },
    {
     "id": "bearinn",
@@ -11962,7 +12099,7 @@
     "imagen": "https://www.laulagun.com/wp-content/uploads/2026/11/laulagun-og-share.jpg",
     "icono": "https://www.laulagun.com/wp-content/uploads/2026/10/cropped-favicon-512-180x180.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:56.973Z"
+    "comprobado": "2026-12-20T09:20:47.187Z"
    },
    {
     "id": "etra",
@@ -11976,7 +12113,7 @@
     "descripcion": "Unidad de I+D empresarial de Grupo ETRA, en Donostia. Ámbitos de aplicación: utillaje, materiales y procesos, servicios avanzados (ingeniería y TIC).",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:56.353Z"
+    "comprobado": "2026-12-20T09:20:46.175Z"
    },
    {
     "id": "multiverse",
@@ -11995,7 +12132,7 @@
     "imagen": "https://cdn.sanity.io/images/ls8k7ser/production/6bf1fb7605936de1b8d8ef35d16d9346a1ccd36f-3225x2150.jpg?w=1200&h=630&fit=crop",
     "icono": "https://multiversecomputing.com/apple-icon.png?apple-icon.3y2zhthwz5ibd.png",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:56.623Z"
+    "comprobado": "2026-12-20T09:20:46.688Z"
    },
    {
     "id": "fonlabs",
@@ -12009,7 +12146,7 @@
     "descripcion": "Unidad de I+D empresarial de Fon, en Bilbao. Ámbitos de aplicación: servicios avanzados (ingeniería y TIC), ocio y cultura.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:56.505Z"
+    "comprobado": "2026-12-20T09:20:46.325Z"
    },
    {
     "id": "sarenet",
@@ -12028,7 +12165,7 @@
     "imagen": null,
     "icono": null,
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:57.458Z"
+    "comprobado": "2026-12-20T09:20:46.934Z"
    },
    {
     "id": "novattia",
@@ -12041,9 +12178,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Novattia, en Sondika. Ámbitos de aplicación: materiales y procesos, servicios avanzados (ingeniería y TIC).",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": "Inicio - Novattia",
+    "descripcionWeb": null,
+    "imagen": null,
+    "icono": "https://www.novattia.com/wp-content/uploads/2021/10/cropped-novattia_icono-180x180.jpg",
     "responsables": [],
-    "comprobado": "2026-12-19T09:14:19.178Z"
+    "comprobado": "2026-12-20T09:21:13.582Z"
    },
    {
     "id": "bcv",
@@ -12057,7 +12198,7 @@
     "descripcion": "Unidad de I+D empresarial de BCV, en Donostia. Ámbitos de aplicación: salud.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:57.122Z"
+    "comprobado": "2026-12-20T09:20:46.837Z"
    },
    {
     "id": "couth",
@@ -12070,9 +12211,13 @@
     "claves": [],
     "descripcion": "Unidad de I+D empresarial de Couth, en Hernani. Ámbitos de aplicación: máquina-herramienta, bienes de equipo, utillaje, automoción, aeronáutica.",
     "rvcti": "Unidades de I+D empresariales",
-    "online": false,
+    "online": true,
+    "titulo": "Sistemas de marcaje industrial y trazabilidad | COUTH",
+    "descripcionWeb": "Sistemas de marcaje industrial y trazabilidad: marcadoras láser, por micropercusión y por rayado diseñadas y fabricadas por COUTH.",
+    "imagen": "https://www.couth.com/wp-content/uploads/2026/07/c.png",
+    "icono": "https://www.couth.com/wp-content/uploads/2023/12/favicon.webp",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:59.568Z"
+    "comprobado": "2026-12-20T09:20:47.644Z"
    },
    {
     "id": "talgo",
@@ -12086,7 +12231,7 @@
     "descripcion": "Unidad de I+D empresarial de Talgo, en Bilbao. Ámbitos de aplicación: ferrocarril.",
     "rvcti": "Unidades de I+D empresariales",
     "responsables": [],
-    "comprobado": "2026-12-19T09:13:57.607Z"
+    "comprobado": "2026-12-20T09:20:46.988Z"
    },
    {
     "id": "bam",
@@ -12101,9 +12246,9 @@
     "rvcti": "Unidades de I+D empresariales",
     "online": false,
     "responsables": [],
-    "comprobado": "2026-12-19T09:14:20.176Z"
+    "comprobado": "2026-12-20T09:21:18.587Z"
    }
   ],
-  "actualizado": "2026-12-19T09:14:20.327Z"
+  "actualizado": "2026-12-20T09:21:18.737Z"
  }
 }
