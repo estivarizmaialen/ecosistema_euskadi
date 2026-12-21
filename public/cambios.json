@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-21",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "baja",
+    "id": "gv-705",
+    "nombre": "Marta Moreno Minguez",
+    "detalle": "Directora de Gabinete"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-19",
   "cambios": [
    {
