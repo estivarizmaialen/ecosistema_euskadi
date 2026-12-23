@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-23",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "alta",
+    "id": "gv-858",
+    "nombre": "Urko Odriozola Odriozola",
+    "detalle": "Director de Gabinete"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-22",
   "cambios": [
    {
