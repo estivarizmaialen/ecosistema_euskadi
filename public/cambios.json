@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-29",
+  "cambios": [
+   {
+    "tipo": "gobierno",
+    "accion": "alta",
+    "id": "gv-859",
+    "nombre": "Jon Bilbao Urquijo",
+    "detalle": "Viceconsejero de Planificación Territorial y Agenda Urbana"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-23",
   "cambios": [
    {
